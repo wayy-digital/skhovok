@@ -32,6 +32,12 @@ The sums and transfers in the pictures are made up.
 
 Download the APK from the [website](https://skhovok-app.vercel.app). Android 8.0 or newer. Later versions install from inside the app, and each one is checked for its hash and signature first.
 
+**F-Droid:** open Settings, Repositories, tap + and paste this address. It is this project's own repository, not the F-Droid catalogue.
+
+```
+https://raw.githubusercontent.com/wayy-digital/skhovok/fdroid/repo?fingerprint=9C7995D1D678A83A6E5BEA3B2DF76974670F071500EE7275B57BF5970AF75861
+```
+
 ## Fees
 
 The wallet is free. It takes 0.5% of a swap and 3% of the price of a picture sold in the app. Both are shown before you confirm. Networks and exchanges charge their own fees on top.
