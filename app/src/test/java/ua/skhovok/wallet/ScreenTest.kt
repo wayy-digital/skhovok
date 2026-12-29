@@ -332,7 +332,7 @@ class ScreenTest {
     }
     /** Every widget in the sizes phones give them, light and dark, with money and without. */
     @Test fun tiles() {
-        Assume.assumeTrue(out != null && want("18-tile") || want("18-shot")); val w = setup(); val s0 = repo.store.now; runBlocking { runCatching { repo.market.update(ua.skhovok.wallet.widget.watched(s0)) } }; val b = repo.market.board.value; val logos = runBlocking { ua.skhovok.wallet.widget.logos(rule.activity, b, ua.skhovok.wallet.widget.watched(s0).take(8)) }; println("## board ${b?.top?.size} logos ${logos.size}")
+        Assume.assumeTrue(out != null && (want("18-tile") || want("18-shot"))); val w = setup(); val s0 = repo.store.now; runBlocking { runCatching { repo.market.update(ua.skhovok.wallet.widget.watched(s0)) } }; val b = repo.market.board.value; val logos = runBlocking { ua.skhovok.wallet.widget.logos(rule.activity, b, ua.skhovok.wallet.widget.watched(s0).take(8)) }; println("## board ${b?.top?.size} logos ${logos.size}")
         fun look(g: Goal? = null, f: (Settings) -> Settings = { it }) = s0.copy(goals = listOfNotNull(g), cards = mapOf(w.id to CardLook("Марта")), settings = f(s0.settings))
         val g = Goal("1", w.id, "Квитки до моря", 250000.0, "UAH", 3); val s = look(g)
         for ((n, x, y) in listOf(Triple("a", 344, 200), Triple("b", 344, 112), Triple("c", 164, 200), Triple("d", 164, 90), Triple("e", 250, 60), Triple("f", 280, 160))) { tile("18-tile-bal-$n", x, y) { ua.skhovok.wallet.widget.BalanceBody(s) } }

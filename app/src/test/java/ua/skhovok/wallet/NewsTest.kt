@@ -10,7 +10,7 @@ import java.nio.file.Files
 
 /** New versions, goals, and what counts as an arrival. */
 class NewsTest {
-    @Test fun newer() { val l = Link(Release(15, "1.8.1")); assertNotNull(l.newer(14)); assertNull(l.newer(15)); assertNull(l.newer(16)) }
+    @Test fun newer() { val l = Link(Release(15, "1.8.1")); assertEquals("only the build that updates itself offers a version", BuildConfig.SELF, l.newer(14) != null); assertNull(l.newer(15)); assertNull(l.newer(16)) }
 
     private val w = Wallet("w", "Мій", WalletKind.WATCH, mapOf(Family.EVM to "0x1")); private val usdc = Catalog.tokens.first { it.net == Net.BASE && it.symbol == "USDC" }
     @Test fun goals() {
