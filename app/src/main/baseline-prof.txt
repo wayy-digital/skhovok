@@ -1,0 +1,15 @@
+# Code that Android turns into machine code at once instead of learning it while lists already scroll.
+HSPLua/skhovok/wallet/**->**(**)**
+Lua/skhovok/wallet/**;
+HPLandroidx/compose/**->**(**)**
+HPLandroidx/navigation3/**->**(**)**
+HPLandroidx/lifecycle/**->**(**)**
+HPLandroidx/savedstate/**->**(**)**
+HPLandroidx/collection/**->**(**)**
+HPLandroidx/graphics/**->**(**)**
+HPLkotlin/**->**(**)**
+HPLkotlinx/coroutines/**->**(**)**
+HPLkotlinx/serialization/**->**(**)**
+HPLcoil3/**->**(**)**
+HPLokio/**->**(**)**
+HPLokhttp3/**->**(**)**

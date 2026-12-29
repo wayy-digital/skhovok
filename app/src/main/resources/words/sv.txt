@@ -1,0 +1,1188 @@
+{0} väntar
+Öppna Skhovok för att se begäran
+Använd PIN
+Skhovoks utvecklare
+Uppdateringen klarade inte kontrollen och installerades inte.
+Nedladdningen misslyckades. Kontrollera internet och försök igen.
+Skhovok är uppdaterad
+Nu har du version {0}. Tryck för att öppna.
+Version {0} är klar
+Du har {0}. Tryck för att installera.
+Det finns inte plats nog i telefonen.
+Telefonen godtog inte uppdateringen. Försök igen.
+{0}: nivån är nådd
+Priset är över {0}
+Priset är under {0}
+Mottaget {0}
+Mottaget {0} {1}
+Skickat 
+Bytet är klart
+Till {0}. Kvittot är klart
+Kvittot är klart
+Transaktionen misslyckades
+{0} är kvar hos dig. Nätverket kan ha tagit avgiften.
+Målet är nått: {0}
+Grattis!
+Hela summan är samlad: {0}
+Version {0} är ute
+Du har {0}. Tryck för att uppdatera.
+Pengar in och ut
+Uppdateringar
+Mål
+Priser
+Begäran från sajter
+Kopierat
+Ingen webbläsare kan öppna sidan
+~{0} min
+Idag
+Igår
+För lite {0} till avgiften i {1}. Fyll på {0} och försök igen.
+Saldot räcker inte till beloppet och avgiften.
+Kontraktet skulle neka detta
+För lite. Nätverkets minimum är {0}.
+Lämna minst {0} på kontot eller skicka allt.
+Den här token kan inte skickas till den adressen.
+Nätverket godtog det inte
+Ingen väg finns nu för det här paret och beloppet. Ändra belopp eller token.
+Tjänsten är upptagen. Försök om en minut.
+Tjänsten svarade med fel {0}. Försök igen.
+Tjänstens svar klarade inte säkerhetskontrollen, så det stoppades.
+Ingen anslutning. Kontrollera internet och försök igen.
+Något gick fel. Försök igen.
+Ethereum och kompatibla
+Klart: {0} {1} bekräftat
+Transaktionen {0} misslyckades
+Stäng
+Tillbaka
+Laddar
+Rensa
+Ingen byter USDC mot det här myntet nu. Försök senare.
+Köp 
+Köp USDC
+Köp ETH
+Byt till 
+Köp mer USDC
+Hämtar priset…
+För 
+Söker en väg…
+Bytet kostar 
+mindre än en cent
+. Mercuryos kortavgift tillkommer.
+Det här myntet kan inte köpas via USDC.
+Försök igen
+USDC med kort
+Du har 
+På Base, köps hos Mercuryo
+Lite ETH till avgiften
+Finns redan
+Appen tar det från USDC
+Kommer på 
+Mycket går förlorat i bytet. Prova ett större belopp eller ett annat mynt.
+För att skicka eller sälja {0} senare behöver du lite {1} på {2}.
+Byt {0} som du har
+Utan kort, 
+Klart
+Nu
+Senare
+Min plånbok
+Mitt kort
+Min QR-kod
+Kortets inställningar
+Dela
+Kopiera
+En adress för nätverken: {0}. 
+Endast för nätverket {0}. 
+Saldot är dolt: en vän i Skhovok ser det inte. Med en adress kan ingen ta något.
+Den som skannar kortet ser adressens saldo men kan inte ta något.
+QR-kod för {0}
+ med flera
+Namn på kortet
+Syns för dem du visar kortet
+Visa saldo
+De som skannar kortet i Skhovok ser det inte. På blockkedjan är en adress offentlig, och bilder du redan skickat ändras inte.
+Syns för alla som skannar kortet
+Färg
+Bakgrund
+Adressen {0} är verifierad
+WalletConnect kunde inte verifiera adressen. Se till att du själv öppnade just {0}.
+Begäran kom inte från {0}, fast sajten säger det. Det ser ut som en förfalskning.
+Adressen stämmer inte
+Sajten är anmäld som bedrägeri. Neka begäran.
+Bluffsajt
+Väntar på sajten…
+Inte ansluten
+Koden har gått ut eller redan använts. Ladda om sajten och skanna en ny.
+Sajten använder WalletConnect version 1, som inte längre fungerar.
+WalletConnect nekade anslutningen. Kontrollera telefonens datum och tid.
+Ingen kontakt med WalletConnect eller sajten. Kontrollera internet och försök igen.
+Okej
+Ansluta plånboken?
+Sajten behöver ett nätverk som saknas i Skhovok eller är avstängt. Se Inställningar → Nätverk.
+Du behöver en plånbok med Ethereum-adress som kan signera.
+Plånbok
+Nätverk: 
+Sajten ser adress, saldo och historik. Den kan inte använda pengar utan ditt godkännande.
+Neka
+Anslut ändå
+Anslut trots risken
+Anslut
+Anslut en sajt
+Tryck på Connect wallet på sajten, välj WalletConnect och skanna koden.
+Skanna koden
+Eller klistra in en wc:-länk
+Det här är ingen WalletConnect-länk.
+Klistra in
+Signera meddelandet?
+Ge tillåtelse?
+Skicka?
+Godkänna transaktionen?
+Texten går inte att läsa. Signera bara om du litar helt på sajten.
+Signaturen kan låta sajten ta dina tokens utan någon mer transaktion. Kontrollera vem som får vad.
+utan gräns
+Tillåtelse att använda
+Till vem
+Kontraktet kan ta alla dina {0} när som helst, även framtida. Godkänn bara på sajter du litar på.
+Kontraktet {0} får styra alla dina NFT:er i samlingen. Så stjäls NFT:er ofta.
+Du skickar
+Till
+Skickas med anropet
+Kontrakt
+Testnätverk
+Nätverk
+Håll in
+Signera
+Visa mindre
+Visa allt
+{0} av {1} angivna
+Fingeravtryck eller ansikte
+Ta bort
+För många försök. Vänta 
+{0} min
+Telefonens biometri har ändrats. Ange PIN och slå på den igen i inställningarna.
+Fel PIN. 
+Försök kvar: {0}
+Välkommen tillbaka
+Ange PIN för att öppna plånboken
+Bekräfta att det är du
+Skhovok
+Mynt faller ner i gömstället
+Din krypto.\nDina nycklar.
+Nycklarna skapas och stannar bara i den här telefonen. Ingen registrering.
+Skapa plånbok
+Jag har redan en
+Ny PIN
+Välj en PIN
+6 siffror. Öppnar appen och bekräftar betalningar.
+Den PIN-koden är lätt att gissa. Välj en annan.
+Upprepa PIN
+PIN-koderna skiljer sig. Börja om.
+Öppna med fingeravtryck eller ansikte?
+Det går snabbare. PIN fungerar fortfarande.
+Slå på
+Inte nu
+Slå på biometri
+Huvud
+Plånbok {0}
+Ny plånbok
+Skapa
+Namn
+Återställningsfrasens längd
+12 ord
+24 ord
+Nu får du se orden som öppnar plånboken i vilken telefon som helst. Ta fram papper och penna.
+En plånbok har adresser för Bitcoin, Ethereum och kompatibla nätverk, Solana och TRON.
+Filen gick inte att läsa.
+”{0}” är inget BIP-39-ord. Kontrollera stavningen.
+{0} hittills. En fras har 12, 15, 18, 21 eller 24.
+Kontrollsumman stämmer inte. Kontrollera ordningen.
+Det ser inte ut som en {0}-adress.
+Redan tillagd: {0}.
+Plånboken är återställd
+Plånboken är tillagd
+Bevakar adressen
+Lösenordet passar inte filen.
+Filen har inga plånböcker.
+Återställt: {0}
+Det är ingen Skhovok-kopia.
+Nyckeln fungerar inte. Kontrollera att du kopierade hela.
+Lägg till befintlig
+Bevaka
+Lägg till
+Återställ
+Fras
+Nyckel
+Adress
+Fil
+Ord med mellanslag emellan
+Ange frasen bara här. Ingen support frågar någonsin efter den.
+Privat nyckel
+WIF-format, börjar med K eller L
+Base58-sträng
+64 hexadecimala tecken
+Du ser saldo och historik men kan inte skicka.
+Välj en kopia
+Filen är vald
+Heter oftast skhovok-backup.json
+Det finns ingen filapp i telefonen.
+Kopians lösenord
+Visa hemligheten
+Återställningsfras
+Uppskrivet, testa mig
+Gör senare
+Den som ser detta kan ta alla pengar. Skriv på papper, fota inte. Utan din lapp går det inte att återställa.
+Frasen är sparad. Din plånbok är säker.
+Snabbkontroll
+Klar
+Vilket ord är nummer {0}?
+Rätt
+Fel
+Ditt kort
+Kort
+Skicka
+”{0}” har en annan adress i dina kontakter. Kontrollera vems kortet är innan du skickar.
+Det är adressen till plånboken du använder nu.
+Det är din plånbok ”{0}”.
+Den aktuella plånboken är bara för visning och kan inte skicka.
+Saldot laddades inte.
+Inget svar från {0}. Det kan finnas mer där.
+Redigera kontakt
+Sparad som ”{0}”
+Spara i kontakter
+Kortet stannar hos dig
+Kopiera adress
+Dela kort
+Mynt på kortet
+Kort utan namn
+Ägaren har dolt saldot
+Nätverket är avstängt i inställningarna
+Laddar saldo
+Okänt saldo
+Saldo
+Få ETH för 0,5 USDC
+Priset är dåligt nu. Försök lite senare.
+Bytet blev inte av och alla USDC är fortfarande dina. Du kan försöka igen.
+ETH till avgifter
+Håll in för att byta
+Bekräfta bytet
+ETH finns i din plånbok
+Nu kan du skicka och sälja USDC.
+Väntar på ETH
+Oftast under en minut. Går det inte på en halvtimme stannar USDC hos dig.
+Du ger
+Du får ungefär
+Minst
+Nätverksavgift
+redan inräknad
+Byts av
+Du har redan ETH på {0}, så bytet behövs inte.
+Du behöver minst 0,5 USDC på {0}.
+Bytet kräver ingen ETH. Tillåtelsen gäller bara dessa 0,5 USDC, resten rörs inte.
+ av 
+Sätt ett mål
+Nått
+Nytt mål
+Vad sparar du till?
+Ge namn och belopp. Skhovok räknar vad som finns och vad som saknas.
+{0} % sparat
+Målet är nått. Grattis!
+Beloppen är dolda
+Väntar på kursen
+Kvar: 
+. Datumet var {0}
+. Till {0} behövs {1} i veckan
+Flera mål kan räkna samma pengar. 
+Pengarna stannar i plånboken och kan användas när som helst. Beloppet följer myntens priser.
+Redigera mål
+Till vad
+Hur mycket, {0}
+Ange beloppet med siffror
+Vad ska räknas
+Hela plånboken
+Till när
+Inget datum
+En månad
+3 månader
+6 månader
+Ett år
+Spara
+Ta bort mål
+Skickat
+Mottaget
+Byte till {0}
+Kontraktstillåtelse
+Staking
+Insättning
+Uttag
+NFT skickad
+Avbrytning
+App-åtgärd
+Väntar på bekräftelse
+Kopiera inte den här adressen
+Misslyckades
+Väntar
+Från 
+Till 
+Söker dina överföringar
+Första gången tar det upp till en minut. De dyker upp här själva.
+Historiktjänsten svarade inte: {0}. Det betyder inte att inga överföringar fanns, och saldot påverkas inte.
+Historiken är ofullständig: {0}. Vissa överföringar kunde inte läsas.
+Ingen historik än
+Här syns inkommande pengar, betalningar och byten.
+All historik
+Historik
+Alla
+In
+Ut
+Byten
+Marknad
+Byt
+Byt plånbok
+Skanna QR
+Inställningar
+Visa belopp
+Dölj belopp
+Beloppen är dolda. Tryck för att visa
+ på 24 h
+Kollar saldot…
+Okänt saldo: ingen anslutning
+Här syns summan av alla tillgångar
+Fyll på
+Ta emot
+Tjäna
+Förra gången stängdes Skhovok av ett fel. Pengarna är säkra. En rapport hjälper att rätta det.
+Visa rapporten
+Tills frasen är nedskriven betyder en borttappad telefon borttappade pengar.
+Spara din fras
+Gör det nu
+För att skicka eller byta {0} behöver du lite {1} på {2}.
+Lägg till 
+Endast visning: här finns ingen nyckel till adressen.
+Inget svar från {0}. Visar senast kända belopp.
+Uppdatera
+Tillgångar
+mynt och NFT:er
+Hantera listan
+Mynt
+Övrigt
+Fördelning: 
+Plånböcker
+Plånbokens adresser
+Till plånböckerna
+ · endast visning
+{0}-adresser
+Mina adresser
+Hantera
+Tryck på en adress för att kopiera den
+{0} och {1} till
+Ethereum-adressen fungerar också på: {0}.
+Prisaviseringar
+Hitta ett mynt
+Priserna laddades inte
+Hämtar priser…
+Populära
+Mina mynt
+Mina och sparade
+Alla mynt
+på en vecka
+på 24 h
+Störst
+Stiger
+Faller
+Inget hittades
+Prova ett annat namn eller en annan symbol.
+Söker…
+Inget av de stora mynten stiger nu.
+Inget av de stora mynten faller nu.
+Priser {0}, {1}. Data från CoinGecko
+Data från CoinGecko
+Ta bort {0} från sparade
+Spara {0}
+på 24 timmar
+på en månad
+på ett år
+på 5 år
+Prisdiagram, förändring {0}
+Inget diagram för den perioden
+Dag
+Vecka
+Mån
+År
+Prisavisering
+Köp
+Priset laddades inte
+Du har
+Aviseringar
+Över 
+Under 
+Myntet kan bara följas här: Skhovok stöder inte dess nätverk än.
+Lägst och högst 24 h
+Högsta någonsin
+Börsvärde
+Nr {0} bland mynten
+Volym 24 h
+Prisavisering för {0}
+Nu {0}
+Pris, {0}
+Aviseringen kommer en gång
+När priset stiger till nivån
+När priset faller till nivån
+Priset kollas ungefär var 15:e minut
+Mer
+Kopiera kontraktsadress
+Dölj i listan
+Det här är ett testnätverk. Mynten saknar värde och passar för övning.
+Inga NFT:er än
+Samlingar visas i plånböcker med Ethereum-adress.
+När du får en på Ethereum eller ett kompatibelt nätverk syns den här.
+Token-id
+Skicka NFT
+Håll in för att skicka
+Mottagarens adress
+Inte en Ethereum-adress.
+Skanna
+Betalning
+Inkommande betalning
+Bekräftad av nätverket
+Inte bekräftad än
+≈ {0} då
+Datum
+Från
+Transaktions-id
+Skapat i Skhovok av data från {0}. Det är ingen bankhandling.
+Kvitto
+Kvittot är sparat
+Filen gick inte att skriva
+Det gick inte att dela
+Spara PDF
+Det finns ingen filapp i telefonen. Använd ”Dela”.
+Det är en länk till en sajt, inte en plånboksadress.
+Koden innehåller ingen plånboksadress.
+Bilden har ingen QR-kod.
+Kameraåtkomst behövs
+Eller välj en skärmbild med QR-kod i galleriet.
+Tillåt kameran
+Välj i galleriet
+Det finns inget galleri i telefonen. Rikta kameran mot koden.
+Vad vill du skicka
+Inga mynt för adressen
+Den tar bara emot mynt på {0}.
+Inget att skicka än
+Fyll på plånboken först.
+Namnet hittades inte.
+Det är en {0}-adress. {1} behöver en {2}-adress.
+Adressen är fel. Kontrollera att du kopierade hela.
+Mottagare
+Nästa
+Adress eller .eth-namn
+{0}-adress
+Kontakter
+Mina plånböcker
+Senaste
+Belopp
+Det är mer än du har
+Tillgängligt
+Tid
+Billigare
+Normal
+Snabbare
+Kontrollera
+Bekräfta betalningen
+Adressen liknar en bekant, {0}, men mitten skiljer sig. Så förfalskar bedragare adresser. Jämför hela.
+Möjlig förfalskning
+Det är din egen adress.
+Adressen är ett kontrakt. Är det inte en börs eller en känd app kan mynten fastna där för alltid.
+Du har inte skickat hit förut. En överföring går inte att ångra, så kontrollera adressen.
+Avgiften betalas i ETH, och du har ingen än. Byt USDC för en halv dollar och kom tillbaka hit.
+Avbryt transaktionen
+Skynda på den
+Bekräftat
+Väntar på nätverket
+Det liknar skräp. Öppna inga länkar i tokennamnet och kopiera inte adressen.
+Tar det lång tid? Höj avgiften eller avbryt innan nätverket godtar det.
+Skynda på
+Avbryt
+När
+Avgift
+Kopiera transaktions-id
+Lägg till i kontakter
+Skicka igen
+Vad vill du ta emot
+Mynt eller nätverk
+Ta emot {0}
+Skicka bara {0} på {1} hit. Mynt från ett annat nätverk kan gå förlorade.
+ i Skhovok
+Skydd
+PIN och biometri
+Autolås, betalningskontroll
+Säkerhetskopia
+Alla plånböcker i en krypterad fil
+Anslutna sajter
+Pengar
+Valuta
+Nätverk
+App
+Utseende
+Ikon, tema, färger, rörelse
+Widgetar
+Saldo, kort, mål och priser på hemskärmen
+Språk
+Som telefonen: 
+Aviseringar
+Pengar, mål, nyheter, priser
+Dölj skräp
+Okända tokens och tomma överföringar i historiken
+Dölj små saldon
+Tillgångar under 1 $
+Om och uppdateringar
+Version {0} är ute, du har {1}
+Version {0}
+Tema
+System
+Ljust
+Mörkt
+Färger
+Ek
+Plommon
+Hav
+Rönn
+Bläck
+Bakgrund
+Rörelse
+Vibration
+Appikon
+Den byts när du går till hemskärmen. Försvinner ikonen därifrån, dra dit den igen från applistan.
+Direkt
+Efter en minut
+Efter 5 minuter
+Efter en timme
+Byt PIN
+Nuvarande PIN
+För att öppna och bekräfta
+Lägg först till fingeravtryck eller ansikte i telefonens inställningar
+Autolås
+Bekräfta varje betalning
+PIN eller biometri före sändning
+Stäng av bekräftelse
+Blockera skärmbilder
+Fraser och nycklar är alltid skyddade
+Lås nu
+Radera allt från telefonen
+När PIN ska krävas efter att du lämnat appen
+Radera alla plånböcker
+Radera
+Behåll
+Radera alla plånböcker?
+Nycklarna försvinner från telefonen. Bara en fras eller en kopia kan få tillbaka pengarna.
+\n\nFrasen är inte sparad: 
+Kopian är sparad
+Spara filen
+Skapa kopia
+Filen har alla plånböcker och kontakter. Ha den på Google Drive eller en dator: utan lösenordet öppnar den inget.
+Lösenord
+Minst 10 tecken
+Lösenordet igen
+Lösenorden skiljer sig.
+Ett glömt lösenord går inte att återställa. En fras på papper är fortfarande säkrast.
+Egen nod
+För övning
+Testnätverket Sepolia
+Gratis mynt utan värde
+Egna noder
+Standard
+{0}-nod
+RPC-adress
+Noden svarade inte. En https-adress behövs.
+Noden hör till ett annat nätverk.
+Använd standard
+Inga aviseringar
+Öppna ett mynt under Marknad och tryck på klockan.
+Koppla från {0}
+Inga anslutningar
+Här syns sajter som kan se din adress.
+Frånkoppling döljer adressen men återkallar inte tokentillåtelser. Kontrollera dem på revoke.cash.
+Öppna
+Om Skhovok
+För att uppdateringar ska installeras själva, låt Skhovok installera dem en gång.
+Tillåt
+Uppdatera automatiskt
+Ny version installeras medan appen är stängd
+Kontrollera nu
+Du har senaste versionen
+En uppdatering är ute
+Felrapport
+Om appen stängdes av sig själv
+Skhovok har inga konton och ingen spårning. För att se om det finns en ny version läser appen en fil och säger inget om dig. Noderna och tjänsterna nedan ser din adress och IP när appen frågar om saldot.
+Varifrån data kommer
+Priser och diagram
+Marknad och logotyper
+Blockkedjenoder
+Historik för Ethereum-nätverk
+Kontakt med sajter
+Insättningar
+Koden har inte granskats oberoende än. Börja med små belopp.
+Licenser
+Bara tekniska rader: när och var appen stängdes. Inga adresser, belopp, fraser eller nycklar. Bara du kan skicka hela rapporten.
+Frasen är sparad
+Frasen är inte sparad än
+Endast visning
+Skapa ny
+Med egen återställningsfras
+Fras, nyckel, adress eller kopia
+Använd den här plånboken
+Märke
+Märke {0}
+Adresser
+Hemligheter
+Sparat
+Skriv ner den nu
+Solana-adress
+Sökväg {0}
+Ta bort från telefonen
+Plånböcker räknar fram Solana-adressen olika. Är saldot tomt efter flytt, välj den andra sökvägen.
+Phantom, Solflare med flera
+Ta bort {0}
+Ta bort
+Ta bort {0}?
+Adressen försvinner bara från listan.
+Pengarna stannar på blockkedjan. Bara frasen eller nyckeln kan få tillbaka plånboken.
+Plånbokens fras är inte sparad. Tar du bort den är pengarna borta för alltid.
+Tillgångslista
+Lägg till token
+Token eller nätverk
+Lägg till en annan token
+Bitcoin har inga tokens
+Välj en plånbok med ett annat nätverk.
+Namn eller kontraktsadress
+Klistra in adress
+Sök på namn eller klistra in kontraktsadressen från projektets officiella sajt. Förfalskningar kan ha samma namn.
+Hittades inte
+Kontrollera nätverk och adress.
+{0} tillagd
+ · ej verifierad
+Finns redan i listan
+Lägg till kontakt
+Inga kontakter än
+Spara en adress under ett namn så slipper du kontrollera den varje gång.
+Ny kontakt
+Kontakt
+Adressen är fel.
+{0}: sparat
+Ta bort kontakt
+Stöd utvecklaren
+Skhovok är gratis och utan reklam
+Tack för att du är här
+Skhovok är gratis, utan reklam och egna avgifter. Har den varit till nytta kan du tacka med valfritt belopp.
+Hur mycket
+Med vad
+Inget mynt i plånboken är värt så mycket. Välj mindre eller kopiera en adress nedan.
+Eller kopiera en adress
+{0} och kompatibla nätverk
+Det är frivilligt och ändrar inget i appen. En överföring går inte att ångra.
+Som telefonen
+Beloppen är nu dolda i hela appen
+Hemskärmen syns utan PIN
+Håll in en tom plats på hemskärmen, välj Widgetar och hitta Skhovok.
+Telefonen nekade. Håll in en tom plats på hemskärmen och välj Widgetar.
+Ändra storlek på en widget genom att hålla in den och dra i kanten.
+Sälj
+Adressen kopieras åt dig. Klistra bara in den på sajten.
+Inget att sälja än
+Här syns mynt från din plånbok.
+Inget att köpa här
+Inget säljs för plånbokens nätverk.
+För att skicka {0} senare behöver du lite {1} på {2}. Köp det hellre först.
+Välj 
+I EU säljs {0} oftast inte med kort. Saknas det på sajten, köp USDC och byt.
+Att skicka USDC till försäljning kräver lite ETH till avgiften. Hämta det här först och sälj sedan resten.
+Pengarna går till ett kort i $ eller €. Första gången ber Mercuryo dig bekräfta din identitet.
+Betala med kort i $ eller €, eller med Google Pay. En ukrainsk bank nekar troligen ett hryvniakort.
+Spara din fras först
+Försvinner telefonen är det bara orden som ger pengarna tillbaka. Det tar en minut att skriva ner dem.
+Fyll på ändå
+Tryck på ”Sälj” på sajten
+Byt mynt på sajten
+byt till
+ märkt {0}
+Mercuryo öppnas på köp. Växla till ”Sälj” högst upp.
+Växla till ”Sälj” högst upp. Tryck sedan på BTC och välj {0}.
+Mercuryo öppnas alltid med BTC. Tryck på BTC och välj {0}. Adressen passar inget annat mynt.
+Klistra in beloppet {0} för att sälja allt. Det kopieras åt dig.
+Du har ingen {0} på {1} än. Utan den går {2} inte att skicka.
+Okej, öppna
+Mer 
+Fler mynt
+Behöver du ett annat? Hitta det i Marknad, där finns också ”Köp”.
+Till Marknad
+Köp ett annat mynt
+Redan i din plånbok
+Väntar på {0}
+Så fort Mercuryo skickar mynten syns de här.
+Kopiera adressen igen
+Öppna Mercuryo igen
+Gav Mercuryo en adress?
+Kopiera den på sajten och skicka härifrån exakt det belopp som visas.
+Kopiera hela beloppet
+Där: ”Sälj”, mynt 
+Nätverket på sajten måste vara {0}, annars går mynten förlorade.
+Byten går inte här
+Plånboken är bara för visning.
+Byten fungerar på Ethereum och kompatibla nätverk. Välj en plånbok med en sådan adress.
+Du har 
+Belopp {0}
+Du får
+Vänd
+Kurs
+Väg
+Tillåten avvikelse
+Ändra
+Förlorat på kurs och avgifter
+Ange ett belopp
+För lite {0}
+Granska bytet
+LI.FI hittar vägarna. Dess avgift ingår redan i beloppet, Skhovok lägger inte till något.
+Rör sig priset mer än så misslyckas bytet och nätverksavgiften är förbrukad.
+Välj en token
+Namn, symbol eller kontraktsadress
+Token hittades inte
+Kontrollera nätverket eller klistra in kontraktsadressen.
+allt
+Du får minst
+Du förlorar ungefär {0} av värdet. Prova ett mindre belopp eller ett annat par.
+Först får kontraktet använda exakt det här beloppet, sedan körs åtgärden. Nätverksavgiften betalas två gånger.
+Steg 1 av 2: väntar på tillåtelse…
+Steg 2 av 2: skickar…
+Håll in för att bekräfta
+priset blev sämre, uppdatera bytet
+En Ethereum-adress behövs
+Insättningar fungerar på Ethereum och kompatibla nätverk.
+Räntorna laddades inte. Kontrollera internet och öppna sidan igen.
+Arbetar nu
+Staking
+Insättningar i dollarmynt
+Räntorna ändras och är inte garanterade. Pengarna ligger i Lidos och Aaves kontrakt: hackas de kan pengarna gå förlorade.
+per år
+ETH-staking
+{0}-insättning
+Öppna Lido
+Ta ut
+per år med nuvarande ränta
+Arbetar redan: {0} {1}
+Uttag av stETH tar en till flera dagar. Enklast är att byta stETH mot ETH under Byt, direkt. Eller gör en begäran på Lidos sajt.
+Belopp, {0}
+Endast {0} tillgängligt
+{0} tillgängligt
+På en månad
+På ett år
+Så fungerar det
+Din ETH hjälper till att bekräfta Ethereums block. I gengäld får du stETH, som blir lite fler varje dag.
+Andra lånar mynten mot säkerhet och betalar ränta. Du kan ta ut när som helst så länge det finns lediga medel.
+Kontrollera insättningen
+Kontrollera uttaget
+Föråldrad
+Ny
+Nuvarande
+Laddar ner: {0} %
+Installerar. Skhovok stängs, öppna den sedan igen.
+Uppdatera
+Första gången ber telefonen om att få installera från Skhovok. Plånböcker och inställningar finns kvar.
+Telefonen låter inte Skhovok visa aviseringar.
+Inkommande pengar, betalningar och byten
+När hela summan är samlad
+När en ny version är ute
+Myntpriser
+Inga bevakas
+Bevakar: {0}
+Appen kollar ungefär var 15:e minut. Om telefonen sparar batteri kan aviseringen komma senare.
+Öppna Skhovok och skapa en plånbok
+Kl. 
+Visa belopp
+Dölj belopp
+Saldot är inte känt än
+Beloppet är dolt
+Kollar saldot
+Tryck på ögat för att visa
+Nätverk {0}. Tryck för att byta
+Kortets QR-kod, nätverk {0}
+Tryck för att sätta ett mål
+Nått!
+{0} sparat
+Uppdatera priser
+Hämtar priser
+Lime
+Mynta
+Natt
+Körsbär
+Himmel
+Former
+Sol
+Slät
+Flagga
+Telefon
+Dator
+Resa
+Hem
+Present
+Studier
+Dröm
+Mossa
+Mjölk
+Rosa
+Glas
+Gryning
+Ritning
+Summa, dagens förändring och knappar
+En QR-kod så att andra kan skicka pengar till dig
+Mål
+Hur mycket som redan är sparat
+Dina och sparade mynt
+Plånbokens summa, dagens förändring och knappar för att skicka, ta emot och skanna
+Hur mycket som är sparat till närmaste målet
+ord|ord
+plånbok|plånböcker
+mynt|mynt
+adress|adresser
+nätverk|nätverk
+bn
+md
+mn
+~{0} s
+~{0} h
+{0} s
+5 år
+Skhovok har inga konton och ingen spårning. Noderna och tjänsterna nedan ser din adress och IP när appen frågar om saldot.
+Integritetspolicy
+Nätverksavgiften ökade flera gånger om, så inget har signerats. Försök igen.
+Den här token finns inte på någon kontrollerad lista. En förfalskning kan ha vilket bekant namn som helst.
+Skhovok kunde inte kontrollera vad transaktionen gör. Godkänn den bara om du litar helt på webbplatsen.
+Vad som ändras
+Inget lämnar och inget kommer in.
+Efter detta kan kontraktet {0} ta dina {1}.
+Du ger och får inget tillbaka. Om det inte var meningen, neka.
+Byt till {0}
+Bytet till {0} på {1} pågår fortfarande.
+Visa
+Utan {1} kan du varken skicka eller byta {0} på {2}. Du behöver inte fylla på: lite av det du redan har räcker.
+Inget mynt för avgiften
+Mynt för avgifter
+Även när inget finns till avgiften
+Inte tillgängligt här
+Slå på nätverket du behöver i inställningarna.
+{0} finns i din plånbok
+Bytet misslyckades. Mynten är på väg tillbaka till din adress.
+Bytet blev inte av och alla mynt är fortfarande dina. Du kan försöka igen.
+Nu kan du skicka och byta på {0}.
+Oftast några minuter. Du kan stänga sidan, bytet blir klart av sig självt.
+Oftast under en minut. Om det inte går behåller du dina mynt.
+Inget att byta till {0}
+TRON tar bara avgifter i TRX, så TRON-tokens kan inte hjälpa sig själva. Ett mynt från ett annat nätverk eller lite TRX räcker.
+Det krävs ett annat mynt som går att byta och är värt minst några dollar.
+Köp med kort
+{0} går från {1}, där du kan betala avgiften. Om bytet misslyckas kommer mynten tillbaka till din adress.
+Bytet kräver ingen {0}: avgiften dras från {1}. Resten av dina mynt rörs inte.
+Vad du ger
+Priset är dåligt just nu. Prova en annan summa, ett annat mynt eller lite senare.
+Det här myntet kräver minst {0} dollar just nu. Välj en större summa eller ett annat mynt.
+Du saknar {0} till avgiften. Byt lite av det du har så kommer du tillbaka till den här betalningen.
+För en annan plånbok eller börs
+En kod med bara adressen
+Alla telefoners kamera öppnar koden: direkt i Skhovok eller på en sida där appen kan laddas ner.
+Nej
+Får sidan använda kameran?
+{0} vill använda kameran. Det behövs oftast för att bekräfta din identitet.
+Minimera
+Kopiera länken
+Öppna i en annan webbläsare
+Sidan öppnades inte
+Kontrollera internet och försök igen.
+Tillbaka till sidan
+Stäng sidan
+Om sidan saknar Google Pay öppnar du den i en annan webbläsare: knappen finns i menyn med tre punkter.
+Rikta kameran mot en QR-kod
+Galleri
+Ficklampa
+Urklipp är tomt.
+Statistik
+Månad
+All tid
+Den här plånboken
+Alla plånböcker
+Inga transaktioner under den här tiden
+Välj en längre period.
+Inget att räkna ännu
+Utgifter, avgifter och ditt favoritmynt visas här efter den första transaktionen.
+Avgifter
+Största köpet
+Med kort eller byte
+Avgifter per nätverk
+Pristjänsten svarade inte, så vissa belopp kan saknas.
+Transaktioner utan känt pris: {0}. De ingår inte i summorna.
+Historiken är inte läst ännu: {0}. Öppna den plånboken en minut så räknas den också.
+Beloppen använder priserna från dagen för varje transaktion och dagens valutakurs. Överföringar mellan dina egna plånböcker och byten är inte utgifter. Kortköp sparas från och med version 1.21.
+Spenderat
+Överföringar {0}, avgifter {1}
+Utgifter över tid. Mest: {0}
+Favoritmynt
+Det mesta du har haft
+Saldo den dagen
+Saldodiagram
+Vem du skickar till oftast
+senast {0}
+Min statistik
+Senaste 30 dagarna
+Senaste 12 månaderna
+Skickat till samma person
+transaktion|transaktioner
+gång|gånger
+Kassaskåpet är öppet
+{0} kan användas igen.
+{0} ligger i kassaskåpet, så detta stoppades.
+Be om pengar
+En kod eller länk med färdigt belopp
+Mål och kassaskåp
+Det finns pengar i kassaskåpet
+Lägg i kassaskåpet
+Kassaskåp
+I kassaskåpet
+Öppnas {0}
+Vad vill du lägga undan?
+Välj belopp och tid. Till dess låter Skhovok det inte skickas, bytas eller tas av en webbplats.
+Öppet. Pengarna kan användas igen.
+Öppnas tidigare: {0}
+Kvar: {0}
+Ta bort från listan
+Öppna tidigare
+Kassaskåpet fungerar bara i Skhovok på den här telefonen. Den som kan den hemliga frasen kan ta pengarna via en annan plånbok. Tar du bort Skhovok försvinner kassaskåpet, men pengarna finns kvar via frasen.
+Pengarna blir fria om ett dygn: {0}. Det ger dig tid att ändra dig eller märka att bedragare stressar dig.
+Öppna om ett dygn
+Håll stängt
+Lite {0} blir kvar utanför för avgifter.
+Hur länge
+Ett dygn
+En vecka
+Öppnas
+Före det går pengarna inte att nå.
+Behöver du pengarna tidigare öppnas kassaskåpet ett dygn efter att du bett om det.
+Lås kassaskåpet
+{0} till i kassaskåpet
+Du ombeds om
+Vem som ber
+enligt begäran
+Betala bara om du själv kommit överens om pengarna. En begäran kan ha vilket namn som helst.
+Den här plånboken är bara för visning. Välj en annan och öppna begäran igen.
+Den här plånboken fungerar inte med {0}. Välj en annan och öppna begäran igen.
+{0} är avstängt i inställningarna.
+Öppna Nätverk
+Det saknas {0} {1}. Du har {2} fritt.
+Vad vill du be om
+Skicka mig {0} (nätverk {1}) med Skhovok. Allt är redan ifyllt:
+QR-kod som ber om {0}
+Din vän skannar koden med kameran eller öppnar länken. I Skhovok finns myntet, beloppet och din adress redan, bara att godkänna. Utan Skhovok öppnas en sida där det kan laddas ner.
+Ändra beloppet
+Be om ett belopp
+Allt är ifyllt hos din vän
+Hur mycket vill du be om
+Din vän skickar exakt så här mycket {0}. Värdet kan ändras lite.
+Visa koden
+dag|dagar
+timme|timmar
+minut|minuter
+Uppdatera Skhovok
+Nya versioner och varningar från utvecklaren
+Nytt från Skhovok
+Varningar från utvecklaren
+En ny begäran kan göras en vecka efter den förra.
+Godkänt
+Räkna den här telefonen
+Enhetskod
+Till exempel: hittade ett fel, hjälpte till att översätta, berättade om Skhovok
+Inte tillgängligt just nu
+Inte den här gången
+En gång om dagen: version och språk. Inga adresser, belopp eller koder
+Belöning
+Skicka begäran
+Skickat till din adress
+Tack för att du hjälper Skhovok.
+Utvecklaren avgör vem som får och hur mycket, så belöningen är inte garanterad. Den här texten, enhetskoden {0} och din {1}-adress syns för utvecklaren, och en adress visar sitt saldo.
+Utvecklaren har stängt detta för din telefon. Du kan skicka dina pengar när som helst.
+Utvecklaren har stängt av detta tillfälligt för att laga något. Pengarna är säkra och det går att skicka.
+Utvecklaren läser den personligen. Svaret kommer hit och som avisering.
+Utvecklaren skickar pengarna personligen, det kan ta några dagar.
+Begäran är skickad
+Det är många begäranden i dag. Försök i morgon.
+Den här versionen är gammal. Uppdatera Skhovok till {0} så fungerar allt. Skicka och ta emot fungerar även nu.
+Vad belöningen är för
+Var du tar emot
+Du behöver en plånbok med en Ethereum- eller Solana-adress.
+Du behöver aldrig betala eller säga din fras för en belöning. Den som ber om det är en bedragare.
+Din förra begäran väntar ännu på svar.
+För hjälp åt Skhovok, utvecklaren avgör
+Skhovok har inga konton. Utvecklaren ser bara summor: hur många telefoner, vilka versioner, språk och länder. När appen kraschar skickas bara platsen i koden. Noderna och tjänsterna nedan ser din adress och IP när appen frågar efter saldo.
+Från en annan plånbok eller börs
+Tryck för att öppna Skhovok
+Din begäran har fått svar
+Din belöning är godkänd
+Din belöning är skickad
+En fråga från utvecklaren
+Utvecklaren har svarat
+Mynt och NFT finns nu här: svep från vänster till höger
+Tack för svaret
+Ditt svar
+Omröstningen är över.
+Skriv till utvecklaren
+Det här ser ut som en fras eller nyckel. Visa dem aldrig för någon, inte ens utvecklaren.
+Du har redan skrivit tre gånger i dag. Vi fortsätter i morgon.
+Det är redan många meddelanden i dag. Försök i morgon.
+Meddelanden tas inte emot just nu.
+Ditt meddelande
+Utvecklaren ser texten, enhetskoden {0} samt Skhovoks version och språk. Svaret kommer hit och som avisering.
+Utvecklarens svar
+Rapportera fel
+Bara version, Android och platsen i koden
+Det finns ett svar
+En fråga, en idé eller ett fel
+Tjänsten som tar avgiften i {0} svarar inte just nu. Dina pengar är säkra, försök lite senare.
+Den förra betalningen är fortfarande på väg. Vänta på den och försök igen.
+Avgiften i nätverket {0} är större än summan. Skicka mer.
+Meddelanden
+Lugnt just nu
+Här dyker Skhovoks meddelanden upp: uppdateringar, tips och varningar.
+Avgiften ≈ {0} går till nätverket, inte till oss
+Kommer fram: ≈ {0}
+Det finns ingen {0} till avgiften, så den tas från dina {1}. Tjänsten Pimlico betalar nätverket {2}. Skhovok tar ingenting.
+Den första betalningen av det här slaget ställer in din adress i nätverket en gång. Nyckeln och pengarna stannar hos dig.
+Avgiften går till nätverket {0}. Skhovok tar ingenting.
+Mottagaren får
+Från summan
+Utöver summan
+Lämnar plånboken
+Växlas
+resten sparas till avgiften
+Den här NFT:n är redan köpt eller borttagen från försäljning. Välj en annan.
+OpenSea säljer inte NFT:er till den här adressen. Dina pengar är trygga.
+Skhovok kunde inte kontrollera köpet och signerade det därför inte. Dina pengar är trygga.
+NFT köpt
+Hitta en samling
+Samlingar
+Det finns inga sådana samlingar just nu.
+Priser från {0}, {1}. Data från OpenSea
+Data från OpenSea
+från {0}
+Samling
+Lägsta pris
+Sålda på 24 h
+Ägare
+Till salu nu
+Inget är till salu just nu
+Titta in senare.
+Köp en NFT
+Den här plånboken är bara för visning och kan inte köpa.
+Du behöver ungefär {0} på nätverket {1} i ett och samma mynt: {2}.
+Inte tillräckligt med pengar
+OpenSeas avgift ingår redan i priset
+Visa andra
+Håll in för att köpa
+Priset har ändrats lite. Kontrollera det nya beloppet och håll in knappen igen.
+Hitta en skapare
+Bilderna laddades inte
+Dyrare
+Skapare
+Prova ett annat namn.
+Öppna i helskärm
+Skapare
+Din bild är godkänd
+Din bild har köpts
+Din bild godkändes inte
+”{0}” kan läggas ut till försäljning.
+NFT skapad
+Lägg upp din egen bild
+Mina bilder
+Godkänd, redo att säljas
+Sätt ett pris så kommer pengarna till dig
+Från folk med Skhovok
+Det här är din bild.
+Allt går till skaparen
+Granskas
+Inte godkänd
+Ett steg kvar
+Till salu
+Såld
+Inte längre till salu
+Du har redan skickat många bilder i dag. Försök i morgon.
+Det är redan för många bilder i dag. Försök i morgon.
+Priset måste vara mellan 0,10 $ och 100 000 $.
+Den här bilden passar inte. Välj en annan.
+Något har ändrats. Uppdatera sidan och försök igen.
+Nätverket ser inte din bild än. Försök om en minut.
+Kontrollera titeln och namnet: inga länkar eller långa koder.
+Ny bild
+Sälj en egen bild
+Har du ritat eller fotat den själv? Skicka in den, sätt ett pris, och efter granskning kan den köpas i Skhovok. Pengarna kommer direkt till din plånbok.
+Det finns inget galleri på telefonen.
+Skicka för granskning
+Skickad. Svaret kommer som en avisering.
+Den valda bilden
+Välj en bild
+Titel
+Skapare: namnet alla ser
+Pris i dollar
+Köparen betalar i USDT eller USDC. Allt är ditt, Skhovok tar inget.
+Skicka bara det du har gjort själv. Andras verk, intima bilder och våld godkänns inte. När bilden har godkänts finns den kvar på nätverket för alltid och ingen kan radera den.
+Utvecklaren tittar själv på varje bild. Du får en avisering när han svarar.
+Utvecklaren släppte inte in bilden på marknaden.
+Pengarna har kommit till din plånbok. Se historiken.
+Alla ser bilden på marknaden. När den köps kommer {0} till din plånbok.
+Ta bort från försäljning
+Bilden finns redan på nätverket. Nu återstår bara att lägga ut den till försäljning.
+Godkänd! Nu blir bilden en NFT i din plånbok och kan köpas.
+Lägg ut till försäljning
+Öppna plånboken som du skapade bilden med.
+För att skriva bilden till nätverket behövs lite USDT, USDC eller ETH på något av dessa: Base, Arbitrum, Optimism eller Ethereum.
+Steg 1 av 3: skriver bilden till nätverket…
+Steg 2 av 3: tillåter försäljningen…
+Steg 3 av 3: lägger ut på marknaden…
+Håll in för att ta bort
+Håll in för att lägga ut
+Bilden är på marknaden
+Nätverket tar avgift två gånger: för att skriva bilden och för att tillåta försäljningen. Den andra är mycket mindre.
+Sparande
+Arbetar: {0}
+Dina pengar arbetar
+Upp till {0} per år, rörlig ränta
+Mynt som ger ränta
+Lägg undan en summa ett tag
+Låst: {0}
+Arkiv
+Arkivet är tomt
+Hit kommer uppnådda mål, öppnade kassaskåp och uttagna insättningar.
+Uppnådda mål
+Öppnade kassaskåp
+Öppnades {0}
+Uttagna insättningar
+Så mycket har du redan. Ange en större summa
+{0} till skaparen, {1} till Skhovok
+Köparen betalar i USDT eller USDC. Skhovok tar {0} av priset.
+Du får {0}. Resten, {1}, är Skhovoks avgift.
+Skhovok är gratis och utan reklam. Det lever på {0} av bytena och {1} av bilderna som säljs här. Tacka gärna med valfri summa.
+LI.FI hittar vägarna. Dess avgift och Skhovoks är redan inräknade i det du får.
+Skhovoks avgift, {0}
+PIN, kopia, sajter
+Valuta, kontakter, nätverk
+Ikon, tema, språk
+Pengar, mål, priser
+Skriv
+En fråga eller ett fel
+För hjälp till Skhovok
+Om Skhovok, version {0}
+Säg tack
+Kopiera en adress
+Mitt tack
+Du har {0}
+Nyheter
+Behörigheter
+Aviseringar, kamera och mer i telefonens inställningar
+Steg {0} av {1}
+Kamera
+Jag säger till när pengar kommer in, en överföring är klar eller en uppdatering finns.
+För att skanna QR-koder. Kameran slås aldrig på av sig själv.
+Så att nya versioner installeras direkt från Skhovok. Telefonen öppnar sina inställningar: slå på reglaget där och kom tillbaka.
+Tomma: {0}

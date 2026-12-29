@@ -1,0 +1,1212 @@
+## 0
+{0} wacht
+Open Skhovok om het verzoek te zien
+Pincode gebruiken
+Maker van Skhovok
+De update kwam niet door de controle en is niet geïnstalleerd.
+Downloaden mislukt. Controleer internet en probeer opnieuw.
+Skhovok is bijgewerkt
+Je hebt nu versie {0}. Tik om te openen.
+Versie {0} is klaar
+Je hebt {0}. Tik om te installeren.
+Er is te weinig ruimte op de telefoon.
+De telefoon nam de update niet aan. Probeer opnieuw.
+{0}: grens bereikt
+De prijs is boven {0}
+De prijs is onder {0}
+{0} ontvangen
+{0} {1} ontvangen
+Verzonden
+Ruil gelukt
+Naar {0}. Het bewijs is klaar
+Het bewijs is klaar
+De transactie is mislukt
+{0} is nog van jou. Het netwerk kan kosten hebben gerekend.
+Doel bereikt: {0}
+Goed gedaan!
+Het hele bedrag is er: {0}
+Versie {0} is uit
+Je hebt {0}. Tik om bij te werken.
+Geld in en uit
+Updates
+Doelen
+Prijzen
+Verzoeken van sites
+Gekopieerd
+Geen browser om de pagina te openen
+~{0} min
+Vandaag
+Gisteren
+Te weinig {0} voor de kosten op {1}. Vul {0} aan en probeer opnieuw.
+Het saldo dekt bedrag en kosten niet.
+Het contract zou dit weigeren
+Te weinig. Het minimum van dit netwerk is {0}.
+Laat minstens {0} staan of verstuur alles.
+Deze token kan niet naar dat adres.
+Het netwerk nam het niet aan
+Nu geen route voor dit paar en bedrag. Kies een ander bedrag of token.
+De dienst is druk. Probeer het over een minuut.
+De dienst gaf fout {0}. Probeer opnieuw.
+Het antwoord van de dienst kwam niet door de veiligheidscontrole, dus is dit gestopt.
+Geen verbinding. Controleer internet en probeer opnieuw.
+## 50
+Er ging iets mis. Probeer opnieuw.
+Ethereum en compatibele
+Klaar: {0} {1} bevestigd
+De transactie {0} is mislukt
+Sluiten
+Terug
+Laden
+Wissen
+Niemand ruilt nu USDC voor deze munt. Probeer het later.
+Kopen
+USDC kopen
+ETH kopen
+Ruil voor
+Meer USDC kopen
+Prijs ophalen…
+Voor
+Route zoeken…
+De ruil kost
+minder dan een cent
+. De kaartkosten van Mercuryo komen erbij.
+Deze munt is niet via USDC te koop.
+Opnieuw proberen
+USDC met kaart
+Je hebt
+Op Base, gekocht bij Mercuryo
+Een beetje ETH voor de kosten
+Is er al
+De app haalt het uit de USDC
+Komt aan op
+Bij deze ruil verlies je veel. Kies een groter bedrag of andere munt.
+Om {0} later te versturen of verkopen heb je wat {1} op {2} nodig.
+Ruil de {0} die je hebt
+Zonder kaart,
+Klaar
+Nu
+Later
+Mijn portemonnee
+Mijn kaart
+Mijn QR-code
+Kaartinstellingen
+Delen
+Kopiëren
+Eén adres voor deze netwerken: {0}.
+Alleen voor het netwerk {0}.
+Het saldo is verborgen: een vriend in Skhovok ziet het niet. Met een adres kan niemand iets pakken.
+Wie de kaart scant ziet het saldo van dit adres, maar kan niets pakken.
+QR-code van {0}
+en meer
+Naam op de kaart
+Zichtbaar voor wie je de kaart toont
+## 100
+Saldo tonen
+Wie de kaart in Skhovok scant ziet het niet. Op de blockchain is een adres openbaar en eerder verstuurde plaatjes blijven zoals ze waren.
+Zichtbaar voor iedereen die de kaart scant
+Kleur
+Achtergrond
+Het adres {0} is gecontroleerd
+WalletConnect kon het adres niet controleren. Let op dat je zelf precies {0} hebt geopend.
+Het verzoek kwam niet van {0}, al zegt de site van wel. Het lijkt nep.
+Adres klopt niet
+Deze site is gemeld als oplichting. Weiger het verzoek.
+Oplichterssite
+Wachten op de site…
+Niet verbonden
+De code is verlopen of al gebruikt. Herlaad de site en scan een nieuwe.
+De site gebruikt WalletConnect versie 1, die niet meer werkt.
+WalletConnect weigerde de verbinding. Controleer datum en tijd van de telefoon.
+Geen verbinding met WalletConnect of de site. Controleer internet en probeer opnieuw.
+Begrepen
+Portemonnee verbinden?
+De site heeft een netwerk nodig dat Skhovok mist of dat uit staat. Zie Instellingen → Netwerken.
+Je hebt een portemonnee met Ethereum-adres nodig die kan ondertekenen.
+Wallet
+Netwerken:
+De site ziet het adres, saldo en de geschiedenis. Zonder jouw akkoord kan hij niets uitgeven.
+Weigeren
+Toch verbinden
+Verbinden ondanks het risico
+Verbinden
+Site verbinden
+Druk op de site op Connect wallet, kies WalletConnect en scan de code.
+Code scannen
+Of plak een wc:-link
+Dit is geen WalletConnect-link.
+Plakken
+Bericht ondertekenen?
+Toestemming geven?
+Versturen?
+Transactie goedkeuren?
+Dit is geen leesbare tekst. Onderteken alleen als je de site volledig vertrouwt.
+Met deze handtekening kan de site je tokens pakken zonder verdere transactie. Controleer wie wat krijgt.
+onbeperkt
+Toestemming om uit te geven
+Ontvanger
+Het contract kan altijd al je {0} pakken, ook toekomstige. Ga alleen akkoord op sites die je vertrouwt.
+Contract {0} krijgt controle over al je NFT's van deze collectie. Zo worden NFT's vaak gestolen.
+Je verstuurt
+Naar
+Meegestuurd
+Contract
+Testnetwerk
+## 150
+Netwerk
+Vasthouden
+Ondertekenen
+Minder tonen
+Alles tonen
+{0} van {1} ingevoerd
+Vingerafdruk of gezicht
+Wissen
+Te veel pogingen. Wacht
+{0} min
+De biometrie op deze telefoon is veranderd. Voer de pincode in en zet het weer aan in de instellingen.
+Verkeerde pincode.
+Pogingen over: {0}
+Welkom terug
+Voer je pincode in om de portemonnee te openen
+Bevestig dat jij het bent
+Skhovok
+Munten vallen in de schuilplaats
+Jouw crypto.\nJouw sleutels.
+Sleutels ontstaan en blijven alleen op deze telefoon. Zonder aanmelden.
+Portemonnee maken
+Ik heb er al een
+Nieuwe pincode
+Kies een pincode
+6 cijfers. Opent de app en bevestigt betalingen.
+Die pincode is makkelijk te raden. Kies een andere.
+Herhaal de pincode
+De pincodes verschillen. Begin opnieuw.
+Openen met vingerafdruk of gezicht?
+Dat gaat sneller. De pincode blijft werken.
+Aanzetten
+Niet nu
+Biometrie aanzetten
+Hoofd
+Portemonnee {0}
+Nieuwe portemonnee
+Maken
+Naam
+Lengte van de herstelzin
+12 woorden
+24 woorden
+Hierna zie je de woorden die deze portemonnee op elke telefoon openen. Leg pen en papier klaar.
+Eén portemonnee heeft adressen voor Bitcoin, Ethereum en compatibele netwerken, Solana en TRON.
+Kon het bestand niet lezen.
+“{0}” is geen BIP-39-woord. Controleer de spelling.
+Nu {0}. Een zin heeft er 12, 15, 18, 21 of 24.
+De controlesom klopt niet. Controleer de volgorde.
+Dit lijkt geen {0}-adres.
+Al toegevoegd: {0}.
+Portemonnee hersteld
+## 200
+Portemonnee toegevoegd
+Adres wordt gevolgd
+Het wachtwoord past niet bij dit bestand.
+Het bestand bevat geen portemonnees.
+Hersteld: {0}
+Dit is geen Skhovok-back-up.
+Deze sleutel werkt niet. Controleer of je alles hebt gekopieerd.
+Bestaande toevoegen
+Volgen
+Toevoegen
+Herstellen
+Zin
+Sleutel
+Adres
+Bestand
+Woorden met spaties ertussen
+Voer je zin alleen hier in. Geen helpdesk zal er ooit om vragen.
+Privésleutel
+WIF-formaat, begint met K of L
+Base58-tekst
+64 hex-tekens
+Je ziet saldo en geschiedenis, maar kunt niet versturen.
+Kies een back-upbestand
+Bestand gekozen
+Heet meestal skhovok-backup.json
+Er is geen bestanden-app op deze telefoon.
+Wachtwoord van de back-up
+Geheim tonen
+Herstelzin
+Opgeschreven, test me
+Later doen
+Wie dit ziet kan al het geld pakken. Schrijf het op papier, maak geen foto's. Zonder je notitie is het niet te herstellen.
+Zin bewaard. Je portemonnee is veilig.
+Korte controle
+Afronden
+Welk woord is nummer {0}?
+Goed
+Fout
+Jouw kaart
+Kaart
+Versturen
+“{0}” heeft in je contacten een ander adres. Controleer van wie de kaart is voor je verstuurt.
+Dit is het adres van de portemonnee die je nu gebruikt.
+Dit is je portemonnee “{0}”.
+Deze portemonnee is alleen om te bekijken en kan niet versturen.
+Kon het saldo niet laden.
+Geen antwoord van {0}. Er kan daar meer staan.
+Contact bewerken
+Bewaard als “{0}”
+In contacten bewaren
+## 250
+De kaart blijft bij jou
+Adres kopiëren
+Kaart delen
+Munten op de kaart
+Kaart zonder naam
+De eigenaar heeft het saldo verborgen
+Dit netwerk staat uit in de instellingen
+Saldo laden
+Saldo onbekend
+Saldo
+ETH halen voor 0,5 USDC
+De prijs is nu slecht. Probeer het iets later.
+De ruil ging niet door en al je USDC is nog van jou. Je kunt het opnieuw proberen.
+ETH voor kosten
+Houd vast om te ruilen
+Ruil bevestigen
+De ETH zit in je portemonnee
+Nu kun je USDC versturen en verkopen.
+Wachten op ETH
+Meestal binnen een minuut. Lukt het niet binnen een half uur, dan blijft je USDC bij jou.
+Je geeft
+Je krijgt ongeveer
+Minstens
+Netwerkkosten
+al inbegrepen
+Geruild door
+Je hebt al ETH op {0}, deze ruil is niet nodig.
+Je hebt minstens 0,5 USDC op {0} nodig.
+Voor deze ruil is geen ETH nodig. De toestemming geldt alleen voor deze 0,5 USDC, de rest blijft onaangeroerd.
+van
+Doel stellen
+Bereikt
+Nieuw doel
+Waar spaar je voor?
+Geef een naam en bedrag. Skhovok telt wat er is en wat ontbreekt.
+{0}% gespaard
+Doel bereikt. Goed gedaan!
+Bedragen zijn verborgen
+Wachten op de koers
+Nog nodig:
+. De datum was {0}
+. Tot {0} is {1} per week nodig
+Meerdere doelen kunnen hetzelfde geld tellen.
+Het geld blijft in de portemonnee en kan altijd worden uitgegeven. Het bedrag beweegt mee met de prijzen.
+Doel bewerken
+Waarvoor
+Hoeveel, {0}
+Voer het bedrag in cijfers in
+Wat tellen
+De hele portemonnee
+## 300
+Wanneer
+Geen datum
+Een maand
+3 maanden
+6 maanden
+Een jaar
+Bewaren
+Doel verwijderen
+Verzonden
+Ontvangen
+Ruil voor {0}
+Contracttoestemming
+Staking
+Inleg
+Opname
+NFT verzonden
+Annulering
+App-actie
+Wacht op bevestiging
+Kopieer dit adres niet
+Mislukt
+In behandeling
+Van
+Naar
+Je overboekingen zoeken
+De eerste keer duurt het tot een minuut. Ze verschijnen hier vanzelf.
+De geschiedenisdienst antwoordde niet: {0}. Dat betekent niet dat er geen overboekingen waren, en het saldo klopt nog.
+De geschiedenis is onvolledig: {0}. Sommige overboekingen waren niet te lezen.
+Nog geen geschiedenis
+Hier verschijnen ontvangsten, betalingen en ruilen.
+Hele geschiedenis
+Geschiedenis
+Alles
+In
+Uit
+Ruilen
+Markt
+Ruil
+Andere portemonnee
+QR scannen
+Instellingen
+Bedragen tonen
+Bedragen verbergen
+Bedragen verborgen. Tik om te tonen
+in 24 u
+Saldo controleren…
+Saldo onbekend: geen verbinding
+Hier komt het totaal van alles
+Opwaarderen
+Ontvangen
+## 350
+Verdienen
+De vorige keer sloot Skhovok door een fout. Het geld is veilig. Een rapport helpt om die te herstellen.
+Rapport tonen
+Zolang de zin niet is opgeschreven, betekent een verloren telefoon verloren geld.
+Bewaar je zin
+Nu doen
+Om {0} te versturen of ruilen heb je wat {1} op {2} nodig.
+Toevoegen
+Alleen bekijken: er is hier geen sleutel voor dit adres.
+Geen antwoord van {0}. Dit zijn de laatst bekende bedragen.
+Vernieuwen
+Bezit
+munten en NFT's
+Lijst beheren
+Munten
+Overig
+Samenstelling:
+Portemonnees
+Adressen
+Naar portemonnees
+· alleen bekijken
+Adressen van {0}
+Mijn adressen
+Beheren
+Tik op een adres om het te kopiëren
+{0} en nog {1}
+Het Ethereum-adres werkt ook op: {0}.
+Prijsmeldingen
+Munt zoeken
+Prijzen niet geladen
+Prijzen ophalen…
+Populair
+Mijn munten
+Mijn en bewaarde
+Alle munten
+in een week
+in 24 u
+Grootste
+Stijgend
+Dalend
+Niets gevonden
+Probeer een andere naam of symbool.
+Zoeken…
+Geen van de grote munten stijgt nu.
+Geen van de grote munten daalt nu.
+Prijzen van {0}, {1}. Gegevens van CoinGecko
+Gegevens van CoinGecko
+{0} niet meer bewaren
+{0} bewaren
+in 24 uur
+## 400
+in een maand
+in een jaar
+in 5 jaar
+Prijsgrafiek, verandering {0}
+Geen grafiek voor deze periode
+Dag
+Week
+Mnd
+Jaar
+Prijsmelding
+Kopen
+De prijs is niet geladen
+Je hebt
+Meldingen
+Boven
+Onder
+Deze munt kun je hier alleen volgen: Skhovok ondersteunt het netwerk nog niet.
+Laagste en hoogste 24 u
+Hoogste ooit
+Marktwaarde
+Nr. {0} van de munten
+Volume 24 u
+Prijsmelding {0}
+Nu {0}
+Prijs, {0}
+De melding komt één keer
+Als de prijs tot dit niveau stijgt
+Als de prijs tot dit niveau daalt
+De prijs wordt ongeveer elke 15 minuten bekeken
+Meer
+Contractadres kopiëren
+Verbergen in de lijst
+Dit is een testnetwerk. De munten zijn niets waard, handig om te oefenen.
+Nog geen NFT's
+Collecties zie je in portemonnees met een Ethereum-adres.
+Als je er een ontvangt op Ethereum of een compatibel netwerk, verschijnt die hier.
+Tokennummer
+NFT versturen
+Houd vast om te versturen
+Adres van ontvanger
+Geen Ethereum-adres.
+Scannen
+Betaling
+Ontvangst
+Bevestigd door het netwerk
+Nog niet bevestigd
+≈ {0} op dat moment
+Datum
+Van
+Transactie-ID
+## 450
+Gemaakt in Skhovok met gegevens van het netwerk {0}. Dit is geen bankdocument.
+Bewijs
+Bewijs bewaard
+Kon het bestand niet schrijven
+Kon niet delen
+PDF bewaren
+Er is geen bestanden-app op deze telefoon. Gebruik “Delen”.
+Dit is een link naar een site, geen adres.
+Deze code bevat geen portemonnee-adres.
+Geen QR-code in deze afbeelding.
+Cameratoegang nodig
+Of kies een schermafbeelding met QR-code uit de galerij.
+Camera toestaan
+Uit galerij kiezen
+Er is geen galerij op deze telefoon. Richt de camera op de code.
+Wat versturen
+Geen munten voor dit adres
+Het neemt alleen munten van {0} aan.
+Nog niets te versturen
+Vul eerst de portemonnee.
+Naam niet gevonden.
+Dit is een {0}-adres. {1} heeft een {2}-adres nodig.
+Het adres klopt niet. Controleer of je alles hebt gekopieerd.
+Ontvanger
+Volgende
+Adres of .eth-naam
+{0}-adres
+Contacten
+Mijn portemonnees
+Recent
+Bedrag
+Dit is meer dan je hebt
+Beschikbaar
+Tijd
+Goedkoper
+Normaal
+Sneller
+Controleren
+Betaling bevestigen
+Dit adres lijkt op een bekend adres, {0}, maar het midden verschilt. Zo vervalsen oplichters adressen. Vergelijk het helemaal.
+Mogelijk vervalst
+Dit is je eigen adres.
+Dit adres is een contract. Is het geen beurs of bekende app, dan kunnen munten er voor altijd vastzitten.
+Je hebt hier nog nooit heen gestuurd. Dit is niet terug te draaien, dus controleer het adres.
+De kosten betaal je in ETH en dat heb je nog niet. Ruil een halve dollar USDC en kom terug.
+Transactie annuleren
+Versnellen
+Bevestigd
+Wachten op het netwerk
+Lijkt op spam. Open geen links in de tokennaam en kopieer dit adres niet.
+## 500
+Duurt het lang? Verhoog de kosten of annuleer voor het netwerk het aanneemt.
+Versnellen
+Annuleren
+Wanneer
+Kosten
+Transactie-ID kopiëren
+Aan contacten toevoegen
+Opnieuw versturen
+Wat ontvangen
+Munt of netwerk
+{0} ontvangen
+Stuur hier alleen {0} op {1}. Munten van een ander netwerk kunnen verloren gaan.
+in Skhovok
+Beveiliging
+Pincode en biometrie
+Automatisch slot, betaalcontrole
+Back-up
+Alle portemonnees in één versleuteld bestand
+Verbonden sites
+Geld
+Valuta
+Netwerken
+App
+Uiterlijk
+Pictogram, thema, kleuren, beweging
+Widgets
+Saldo, kaart, doel en prijzen op het startscherm
+Taal
+Zoals de telefoon:
+Meldingen
+Geld, doelen, nieuws, prijzen
+Spam verbergen
+Onbekende tokens en lege overboekingen
+Kleine saldo's verbergen
+Bezit onder $ 1
+Over en updates
+Versie {0} is uit, je hebt {1}
+Versie {0}
+Thema
+Systeem
+Licht
+Donker
+Kleuren
+Eik
+Pruim
+Zee
+Lijsterbes
+Inkt
+Achtergrond
+Beweging
+## 550
+Trillen
+App-pictogram
+Het verandert zodra je naar het startscherm gaat. Verdwijnt het daar, sleep het dan terug uit de applijst.
+Meteen
+Na een minuut
+Na 5 minuten
+Na een uur
+Pincode wijzigen
+Huidige pincode
+Om te openen en bevestigen
+Voeg eerst een vingerafdruk of gezicht toe in de telefooninstellingen
+Automatisch slot
+Elke betaling bevestigen
+Pincode of biometrie voor het versturen
+Bevestiging uitzetten
+Schermafbeeldingen blokkeren
+Zinnen en sleutels zijn altijd beschermd
+Nu vergrendelen
+Alles op deze telefoon wissen
+Wanneer de pincode gevraagd wordt na het verlaten van de app
+Alle portemonnees wissen
+Wissen
+Houden
+Alle portemonnees wissen?
+De sleutels verdwijnen van deze telefoon. Alleen een zin of back-upbestand brengt het geld terug.
+\n\nZin niet bewaard:
+Back-up bewaard
+Bestand bewaren
+Back-up maken
+Het bestand bevat alle portemonnees en contacten. Bewaar het op Google Drive of een computer: zonder wachtwoord opent het niets.
+Wachtwoord
+Minstens 10 tekens
+Herhaal het wachtwoord
+De wachtwoorden verschillen.
+Een vergeten wachtwoord is niet te herstellen. Een zin op papier blijft het veiligst.
+Eigen node
+Om te oefenen
+Testnetwerk Sepolia
+Gratis munten zonder waarde
+Eigen nodes
+Standaard
+Node van {0}
+RPC-adres
+De node antwoordde niet. Er is een https-adres nodig.
+Deze node hoort bij een ander netwerk.
+Standaard gebruiken
+Geen meldingen
+Open een munt op het tabblad Markt en tik op de bel.
+{0} loskoppelen
+Geen verbindingen
+## 600
+Hier komen sites die je adres kunnen zien.
+Loskoppelen verbergt je adres, maar trekt geen tokentoestemmingen in. Controleer die op revoke.cash.
+Openen
+Over Skhovok
+Laat Skhovok één keer updates installeren, dan gaat het daarna vanzelf.
+Toestaan
+Automatisch bijwerken
+Een nieuwe versie installeert zich als de app dicht is
+Nu controleren
+Je hebt de nieuwste versie
+Er is een update
+Foutrapport
+Als de app vanzelf is gesloten
+Skhovok heeft geen accounts en volgt je niet. Voor een nieuwe versie leest de app één bestand en vertelt niets over jou. De nodes en diensten hieronder zien je adres en IP als de app het saldo opvraagt.
+Waar de gegevens vandaan komen
+Prijzen en grafieken
+Markt en logo's
+Blockchain-nodes
+Geschiedenis op Ethereum-netwerken
+Verbinding met sites
+Inleg
+De code is nog niet onafhankelijk gecontroleerd. Begin met kleine bedragen.
+Licenties
+Alleen technische regels: wanneer en waar de app sloot. Geen adressen, bedragen, zinnen of sleutels. Alleen jij kunt het hele rapport versturen.
+Zin bewaard
+Zin nog niet bewaard
+Alleen bekijken
+Nieuwe maken
+Met een eigen herstelzin
+Zin, sleutel, adres of back-upbestand
+Deze portemonnee gebruiken
+Teken
+Teken {0}
+Adressen
+Geheimen
+Bewaard
+Schrijf hem nu op
+Solana-adres
+Pad {0}
+Van deze telefoon verwijderen
+Portemonnees leiden het Solana-adres verschillend af. Is het saldo leeg na de overstap, kies dan het andere pad.
+Phantom, Solflare en andere
+{0} verwijderen
+Verwijderen
+{0} verwijderen?
+Het adres gaat alleen uit de lijst.
+Het geld blijft op de blockchain. Alleen de zin of sleutel brengt de portemonnee terug.
+De zin van deze portemonnee is niet bewaard. Verwijder je hem, dan is het geld voorgoed weg.
+Bezittingenlijst
+Token toevoegen
+## 650
+Token of netwerk
+Andere token toevoegen
+Bitcoin heeft geen tokens
+Kies een portemonnee met een ander netwerk.
+Naam of contractadres
+Adres plakken
+Zoek op naam of plak het contractadres van de officiële site van het project. Vervalsingen kunnen dezelfde naam hebben.
+Niet gevonden
+Controleer het netwerk en het adres.
+{0} toegevoegd
+· niet gecontroleerd
+Staat al in de lijst
+Contact toevoegen
+Nog geen contacten
+Bewaar een adres onder een naam, dan hoef je het niet steeds te controleren.
+Nieuw contact
+Contact
+Het adres klopt niet.
+{0}: bewaard
+Contact verwijderen
+Steun de maker
+Skhovok is gratis en zonder reclame
+Fijn dat je er bent
+Skhovok is gratis, zonder reclame of eigen kosten. Heb je er iets aan, dan kun je met elk bedrag bedanken.
+Hoeveel
+Waarmee
+Geen munt in deze portemonnee is zoveel waard. Kies minder of kopieer hieronder een adres.
+Of kopieer een adres
+{0} en compatibele netwerken
+Dit is vrijwillig en verandert niets in de app. Een overboeking is niet terug te draaien.
+Zoals de telefoon
+Bedragen zijn nu in de hele app verborgen
+Het startscherm is zichtbaar zonder pincode
+Houd een lege plek op het startscherm vast, kies Widgets en zoek Skhovok.
+De telefoon weigerde. Houd een lege plek op het startscherm vast en kies Widgets.
+Houd een widget vast en sleep de rand om de grootte te wijzigen.
+Verkopen
+Het adres wordt voor je gekopieerd. Plak het op de site.
+Nog niets te verkopen
+Hier verschijnen munten uit je portemonnee.
+Hier is niets te koop
+Voor de netwerken van deze portemonnee is er geen aanbod.
+Om {0} later te versturen heb je wat {1} op {2} nodig. Koop dat liever eerst.
+Kies
+In de EU is {0} meestal niet met een kaart te koop. Heeft de site het niet, koop dan USDC en ruil.
+USDC versturen voor verkoop kost wat ETH. Haal dat eerst hier en verkoop dan de rest.
+Het geld gaat naar een kaart in $ of €. De eerste keer vraagt Mercuryo je identiteit te bevestigen.
+Betaal met een kaart in $ of €, of met Google Pay. Een Oekraïense bank weigert een hryvnia-kaart waarschijnlijk.
+Bewaar eerst je zin
+Raakt de telefoon kwijt, dan brengen alleen deze woorden het geld terug. Opschrijven kost een minuut.
+## 700
+Toch opwaarderen
+Tik op de site op “Verkopen”
+Wijzig de munt op de site
+wijzig naar
+met label {0}
+Mercuryo opent bij kopen. Schakel bovenaan naar “Verkopen”.
+Schakel bovenaan naar “Verkopen”. Tik dan op BTC en kies {0}.
+Mercuryo opent altijd met BTC. Tik daar op BTC en kies {0}. Het adres past bij geen andere munt.
+Plak het bedrag {0} om alles te verkopen. Het wordt voor je gekopieerd.
+Je hebt nog geen {0} op {1}. Zonder dat kan {2} niet worden verstuurd.
+Begrepen, openen
+Nog
+Meer munten
+Een andere nodig? Zoek hem in de Markt, daar staat ook “Kopen”.
+Naar de Markt
+Andere munt kopen
+Al in je portemonnee
+Wachten op {0}
+Zodra Mercuryo de munten stuurt, verschijnen ze hier.
+Adres nog eens kopiëren
+Mercuryo opnieuw openen
+Gaf Mercuryo een adres?
+Kopieer het op de site en stuur vanaf hier precies het getoonde bedrag.
+Volledig bedrag kopiëren
+Daar: “Verkopen”, munt
+Het netwerk op de site moet {0} zijn, anders gaan de munten verloren.
+Ruilen kan hier niet
+Deze portemonnee is alleen om te bekijken.
+Ruilen werkt op Ethereum en compatibele netwerken. Kies een portemonnee met zo'n adres.
+Je hebt
+Bedrag {0}
+Je krijgt
+Omdraaien
+Koers
+Route
+Toegestane afwijking
+Wijzigen
+Verlies door koers en kosten
+Voer een bedrag in
+Te weinig {0}
+Ruil controleren
+LI.FI zoekt de routes. De kosten zitten al in het bedrag, Skhovok rekent niets extra.
+Beweegt de prijs meer dan dit, dan mislukt de ruil en zijn de netwerkkosten weg.
+Kies een token
+Naam, symbool of contractadres
+Token niet gevonden
+Controleer het netwerk of plak het contractadres.
+alles
+Je krijgt minstens
+Je verliest ongeveer {0} van de waarde. Probeer een kleiner bedrag of ander paar.
+## 750
+Eerst mag het contract precies dit bedrag gebruiken, daarna volgt de actie. Je betaalt de netwerkkosten twee keer.
+Stap 1 van 2: wachten op toestemming…
+Stap 2 van 2: versturen…
+Houd vast om te bevestigen
+de prijs werd slechter, vernieuw de ruil
+Er is een Ethereum-adres nodig
+Inleg werkt op Ethereum en compatibele netwerken.
+Rentes niet geladen. Controleer internet en open deze pagina opnieuw.
+Nu aan het werk
+Staking
+Inleg in dollarmunten
+De rente beweegt en is niet gegarandeerd. Het geld zit in contracten van Lido en Aave: bij een hack kan het verloren gaan.
+per jaar
+ETH-staking
+{0}-inleg
+Lido openen
+Opnemen
+per jaar bij de huidige rente
+Al aan het werk: {0} {1}
+stETH opnemen duurt een tot enkele dagen. Het makkelijkst ruil je stETH meteen voor ETH op het tabblad Ruil. Of doe een verzoek op de site van Lido.
+Bedrag, {0}
+Slechts {0} beschikbaar
+{0} beschikbaar
+In een maand
+In een jaar
+Zo werkt het
+Je ETH helpt Ethereum-blokken te bevestigen. Je krijgt er stETH voor, dat elke dag een beetje groeit.
+Anderen lenen de munten tegen onderpand en betalen rente. Je kunt altijd opnemen zolang de pool vrij geld heeft.
+Inleg controleren
+Opname controleren
+Verouderd
+Nieuw
+Actueel
+Downloaden: {0}%
+Installeren. Skhovok sluit, open het daarna weer.
+Bijwerken
+De eerste keer vraagt de telefoon of Skhovok mag installeren. Portemonnees en instellingen blijven staan.
+De telefoon laat Skhovok geen meldingen tonen.
+Ontvangsten, betalingen en ruilen
+Als het hele bedrag er is
+Als er een nieuwe versie is
+Muntprijzen
+Geen gevolgd
+Gevolgd: {0}
+De app kijkt ongeveer elke 15 minuten. Bespaart de telefoon batterij, dan kan een melding later komen.
+Open Skhovok en maak een portemonnee
+Stand
+Bedrag tonen
+Bedrag verbergen
+Saldo nog onbekend
+## 800
+Het bedrag is verborgen
+Saldo controleren
+Tik op het oog om te tonen
+Netwerk {0}. Tik om te wisselen
+QR-code van de kaart, netwerk {0}
+Tik om een doel te stellen
+Bereikt!
+{0} gespaard
+Prijzen vernieuwen
+Prijzen ophalen
+Limoen
+Munt
+Nacht
+Kers
+Lucht
+Vormen
+Zon
+Effen
+Vlag
+Telefoon
+Computer
+Reis
+Thuis
+Cadeau
+Studie
+Droom
+Mos
+Melk
+Roze
+Glas
+Dageraad
+Blauwdruk
+Totaal, dagverandering en knoppen
+Een QR-code zodat anderen je geld sturen
+Doel
+Hoeveel er al is gespaard
+Jouw en bewaarde munten
+Totaal, dagverandering en knoppen om te versturen, ontvangen en scannen
+Hoeveel er is gespaard voor het dichtstbijzijnde doel
+woord|woorden
+portemonnee|portemonnees
+munt|munten
+adres|adressen
+netwerk|netwerken
+bln.
+mld.
+mln.
+~{0} s
+~{0} u
+{0} s
+## 850
+5 j.
+Skhovok heeft geen accounts en volgt je niet. De nodes en diensten hieronder zien je adres en IP als de app het saldo opvraagt.
+Privacybeleid
+De netwerkkosten zijn meerdere keren hoger geworden, dus er is niets ondertekend. Probeer het opnieuw.
+Dit token staat op geen enkele gecontroleerde lijst. Een vervalsing kan elke bekende naam krijgen.
+Skhovok kon niet nagaan wat deze transactie doet. Keur haar alleen goed als je de site volledig vertrouwt.
+Wat er verandert
+Er gaat niets uit en er komt niets binnen.
+Hierna kan contract {0} je {1} afschrijven.
+Je geeft iets en krijgt er niets voor terug. Was dat niet de bedoeling, weiger dan.
+Wissel voor {0}
+De wissel voor {0} op {1} loopt nog.
+Tonen
+Zonder {1} kun je {0} op {2} niet versturen of wisselen. Opwaarderen hoeft niet: een beetje van wat je al hebt is genoeg.
+Geen munt voor de kosten
+Munt voor kosten
+Ook als je niets hebt voor de kosten
+Hier niet beschikbaar
+Zet het gewenste netwerk aan in de instellingen.
+{0} staat in je wallet
+De wissel is mislukt. De munten komen terug naar je adres.
+De wissel ging niet door en al je munten zijn nog van jou. Je kunt het opnieuw proberen.
+Nu kun je versturen en wisselen op {0}.
+Meestal een paar minuten. Je kunt deze pagina sluiten; de wissel wordt vanzelf afgerond.
+Meestal binnen een minuut. Lukt het niet, dan houd je je munten.
+Niets om te wisselen voor {0}
+TRON rekent kosten alleen in TRX, dus TRON-tokens kunnen zichzelf niet helpen. Een munt van een ander netwerk of wat TRX volstaat.
+Er is een andere wisselbare munt nodig ter waarde van minstens een paar dollar.
+Kopen met kaart
+{0} vertrekt vanaf {1}, waar je de kosten kunt betalen. Mislukt de wissel, dan komen de munten terug naar je adres.
+Voor deze wissel is geen {0} nodig: de kosten gaan van je {1} af. De rest van je munten blijft onaangeroerd.
+Wat geef je
+De prijs is nu slecht. Probeer een ander bedrag, een andere munt of iets later.
+Voor deze munt is nu minstens {0} dollar nodig. Kies een groter bedrag of een andere munt.
+Je hebt te weinig {0} voor de kosten. Wissel een beetje van wat je hebt en je keert terug naar deze betaling.
+Voor een andere wallet of beurs
+Een code met alleen het adres
+De camera van elke telefoon opent deze code: direct in Skhovok of op een pagina waar je het kunt downloaden.
+Nee
+Mag de site de camera gebruiken?
+{0} wil de camera gebruiken. Meestal is dat nodig om je identiteit te bevestigen.
+Minimaliseren
+Link kopiëren
+Openen in een andere browser
+De pagina is niet geopend
+Controleer het internet en probeer het opnieuw.
+Terug naar de pagina
+Pagina sluiten
+Staat Google Pay niet op de pagina, open die dan in een andere browser: de knop zit in het menu met drie puntjes.
+Richt de camera op een QR-code
+## 900
+Galerij
+Zaklamp
+Het klembord is leeg.
+Statistieken
+Maand
+Altijd
+Deze wallet
+Alle wallets
+Geen transacties in deze periode
+Kies een langere periode.
+Nog niets te tellen
+Uitgaven, kosten en je favoriete munt verschijnen hier na de eerste transactie.
+Kosten
+Grootste aankoop
+Met kaart of ruil
+Kosten per netwerk
+De prijsdienst antwoordde niet, dus sommige bedragen kunnen ontbreken.
+Transacties zonder bekende prijs: {0}. Ze zitten niet in de totalen.
+De geschiedenis is nog niet gelezen: {0}. Open die wallet een minuut, dan telt hij ook mee.
+De bedragen gebruiken de prijzen van de dag van elke transactie en de wisselkoers van vandaag. Overboekingen tussen je eigen wallets en ruilen zijn geen uitgaven. Kaartaankopen worden onthouden sinds versie 1.21.
+Uitgegeven
+Overboekingen {0}, kosten {1}
+Uitgaven door de tijd. Het meest: {0}
+Favoriete munt
+Het meeste dat je ooit had
+Saldo op die dag
+Saldografiek
+Aan wie je het vaakst stuurt
+laatst {0}
+Mijn statistieken
+Laatste 30 dagen
+Laatste 12 maanden
+Naar dezelfde persoon gestuurd
+transactie|transacties
+keer|keer
+De kluis is open
+{0} kun je weer uitgeven.
+{0} ligt in de kluis, daarom is dit gestopt.
+Geld vragen
+Een code of link met het bedrag
+Doelen en kluis
+Er ligt geld in de kluis
+In de kluis leggen
+Kluis
+In de kluis
+Gaat open {0}
+Wat wil je opzij leggen?
+Kies een bedrag en een tijd. Tot dan laat Skhovok het niet versturen, ruilen of aan een site geven.
+Open. Dit geld kun je weer uitgeven.
+Gaat eerder open: {0}
+## 950
+Nog {0}
+Uit de lijst halen
+Eerder openen
+De kluis werkt alleen in Skhovok op deze telefoon. Wie de geheime zin kent, kan het geld via een andere wallet pakken. Verwijder je Skhovok, dan is de kluis weg en blijft het geld bij de zin.
+Het geld is over een dag vrij: {0}. Zo heb je tijd om je te bedenken of te merken dat oplichters je opjagen.
+Over een dag openen
+Dicht laten
+Een beetje {0} blijft buiten de kluis voor kosten.
+Voor hoelang
+Een dag
+Een week
+Gaat open
+Eerder kun je niet bij het geld.
+Heb je het geld eerder nodig, dan gaat de kluis een dag na je verzoek open.
+Kluis sluiten
+Nog {0} in de kluis
+Er wordt je gevraagd om
+Wie vraagt
+volgens het verzoek
+Betaal alleen als je dit geld zelf hebt afgesproken. In een verzoek kan elke naam staan.
+Deze wallet is alleen om te bekijken. Kies een andere en open het verzoek opnieuw.
+Deze wallet werkt niet met {0}. Kies een andere en open het verzoek opnieuw.
+{0} staat uit in de instellingen.
+Netwerken openen
+Je komt {0} {1} tekort. Je hebt {2} vrij.
+Wat wil je vragen
+Stuur me {0} (netwerk {1}) met Skhovok. Alles is al ingevuld:
+QR-code die om {0} vraagt
+Je vriend scant de code met de camera of opent de link. In Skhovok staan de munt, het bedrag en je adres al klaar, alleen bevestigen nog. Zonder Skhovok opent een pagina om het te downloaden.
+Bedrag wijzigen
+Een bedrag vragen
+Bij je vriend is alles ingevuld
+Hoeveel wil je vragen
+Je vriend stuurt precies zoveel {0}. De waarde kan iets veranderen.
+Code tonen
+dag|dagen
+uur|uur
+minuut|minuten
+Werk Skhovok bij
+Nieuwe versies en waarschuwingen van de ontwikkelaar
+Skhovok-nieuws
+Waarschuwingen van de ontwikkelaar
+Een nieuw verzoek kan een week na het vorige.
+Goedgekeurd
+Tel deze telefoon mee
+Apparaatcode
+Bijvoorbeeld: fout gevonden, geholpen met vertalen, over Skhovok verteld
+Nu niet beschikbaar
+Deze keer niet
+Eén keer per dag: versie en taal. Geen adressen, bedragen of code
+## 1000
+Beloning
+Verzoek versturen
+Naar je adres gestuurd
+Bedankt dat je Skhovok helpt.
+De ontwikkelaar beslist wie wat krijgt, dus een beloning is niet zeker. Die ziet deze tekst, apparaatcode {0} en je {1}-adres, en een adres toont het saldo.
+De ontwikkelaar heeft dit voor jouw telefoon gesloten. Je geld kun je altijd versturen.
+De ontwikkelaar heeft dit tijdelijk uitgezet om iets te repareren. Het geld is veilig en versturen werkt.
+De ontwikkelaar leest het zelf. Het antwoord komt hier en als melding.
+De ontwikkelaar stuurt het geld zelf, dat kan een paar dagen duren.
+Verzoek verstuurd
+Er zijn vandaag veel verzoeken. Probeer het morgen.
+Deze versie is verouderd. Werk Skhovok bij naar {0} en alles werkt weer. Versturen en ontvangen werken ook nu.
+Waarvoor de beloning is
+Waar ontvangen
+Je hebt een wallet met een Ethereum- of Solana-adres nodig.
+Voor een beloning hoef je nooit te betalen of je zin te noemen. Wie dat vraagt, is een oplichter.
+Je vorige verzoek wacht nog op antwoord.
+Voor hulp aan Skhovok, de ontwikkelaar beslist
+Skhovok heeft geen accounts. De ontwikkelaar ziet alleen totalen: hoeveel telefoons, welke versies, talen en landen. Als de app vastloopt, wordt alleen de plek in de code verstuurd. De nodes en diensten hieronder zien je adres en IP als de app een saldo opvraagt.
+Vanuit een andere wallet of beurs
+Tik om Skhovok te openen
+Er is antwoord op je verzoek
+Je beloning is goedgekeurd
+Je beloning is verstuurd
+Een vraag van de ontwikkelaar
+De ontwikkelaar heeft geantwoord
+Munten en NFT's staan nu hier: veeg van links naar rechts
+Bedankt voor je antwoord
+Jouw antwoord
+De peiling is voorbij.
+Schrijf de ontwikkelaar
+Dit lijkt op een zin of sleutel. Laat die aan niemand zien, ook niet aan de ontwikkelaar.
+Je hebt vandaag al drie keer geschreven. Morgen verder.
+Er zijn vandaag al veel berichten. Probeer het morgen.
+Berichten worden nu niet aangenomen.
+Je bericht
+De ontwikkelaar ziet de tekst, de apparaatcode {0} en de versie en taal van Skhovok. Het antwoord komt hier en als melding.
+Antwoord van de ontwikkelaar
+Fouten melden
+Alleen versie, Android en de plek in de code
+Er is een antwoord
+Een vraag, idee of fout
+De dienst die de kosten in {0} int, reageert nu niet. Je geld is veilig, probeer het wat later.
+De vorige transactie is nog onderweg. Wacht erop en probeer het opnieuw.
+De kosten van het netwerk {0} zijn hoger dan dit bedrag. Verstuur meer.
+Berichten
+Alles rustig
+Hier verschijnen berichten van Skhovok: updates, tips en waarschuwingen.
+De kosten ≈ {0} zijn voor het netwerk, niet voor ons
+Komt aan: ≈ {0}
+## 1050
+Er is geen {0} voor de kosten, dus die gaan van je {1} af. De dienst Pimlico betaalt het netwerk {2}. Skhovok neemt niets.
+De eerste betaling op deze manier stelt je adres op dit netwerk eenmalig in. De sleutel en het geld blijven bij jou.
+Deze kosten gaan naar het netwerk {0}. Skhovok neemt niets.
+De ontvanger krijgt
+Van het bedrag
+Erbovenop
+Gaat uit de wallet
+Wordt gewisseld
+de rest blijft voor de kosten
+Deze NFT is al gekocht of uit de verkoop gehaald. Kies een andere.
+OpenSea verkoopt geen NFT's aan dit adres. Je geld is veilig.
+Skhovok kon deze aankoop niet controleren en heeft hem daarom niet ondertekend. Je geld is veilig.
+NFT gekocht
+Collectie zoeken
+Collecties
+Zulke collecties zijn er nu niet.
+Prijzen van {0}, {1}. Gegevens van OpenSea
+Gegevens van OpenSea
+vanaf {0}
+Collectie
+Laagste prijs
+Verkocht in 24 u
+Eigenaren
+Nu te koop
+Er is nu niets te koop
+Kijk later nog eens.
+NFT kopen
+Deze wallet is alleen om te bekijken en kan niet kopen.
+Je hebt ongeveer {0} nodig op het netwerk {1} in één munt: {2}.
+Niet genoeg geld
+De kosten van OpenSea zitten al in de prijs
+Andere tonen
+Houd vast om te kopen
+De prijs is een beetje veranderd. Controleer het nieuwe bedrag en houd de knop nog eens vast.
+Maker zoeken
+De plaatjes zijn niet geladen
+Duurder
+Makers
+Probeer een andere naam.
+Openen op volledig scherm
+Maker
+Je plaatje is goedgekeurd
+Je plaatje is gekocht
+Je plaatje is niet goedgekeurd
+„{0}” kan te koop worden gezet.
+NFT gemaakt
+Zet je eigen plaatje te koop
+Mijn plaatjes
+Goedgekeurd, klaar voor verkoop
+Bepaal een prijs, het geld is voor jou
+## 1100
+Van mensen met Skhovok
+Dit is jouw plaatje.
+Alles gaat naar de maker
+Wordt bekeken
+Niet goedgekeurd
+Nog één stap
+Te koop
+Verkocht
+Uit de verkoop
+Je hebt vandaag al veel plaatjes gestuurd. Probeer het morgen.
+Er zijn vandaag al te veel plaatjes. Probeer het morgen.
+De prijs moet tussen $ 0,10 en $ 100.000 liggen.
+Dit plaatje is niet geschikt. Kies een ander.
+Er is iets veranderd. Ververs de pagina en probeer het opnieuw.
+Het netwerk ziet je plaatje nog niet. Probeer het over een minuut.
+Controleer de titel en de naam: geen links of lange codes.
+Nieuw plaatje
+Verkoop een eigen plaatje
+Zelf getekend of gefotografeerd? Stuur het op, bepaal een prijs, en na controle kan men het in Skhovok kopen. Het geld komt direct in je wallet.
+Er is geen galerij op deze telefoon.
+Ter controle sturen
+Verstuurd. Het antwoord komt als melding.
+Het gekozen plaatje
+Kies een plaatje
+Titel
+Maker: de naam die iedereen ziet
+Prijs in dollars
+De koper betaalt in USDT of USDC. Alles is voor jou, Skhovok neemt niets.
+Stuur alleen wat je zelf hebt gemaakt. Andermans werk, intieme beelden en geweld worden niet goedgekeurd. Na goedkeuring blijft het plaatje voorgoed op het netwerk en kan niemand het verwijderen.
+De ontwikkelaar bekijkt elk plaatje zelf. Als hij antwoordt, krijg je een melding.
+De ontwikkelaar heeft dit plaatje niet op de markt toegelaten.
+Het geld staat in je wallet. Kijk in de geschiedenis.
+Iedereen ziet het plaatje op de markt. Als het wordt gekocht, komt {0} in je wallet.
+Uit de verkoop halen
+Het plaatje staat al op het netwerk. Het hoeft alleen nog te koop gezet te worden.
+Goedgekeurd! Nu wordt het plaatje een NFT in je wallet en kan men het kopen.
+Te koop zetten
+Open de wallet waarmee je dit plaatje hebt gemaakt.
+Om het plaatje op het netwerk te zetten is wat USDT, USDC of ETH nodig op een van deze: Base, Arbitrum, Optimism of Ethereum.
+Stap 1 van 3: plaatje op het netwerk zetten…
+Stap 2 van 3: verkoop toestaan…
+Stap 3 van 3: op de markt zetten…
+Houd vast om weg te halen
+Houd vast om te verkopen
+Het plaatje staat op de markt
+Het netwerk rekent twee keer kosten: voor het plaatsen en voor het toestaan van de verkoop. De tweede keer is het veel minder.
+Sparen
+Aan het werk: {0}
+Je geld is aan het werk
+Tot {0} per jaar, variabele rente
+## 1150
+Munten die rente opleveren
+Leg een bedrag een tijd opzij
+Vastgezet: {0}
+Archief
+Het archief is leeg
+Hier komen behaalde doelen, geopende kluizen en opgenomen inleg.
+Behaalde doelen
+Geopende kluizen
+Geopend {0}
+Opgenomen inleg
+Zoveel heb je al. Vul een hoger bedrag in
+{0} voor de maker, {1} voor Skhovok
+De koper betaalt in USDT of USDC. Skhovok houdt {0} van de prijs.
+Je krijgt {0}. De rest, {1}, is de vergoeding van Skhovok.
+Skhovok is gratis en zonder reclame. Het leeft van {0} van de wissels en {1} van de hier verkochte plaatjes. Bedank gerust met elk bedrag.
+LI.FI zoekt de routes. De kosten van LI.FI en Skhovok zijn al verwerkt in wat je krijgt.
+Vergoeding van Skhovok, {0}
+Pincode, kopie, sites
+Valuta, contacten, netwerken
+Pictogram, thema, taal
+Geld, doelen, prijzen
+Schrijven
+Een vraag of een fout
+Voor hulp aan Skhovok
+Over Skhovok, versie {0}
+Bedanken
+Adres kopiëren
+Mijn dank
+Je hebt {0}
+Wat is er nieuw
+Machtigingen
+Meldingen, camera en meer in de telefooninstellingen
+Stap {0} van {1}
+Camera
+Ik laat het weten als er geld binnenkomt, een overboeking klaar is of er een update is.
+Om QR-codes te scannen. De camera gaat nooit vanzelf aan.
+Zo worden nieuwe versies direct vanuit Skhovok geïnstalleerd. De telefoon opent zijn instellingen: zet daar de schakelaar aan en kom terug.
+Leeg: {0}

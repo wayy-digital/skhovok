@@ -1,0 +1,1212 @@
+## 0
+{0} așteaptă
+Deschide Skhovok ca să vezi cererea
+Folosește PIN-ul
+Creatorul Skhovok
+Actualizarea nu a trecut verificarea, așa că nu a fost instalată.
+Descărcarea a eșuat. Verifică internetul și încearcă din nou.
+Skhovok este actualizat
+Acum ai versiunea {0}. Atinge ca să deschizi.
+Versiunea {0} este gata
+Ai {0}. Atinge ca să instalezi.
+Nu este destul loc pe telefon.
+Telefonul nu a acceptat actualizarea. Încearcă din nou.
+{0}: prag atins
+Prețul este peste {0}
+Prețul este sub {0}
+Primit {0}
+Primit {0} {1}
+Trimis
+Schimb făcut
+Către {0}. Chitanța este gata
+Chitanța este gata
+Tranzacția a eșuat
+{0} rămâne la tine. Rețeaua poate să fi luat comisionul.
+Obiectiv atins: {0}
+Felicitări!
+Toată suma este strânsă: {0}
+A apărut versiunea {0}
+Ai {0}. Atinge ca să actualizezi.
+Bani primiți și trimiși
+Actualizări
+Obiective
+Prețuri
+Cereri de la site-uri
+Copiat
+Nu există browser pentru a deschide pagina
+~{0} min
+Azi
+Ieri
+Nu ajunge {0} pentru comisionul rețelei {1}. Alimentează {0} și încearcă din nou.
+Soldul nu acoperă suma și comisionul.
+Contractul ar respinge asta
+Prea puțin. Minimul acestei rețele este {0}.
+Lasă cel puțin {0} în cont sau trimite tot.
+Acest token nu poate fi trimis la acea adresă.
+Rețeaua nu a acceptat
+Acum nu există rută pentru această pereche și sumă. Schimbă suma sau tokenul.
+Serviciul este ocupat. Încearcă peste un minut.
+Serviciul a răspuns cu eroarea {0}. Încearcă din nou.
+Răspunsul serviciului nu a trecut verificarea de siguranță, așa că totul a fost oprit.
+Fără conexiune. Verifică internetul și încearcă din nou.
+## 50
+Ceva nu a mers. Încearcă din nou.
+Ethereum și compatibile
+Gata: {0} {1} confirmat
+Tranzacția {0} a eșuat
+Închide
+Înapoi
+Se încarcă
+Șterge
+Nimeni nu schimbă acum USDC pe această monedă. Încearcă mai târziu.
+Cumpără
+Cumpără USDC
+Cumpără ETH
+Schimbă pe
+Cumpără încă USDC
+Aflu prețul…
+Pentru
+Caut o cale…
+Schimbul ia
+mai puțin de un cent
+. Comisionul Mercuryo pentru card este separat.
+Această monedă nu se poate cumpăra prin USDC.
+Încearcă din nou
+USDC cu cardul
+Ai
+Pe Base, cumpărat la Mercuryo
+Puțin ETH pentru comision
+Este deja
+Aplicația îl ia din USDC
+Ajunge pe
+La acest schimb se pierde mult. Încearcă o sumă mai mare sau altă monedă.
+Ca să trimiți sau să vinzi {0} mai târziu, vei avea nevoie de puțin {1} pe {2}.
+Schimbă {0} pe care îl ai
+Fără card,
+Gata
+Acum
+Mai târziu
+Portofelul meu
+Cardul meu
+Codul meu QR
+Setările cardului
+Distribuie
+Copiază
+O adresă pentru rețelele: {0}.
+Doar pentru rețeaua {0}.
+Soldul este ascuns: un prieten din Skhovok nu îl va vedea. Cu o adresă nimeni nu poate lua nimic.
+Cine scanează cardul vede soldul adresei, dar nu poate lua nimic.
+Cod QR {0}
+și altele
+Numele de pe card
+Îl văd cei cărora le arăți cardul
+## 100
+Arată soldul
+Cine scanează cardul în Skhovok nu îl va vedea. Pe blockchain o adresă este publică, iar imaginile trimise deja rămân cum erau.
+Îl vede oricine scanează cardul
+Culoare
+Fundal
+Adresa {0} este verificată
+WalletConnect nu a putut verifica adresa. Asigură-te că ai deschis chiar tu {0}.
+Cererea nu a venit de la {0}, deși site-ul spune asta. Pare un fals.
+Adresa nu se potrivește
+Acest site este raportat ca înșelătorie. Respinge cererea.
+Site fraudulos
+Aștept site-ul…
+Neconectat
+Codul a expirat sau a fost folosit. Reîncarcă site-ul și scanează unul nou.
+Site-ul folosește WalletConnect versiunea 1, care nu mai funcționează.
+WalletConnect a refuzat conexiunea. Verifică data și ora telefonului.
+Fără conexiune la WalletConnect sau la site. Verifică internetul și încearcă din nou.
+Am înțeles
+Conectezi portofelul?
+Site-ul are nevoie de o rețea care lipsește din Skhovok sau este oprită. Vezi Setări → Rețele.
+Ai nevoie de un portofel cu adresă Ethereum care poate semna.
+Portofel
+Rețele:
+Site-ul va vedea adresa, soldul și istoricul. Nu poate cheltui fără acordul tău.
+Respinge
+Conectează sigur
+Conectează în ciuda riscului
+Conectează
+Conectează un site
+Pe site apasă Connect wallet, alege WalletConnect și scanează codul.
+Scanează codul
+Sau lipește un link wc:
+Acesta nu este un link WalletConnect.
+Lipește
+Semnezi mesajul?
+Dai permisiunea?
+Trimiți?
+Aprobi tranzacția?
+Textul nu este lizibil. Semnează doar dacă ai încredere deplină în site.
+Această semnătură poate lăsa site-ul să ia tokenurile tale fără altă tranzacție. Verifică cine primește și cât.
+fără limită
+Permisiune de cheltuire
+Beneficiar
+Contractul va putea lua oricând toate {0} ale tale, chiar și cele viitoare. Acceptă doar pe site-uri de încredere.
+Contractul {0} va controla toate NFT-urile tale din această colecție. Așa se fură des NFT-uri.
+Trimiți
+Către
+Trimis cu apelul
+Contract
+Rețea de test
+## 150
+Rețea
+Ține apăsat
+Semnează
+Arată mai puțin
+Arată tot
+{0} din {1} introduse
+Amprentă sau față
+Șterge
+Prea multe încercări. Așteaptă
+{0} min
+Biometria telefonului s-a schimbat. Introdu PIN-ul și pornește-o din nou în setări.
+PIN greșit.
+Încercări rămase: {0}
+Bine ai revenit
+Introdu PIN-ul ca să deschizi portofelul
+Confirmă că ești tu
+Skhovok
+Monede care cad în ascunzătoare
+Cripto al tău.\nCheile tale.
+Cheile se creează și rămân doar pe acest telefon. Fără înregistrare.
+Creează un portofel
+Am deja unul
+PIN nou
+Alege un PIN
+6 cifre. Deschide aplicația și confirmă plățile.
+Acest PIN se ghicește ușor. Alege altul.
+Repetă PIN-ul
+PIN-urile diferă. Ia-o de la capăt.
+Deschizi cu amprenta sau fața?
+Este mai rapid. PIN-ul va funcționa în continuare.
+Pornește
+Nu acum
+Pornește biometria
+Principal
+Portofel {0}
+Portofel nou
+Creează
+Nume
+Lungimea frazei de recuperare
+12 cuvinte
+24 de cuvinte
+Urmează cuvintele care deschid acest portofel pe orice telefon. Pregătește hârtie și pix.
+Un portofel are adrese Bitcoin, Ethereum și rețele compatibile, Solana și TRON.
+Fișierul nu a putut fi citit.
+„{0}” nu este un cuvânt BIP-39. Verifică ortografia.
+Acum {0}. O frază are 12, 15, 18, 21 sau 24.
+Suma de control nu se potrivește. Verifică ordinea cuvintelor.
+Nu pare o adresă {0}.
+Adăugată deja: {0}.
+Portofel recuperat
+## 200
+Portofel adăugat
+Urmăresc adresa
+Parola nu se potrivește cu acest fișier.
+Fișierul nu are portofele.
+Recuperat: {0}
+Nu este o copie Skhovok.
+Această cheie nu merge. Verifică dacă ai copiat-o toată.
+Adaugă existent
+Urmărește
+Adaugă
+Recuperează
+Frază
+Cheie
+Adresă
+Fișier
+Cuvinte separate prin spații
+Introdu fraza doar aici. Niciun suport nu ți-o va cere vreodată.
+Cheie privată
+Format WIF, începe cu K sau L
+Șir base58
+64 de caractere hex
+Vezi soldul și istoricul, dar nu poți trimite.
+Alege un fișier de copie
+Fișier ales
+De obicei se numește skhovok-backup.json
+Pe telefon nu există o aplicație de fișiere.
+Parola copiei
+Arată secretul
+Fraza de recuperare
+Am notat, verifică-mă
+Mai târziu
+Cine vede asta poate lua toți banii. Scrie pe hârtie, nu face poze. Fără notița ta nu se poate recupera.
+Frază salvată. Portofelul tău este în siguranță.
+Verificare rapidă
+Termină
+Care este cuvântul numărul {0}?
+Corect
+Greșit
+Cardul tău
+Card
+Trimite
+„{0}” are altă adresă în contactele tale. Verifică al cui este cardul înainte să trimiți.
+Este adresa portofelului pe care îl folosești acum.
+Este portofelul tău „{0}”.
+Portofelul curent este doar pentru vizualizare și nu poate trimite.
+Soldul nu s-a încărcat.
+Niciun răspuns de la {0}. Poate fi mai mult acolo.
+Editează contactul
+Salvat ca „{0}”
+Salvează în contacte
+## 250
+Cardul rămâne la tine
+Copiază adresa
+Distribuie cardul
+Monede pe card
+Card fără nume
+Proprietarul a ascuns soldul
+Această rețea este oprită în setări
+Se încarcă soldul
+Sold necunoscut
+Sold
+Ia ETH cu 0,5 USDC
+Prețul este slab acum. Încearcă puțin mai târziu.
+Schimbul nu s-a făcut și toți USDC sunt încă ai tăi. Poți încerca din nou.
+ETH pentru comisioane
+Ține apăsat ca să schimbi
+Confirmă schimbul
+ETH este în portofelul tău
+Acum poți trimite și vinde USDC.
+Aștept ETH
+De obicei sub un minut. Dacă nu reușește în jumătate de oră, USDC rămân la tine.
+Dai
+Primești cam
+Cel puțin
+Comision de rețea
+deja inclus
+Schimbat de
+Ai deja ETH pe {0}, acest schimb nu este necesar.
+Ai nevoie de cel puțin 0,5 USDC pe {0}.
+Acest schimb nu cere ETH. Permisiunea acoperă doar acești 0,5 USDC, restul nu este atins.
+din
+Stabilește un obiectiv
+Atins
+Obiectiv nou
+Pentru ce economisești?
+Dă-i un nume și o sumă. Skhovok va număra cât este și cât lipsește.
+{0}% strâns
+Obiectiv atins. Felicitări!
+Sumele sunt ascunse
+Aștept cursul
+Rămân:
+. Data era {0}
+. Până la {0} trebuie {1} pe săptămână
+Mai multe obiective pot număra aceiași bani.
+Banii rămân în portofel și pot fi cheltuiți oricând. Suma se schimbă cu prețurile monedelor.
+Editează obiectivul
+Pentru ce
+Cât, {0}
+Introdu suma în cifre
+Ce se numără
+Tot portofelul
+## 300
+Până când
+Fără dată
+O lună
+3 luni
+6 luni
+Un an
+Salvează
+Șterge obiectivul
+Trimis
+Primit
+Schimb pe {0}
+Permisiune pentru contract
+Staking
+Depunere
+Retragere
+NFT trimis
+Anulare
+Acțiune în aplicație
+Așteaptă confirmarea
+Nu copia această adresă
+Eșuat
+În așteptare
+De la
+Către
+Caut transferurile tale
+Prima dată durează până la un minut. Vor apărea aici singure.
+Serviciul de istoric nu a răspuns: {0}. Nu înseamnă că nu au fost transferuri, iar soldul nu este afectat.
+Istoricul este incomplet: {0}. Unele transferuri nu au putut fi citite.
+Încă nu există istoric
+Aici vor apărea încasări, plăți și schimburi.
+Tot istoricul
+Istoric
+Toate
+Intrări
+Ieșiri
+Schimburi
+Piață
+Schimb
+Schimbă portofelul
+Scanează QR
+Setări
+Arată sumele
+Ascunde sumele
+Sume ascunse. Atinge ca să le vezi
+în 24 h
+Verific soldul…
+Sold necunoscut: fără conexiune
+Aici va fi totalul activelor
+Alimentează
+Primește
+## 350
+Câștigă
+Data trecută Skhovok s-a închis din cauza unei erori. Banii sunt în siguranță. Un raport va ajuta la reparare.
+Arată raportul
+Cât timp fraza nu este notată, pierderea telefonului înseamnă pierderea banilor.
+Salvează-ți fraza
+Fă-o acum
+Ca să trimiți sau să schimbi {0} ai nevoie de puțin {1} pe {2}.
+Adaugă
+Doar vizualizare: aici nu există cheie pentru această adresă.
+Niciun răspuns de la {0}. Arăt ultimele sume cunoscute.
+Reîncarcă
+Active
+monede și NFT-uri
+Gestionează lista
+Monede
+Altele
+Compoziție:
+Portofele
+Adresele portofelului
+La portofele
+· doar vizualizare
+Adresele {0}
+Adresele mele
+Gestionează
+Atinge o adresă ca să o copiezi
+{0} și încă {1}
+Adresa Ethereum merge și pe: {0}.
+Alerte de preț
+Caută o monedă
+Prețurile nu s-au încărcat
+Aflu prețurile…
+Populare
+Monedele mele
+Ale mele și salvate
+Toate monedele
+într-o săptămână
+în 24 h
+Cele mai mari
+Cresc
+Scad
+Nimic găsit
+Încearcă alt nume sau simbol.
+Caut…
+Niciuna dintre monedele mari nu crește acum.
+Niciuna dintre monedele mari nu scade acum.
+Prețuri din {0}, {1}. Date CoinGecko
+Date CoinGecko
+Scoate {0} din salvate
+Salvează {0}
+în 24 de ore
+## 400
+într-o lună
+într-un an
+în 5 ani
+Graficul prețului, schimbare {0}
+Nu există grafic pentru această perioadă
+Zi
+Săpt.
+Lună
+An
+Alertă de preț
+Cumpără
+Prețul nu s-a încărcat
+Ai
+Alerte
+Peste
+Sub
+Aici moneda poate fi doar urmărită: Skhovok nu acceptă încă rețeaua ei.
+Minim și maxim 24 h
+Maxim istoric
+Capitalizare
+Nr. {0} între monede
+Volum 24 h
+Alertă de preț {0}
+Acum {0}
+Preț, {0}
+Alerta vine o singură dată
+Când prețul urcă la acest nivel
+Când prețul coboară la acest nivel
+Verific prețul cam la 15 minute
+Mai mult
+Copiază adresa contractului
+Ascunde din listă
+Este o rețea de test. Monedele ei nu au valoare, bune pentru exercițiu.
+Încă nu ai NFT-uri
+Colecțiile apar în portofele cu adresă Ethereum.
+Când primești unul pe Ethereum sau o rețea compatibilă, va apărea aici.
+ID token
+Trimite NFT
+Ține apăsat ca să trimiți
+Adresa destinatarului
+Nu este o adresă Ethereum.
+Scanează
+Plată
+Încasare
+Confirmat de rețea
+Încă neconfirmat
+≈ {0} la acel moment
+Data
+De la
+ID tranzacție
+## 450
+Făcut în Skhovok din datele rețelei {0}. Nu este un document bancar.
+Chitanță
+Chitanță salvată
+Fișierul nu a putut fi scris
+Nu s-a putut distribui
+Salvează PDF
+Pe telefon nu există o aplicație de fișiere. Folosește „Distribuie”.
+Este un link către un site, nu o adresă.
+În acest cod nu este o adresă de portofel.
+Nu este cod QR în această imagine.
+Este nevoie de acces la cameră
+Sau alege din galerie o captură cu cod QR.
+Permite camera
+Alege din galerie
+Pe telefon nu există galerie. Îndreaptă camera spre cod.
+Ce trimiți
+Nicio monedă pentru această adresă
+Acceptă doar monede {0}.
+Încă nu ai ce trimite
+Mai întâi alimentează portofelul.
+Nume negăsit.
+Este o adresă {0}. {1} are nevoie de o adresă {2}.
+Adresa este greșită. Verifică dacă ai copiat-o toată.
+Destinatar
+Înainte
+Adresă sau nume .eth
+Adresă {0}
+Contacte
+Portofelele mele
+Recente
+Sumă
+Este mai mult decât ai
+Disponibil
+Timp
+Mai ieftin
+Normal
+Mai rapid
+Verifică
+Confirmă plata
+Adresa seamănă cu una cunoscută, {0}, dar mijlocul diferă. Așa falsifică escrocii adresele. Compar-o toată.
+Posibil fals
+Este propria ta adresă.
+Această adresă este un contract. Dacă nu este o bursă sau o aplicație cunoscută, monedele pot rămâne blocate acolo.
+Nu ai mai trimis aici. Transferurile nu se anulează, așa că verifică adresa.
+Comisionul se plătește în ETH și încă nu ai. Schimbă jumătate de dolar USDC și revino aici.
+Anulează tranzacția
+Grăbește-o
+Confirmat
+Aștept rețeaua
+Pare spam. Nu deschide linkuri din numele tokenului și nu copia această adresă.
+## 500
+Durează mult? Mărește comisionul sau anulează înainte ca rețeaua să accepte.
+Grăbește
+Anulează
+Când
+Comision
+Copiază ID-ul tranzacției
+Adaugă la contacte
+Trimite din nou
+Ce primești
+Monedă sau rețea
+Primește {0}
+Trimite aici doar {0} pe {1}. Monedele din altă rețea se pot pierde.
+în Skhovok
+Protecție
+PIN și biometrie
+Blocare automată, verificarea plăților
+Copie de rezervă
+Toate portofelele într-un fișier criptat
+Site-uri conectate
+Bani
+Valută
+Rețele
+Aplicație
+Aspect
+Pictogramă, temă, culori, mișcare
+Widgeturi
+Sold, card, obiectiv și prețuri pe ecranul principal
+Limbă
+Ca telefonul:
+Notificări
+Bani, obiective, noutăți, prețuri
+Ascunde spamul
+Tokenuri necunoscute și transferuri goale din istoric
+Ascunde soldurile mici
+Active sub 1 $
+Despre și actualizări
+A apărut versiunea {0}, ai {1}
+Versiunea {0}
+Temă
+Sistem
+Deschisă
+Închisă
+Culori
+Stejar
+Prună
+Mare
+Scoruș
+Cerneală
+Din fundal
+Mișcare
+## 550
+Vibrații
+Pictograma aplicației
+Se schimbă de îndată ce mergi la ecranul principal. Dacă pictograma dispare de acolo, trage-o din nou din lista de aplicații.
+Imediat
+După un minut
+După 5 minute
+După o oră
+Schimbă PIN-ul
+PIN-ul actual
+Pentru deschidere și confirmare
+Mai întâi adaugă o amprentă sau o față în setările telefonului
+Blocare automată
+Confirmă fiecare plată
+PIN sau biometrie înainte de trimitere
+Oprește confirmarea
+Blochează capturile de ecran
+Frazele și cheile sunt mereu protejate
+Blochează acum
+Șterge tot de pe acest telefon
+Când să ceară PIN-ul după ce ieși din aplicație
+Șterge toate portofelele
+Șterge
+Păstrează
+Ștergi toate portofelele?
+Cheile vor dispărea de pe telefon. Doar o frază sau un fișier de copie poate aduce banii înapoi.
+\n\nFrază nesalvată:
+Copie salvată
+Salvează fișierul
+Creează o copie
+Fișierul are toate portofelele și contactele. Ține-l pe Google Drive sau pe calculator: fără parolă nu deschide nimic.
+Parolă
+Cel puțin 10 caractere
+Parola din nou
+Parolele diferă.
+O parolă uitată nu se poate recupera. Fraza pe hârtie rămâne cea mai sigură.
+Nod propriu
+Pentru exercițiu
+Rețeaua de test Sepolia
+Monede gratuite fără valoare
+Noduri proprii
+Implicit
+Nod {0}
+Adresă RPC
+Nodul nu a răspuns. Este nevoie de o adresă https.
+Acest nod este al altei rețele.
+Folosește implicit
+Nicio alertă
+Deschide o monedă în fila Piață și atinge clopoțelul.
+Deconectează {0}
+Nicio conexiune
+## 600
+Aici vor fi site-urile care îți văd adresa.
+Deconectarea ascunde adresa, dar nu retrage permisiunile pentru tokenuri. Verifică-le pe revoke.cash.
+Deschide
+Despre Skhovok
+Ca să se instaleze singure, permite o dată ca Skhovok să instaleze actualizări.
+Permite
+Actualizează automat
+Versiunea nouă se instalează cât aplicația e închisă
+Verifică acum
+Ai ultima versiune
+A apărut o actualizare
+Raport de erori
+Dacă aplicația s-a închis singură
+Skhovok nu are conturi și nu urmărește. Ca să afle de o versiune nouă, aplicația citește un fișier și nu spune nimic despre tine. Nodurile și serviciile de mai jos îți văd adresa și IP-ul când aplicația cere soldul.
+De unde vin datele
+Prețuri și grafice
+Piață și logouri
+Noduri blockchain
+Istoricul rețelelor Ethereum
+Legături cu site-uri
+Depuneri
+Codul nu a avut încă un audit independent. Începe cu sume mici.
+Licențe
+Doar rânduri tehnice: când și unde s-a închis aplicația. Fără adrese, sume, fraze sau chei. Doar tu poți trimite raportul complet.
+Frază salvată
+Frază încă nesalvată
+Doar vizualizare
+Creează nou
+Cu propria frază de recuperare
+Frază, cheie, adresă sau fișier de copie
+Folosește acest portofel
+Semn
+Semn {0}
+Adrese
+Secrete
+Salvat
+Notează acum
+Adresă Solana
+Cale {0}
+Elimină de pe acest telefon
+Portofelele calculează diferit adresa Solana. Dacă soldul pare gol după mutare, alege cealaltă cale.
+Phantom, Solflare și altele
+Elimină {0}
+Elimină
+Elimini {0}?
+Adresa doar iese din listă.
+Banii rămân pe blockchain. Doar fraza sau cheia poate aduce portofelul înapoi.
+Fraza acestui portofel nu este salvată. Dacă îl elimini, banii sunt pierduți definitiv.
+Lista activelor
+Adaugă token
+## 650
+Token sau rețea
+Adaugă alt token
+Bitcoin nu are tokenuri
+Alege un portofel cu altă rețea.
+Nume sau adresa contractului
+Lipește adresa
+Caută după nume sau lipește adresa contractului de pe site-ul oficial al proiectului. Falsurile pot avea același nume.
+Negăsit
+Verifică rețeaua și adresa.
+{0} adăugat
+· neverificat
+Deja în listă
+Adaugă contact
+Încă nu ai contacte
+Salvează o adresă sub un nume, ca să nu o verifici de fiecare dată.
+Contact nou
+Contact
+Adresa este greșită.
+{0}: salvat
+Șterge contactul
+Susține creatorul
+Skhovok este gratuit și fără reclame
+Mulțumesc că ești aici
+Skhovok este gratuit, fără reclame și fără comisioane proprii. Dacă ți-a fost util, poți mulțumi cu orice sumă.
+Cât
+Cu ce
+Nicio monedă din acest portofel nu valorează atât. Alege mai puțin sau copiază o adresă de mai jos.
+Sau copiază o adresă
+{0} și rețele compatibile
+Este voluntar și nu schimbă nimic în aplicație. Un transfer nu se poate anula.
+Ca telefonul
+Sumele sunt acum ascunse în toată aplicația
+Ecranul principal se vede fără PIN
+Ține apăsat un loc gol pe ecranul principal, alege Widgeturi și găsește Skhovok.
+Telefonul a refuzat. Ține apăsat un loc gol pe ecranul principal și alege Widgeturi.
+Ca să redimensionezi un widget, ține-l apăsat și trage de margine.
+Vinde
+Adresa se copiază singură. Pe site doar lipește-o.
+Încă nu ai ce vinde
+Aici vor apărea monede din portofelul tău.
+Nimic de cumpărat aici
+Nu este nimic de vânzare pentru rețelele acestui portofel.
+Ca să trimiți {0} mai târziu ai nevoie de puțin {1} pe {2}. Mai bine cumpără-l întâi.
+Alege
+În UE {0} de obicei nu se vinde cu cardul. Dacă site-ul nu îl are, cumpără USDC și schimbă-i.
+Trimiterea USDC la vânzare cere puțin ETH pentru comision. Ia-l întâi de aici, apoi vinde restul.
+Banii ajung pe un card în $ sau €. Prima dată Mercuryo îți va cere să confirmi identitatea.
+Plătește cu un card în $ sau € ori cu Google Pay. O bancă ucraineană va refuza probabil un card în hrivne.
+Mai întâi salvează fraza
+Dacă pierzi telefonul, doar aceste cuvinte aduc banii înapoi. Le notezi într-un minut.
+## 700
+Alimentează oricum
+Pe site, atinge „Vinde”
+Schimbă moneda pe site
+schimbă în
+cu marcajul {0}
+Mercuryo se deschide la cumpărare. Treci sus la „Vinde”.
+Treci sus la „Vinde”. Apoi atinge BTC și alege {0}.
+Mercuryo se deschide mereu cu BTC. Atinge BTC și alege {0}. Adresa nu se potrivește altei monede.
+Ca să vinzi tot, lipește suma {0}. Se copiază singură.
+Încă nu ai {0} pe {1}. Fără asta {2} nu se poate trimite.
+Am înțeles, deschide
+Încă
+Mai multe monede
+Îți trebuie alta? Găsește-o în Piață, și acolo este „Cumpără”.
+La Piață
+Cumpără altă monedă
+Deja în portofel
+Aștept {0}
+Imediat ce Mercuryo trimite monedele, apar aici.
+Copiază adresa din nou
+Deschide iar Mercuryo
+Ți-a dat Mercuryo o adresă?
+Copiaz-o de pe site și trimite de aici exact suma afișată.
+Copiază toată suma
+Acolo: „Vinde”, moneda
+Rețeaua de pe site trebuie să fie {0}, altfel monedele se pierd.
+Schimbul nu este disponibil aici
+Acest portofel este doar pentru vizualizare.
+Schimburile merg pe Ethereum și rețele compatibile. Alege un portofel cu o astfel de adresă.
+Ai
+Sumă {0}
+Primești
+Inversează
+Curs
+Rută
+Abatere permisă
+Schimbă
+Pierdut la curs și comisioane
+Introdu o sumă
+Nu ajunge {0}
+Verifică schimbul
+LI.FI găsește rutele. Comisionul lui este deja în sumă, Skhovok nu adaugă nimic.
+Dacă prețul se mișcă mai mult, schimbul eșuează și comisionul de rețea se pierde.
+Alege un token
+Nume, simbol sau adresa contractului
+Token negăsit
+Verifică rețeaua sau lipește adresa contractului.
+tot
+Primești cel puțin
+Vei pierde cam {0} din valoare. Încearcă o sumă mai mică sau altă pereche.
+## 750
+Mai întâi contractul primește voie să folosească exact această sumă, apoi acțiunea rulează. Comisionul de rețea se plătește de două ori.
+Pasul 1 din 2: aștept permisiunea…
+Pasul 2 din 2: trimit…
+Ține apăsat ca să confirmi
+prețul s-a înrăutățit, reîncarcă schimbul
+Este nevoie de o adresă Ethereum
+Depunerile merg pe Ethereum și rețele compatibile.
+Dobânzile nu s-au încărcat. Verifică internetul și redeschide pagina.
+Lucrează acum
+Staking
+Depuneri în monede dolar
+Dobânzile variază și nu sunt garantate. Banii stau în contractele Lido și Aave: dacă sunt sparte, se pot pierde.
+pe an
+Staking ETH
+Depunere {0}
+Deschide Lido
+Retrage
+pe an la dobânda actuală
+Lucrează deja: {0} {1}
+Retragerea stETH durează de la una la câteva zile. Cel mai ușor este să schimbi stETH pe ETH în fila Schimb, imediat. Sau fă o cerere pe site-ul Lido.
+Sumă, {0}
+Doar {0} disponibil
+{0} disponibil
+Într-o lună
+Într-un an
+Cum funcționează
+ETH-ul tău ajută la confirmarea blocurilor Ethereum. În schimb primești stETH, a cărui cantitate crește puțin zilnic.
+Alții împrumută monedele cu garanție și plătesc dobândă. Poți retrage oricând cât există fonduri libere.
+Verifică depunerea
+Verifică retragerea
+Învechită
+Nouă
+Curentă
+Se descarcă: {0}%
+Se instalează. Skhovok se va închide, apoi deschide-l din nou.
+Actualizează
+Prima dată telefonul va cere să permiți instalări din Skhovok. Portofelele și setările rămân.
+Telefonul nu lasă Skhovok să arate notificări.
+Încasări, plăți și schimburi
+Când toată suma este strânsă
+Când apare o versiune nouă
+Prețurile monedelor
+Nu urmăresc niciuna
+Urmăresc: {0}
+Aplicația verifică cam la 15 minute. Dacă telefonul economisește baterie, notificarea poate veni mai târziu.
+Deschide Skhovok și creează un portofel
+La
+Arată suma
+Ascunde suma
+Sold încă necunoscut
+## 800
+Suma este ascunsă
+Verific soldul
+Atinge ochiul ca să vezi
+Rețea {0}. Atinge ca să schimbi
+Codul QR al cardului, rețea {0}
+Atinge ca să stabilești un obiectiv
+Atins!
+{0} strâns
+Reîncarcă prețurile
+Aflu prețurile
+Limetă
+Mentă
+Noapte
+Cireașă
+Cer
+Forme
+Soare
+Simplu
+Steag
+Telefon
+Calculator
+Călătorie
+Casă
+Cadou
+Studii
+Vis
+Mușchi
+Lapte
+Roz
+Sticlă
+Zori
+Schiță
+Total, schimbarea zilei și butoane
+Un cod QR ca alții să îți trimită bani
+Obiectiv
+Cât s-a strâns deja
+Monedele tale și cele salvate
+Totalul portofelului, schimbarea zilei și butoane pentru trimitere, primire și scanare
+Cât s-a strâns pentru cel mai apropiat obiectiv
+cuvânt|cuvinte|de cuvinte
+portofel|portofele|de portofele
+monedă|monede|de monede
+adresă|adrese|de adrese
+rețea|rețele|de rețele
+tril.
+mld.
+mil.
+~{0} s
+~{0} h
+{0} s
+## 850
+5 a.
+Skhovok nu are conturi și nu urmărește. Nodurile și serviciile de mai jos îți văd adresa și IP-ul când aplicația cere soldul.
+Politica de confidențialitate
+Comisionul rețelei a crescut de câteva ori, așa că nu s-a semnat nimic. Încearcă din nou.
+Acest token nu este pe nicio listă verificată. Unui fals i se poate da orice nume cunoscut.
+Skhovok nu a putut verifica ce face această operațiune. Aprob-o doar dacă ai încredere deplină în site.
+Ce se va schimba
+Nu pleacă nimic și nu vine nimic.
+După aceasta, contractul {0} va putea lua {1} din portofelul tău.
+Dai ceva și nu primești nimic în schimb. Dacă nu asta ai vrut, refuză.
+Schimbă în {0}
+Schimbul în {0} pe {1} este încă în curs.
+Arată
+Fără {1} nu poți nici trimite, nici schimba {0} pe {2}. Nu e nevoie să alimentezi: ajunge puțin din ce ai deja.
+Nicio monedă pentru comision
+Monedă pentru comisioane
+Chiar și fără nimic pentru comision
+Indisponibil aici
+Activează rețeaua dorită în setări.
+{0} este în portofel
+Schimbul a eșuat. Monedele se întorc la adresa ta.
+Schimbul nu a avut loc și toate monedele sunt încă ale tale. Poți încerca din nou.
+Acum poți trimite și schimba pe {0}.
+De obicei câteva minute. Poți închide pagina, schimbul se va termina singur.
+De obicei sub un minut. Dacă nu reușește, monedele rămân la tine.
+Nimic de schimbat în {0}
+TRON ia comisioane doar în TRX, așa că tokenurile TRON nu se pot ajuta singure. E bună o monedă din altă rețea sau puțin TRX.
+E nevoie de orice altă monedă care poate fi schimbată și valorează cel puțin câțiva dolari.
+Cumpără cu cardul
+{0} pleacă din {1}, unde poți plăti comisionul. Dacă schimbul eșuează, monedele se întorc la adresa ta.
+Acest schimb nu are nevoie de {0}: comisionul se reține din {1}. Restul monedelor nu este atins.
+Ce dai
+Prețul e slab acum. Încearcă altă sumă, altă monedă sau puțin mai târziu.
+Această monedă cere acum cel puțin {0} dolari. Alege o sumă mai mare sau altă monedă.
+Nu ai destul {0} pentru comision. Schimbă puțin din ce ai și te întorci la această plată.
+Pentru alt portofel sau o bursă
+Un cod doar cu adresa
+Camera oricărui telefon deschide acest cod: direct în Skhovok sau pe o pagină de unde poate fi descărcat.
+Nu
+Permiți site-ului să folosească camera?
+{0} vrea să folosească camera. De obicei e necesar pentru confirmarea identității.
+Minimizează
+Copiază linkul
+Deschide în alt browser
+Pagina nu s-a deschis
+Verifică internetul și încearcă din nou.
+Înapoi la pagină
+Închide pagina
+Dacă pagina nu are Google Pay, deschide-o în alt browser: butonul e în meniul cu trei puncte.
+Îndreaptă camera spre un cod QR
+## 900
+Galerie
+Lanternă
+Clipboardul este gol.
+Statistici
+Lună
+De la început
+Acest portofel
+Toate portofelele
+Nu au fost operațiuni în această perioadă
+Alege o perioadă mai lungă.
+Deocamdată nu e nimic de numărat
+Cheltuielile, comisioanele și moneda preferată vor apărea aici după prima operațiune.
+Comisioane de rețea
+Cea mai mare cumpărare
+Cu cardul sau prin schimb
+Comisioane pe rețele
+Serviciul de prețuri nu a răspuns, așa că unele sume pot lipsi.
+Operațiuni fără preț cunoscut: {0}. Nu intră în totaluri.
+Istoricul nu a fost citit încă: {0}. Deschide acel portofel un minut și va fi numărat și el.
+Sumele folosesc prețurile din ziua fiecărei operațiuni și cursul valutar de azi. Transferurile între portofelele tale și schimburile nu sunt cheltuieli. Cumpărările cu cardul sunt ținute minte din versiunea 1.21.
+Cheltuit
+Transferuri {0}, comisioane {1}
+Cheltuieli în timp. Cel mai mult: {0}
+Moneda preferată
+Cel mai mult ai avut
+Soldul din acea zi
+Graficul soldului
+Cui trimiți cel mai des
+ultima dată {0}
+Statisticile mele
+Ultimele 30 de zile
+Ultimele 12 luni
+Trimis aceleiași persoane
+operațiune|operațiuni|operațiuni
+dată|ori|ori
+Seiful este deschis
+{0} se poate cheltui din nou.
+{0} este în seif, așa că operațiunea a fost oprită.
+Cere bani
+Un cod sau un link cu suma gata pusă
+Obiective și seif
+Sunt bani în seif
+Pune în seif
+Seif
+În seif
+Se deschide {0}
+Ce pui deoparte?
+Alege suma și perioada. Până atunci Skhovok nu o lasă trimisă, schimbată sau luată de un site.
+Deschis. Acești bani se pot cheltui din nou.
+Se deschide mai devreme: {0}
+## 950
+A rămas: {0}
+Scoate din listă
+Deschide mai devreme
+Seiful funcționează doar în Skhovok pe acest telefon. Cine știe fraza secretă poate lua banii prin alt portofel. Dacă ștergi Skhovok, seiful dispare, iar banii rămân legați de frază.
+Banii se eliberează într-o zi: {0}. Ai timp să te răzgândești sau să observi că te grăbesc niște escroci.
+Deschide într-o zi
+Lasă-l închis
+Puțin {0} rămâne în afara seifului pentru comisioane.
+Pentru cât timp
+O zi
+O săptămână
+Se deschide
+Până atunci banii nu pot fi scoși.
+Dacă ai nevoie de bani mai devreme, seiful se deschide la o zi după cerere.
+Închide seiful
+Încă {0} în seif
+Ți se cer
+Cine cere
+așa scrie în cerere
+Plătește doar dacă ai convenit tu acești bani. O cerere poate purta orice nume.
+Acest portofel este doar pentru vizualizare. Alege altul și deschide din nou cererea.
+Acest portofel nu funcționează cu {0}. Alege altul și deschide din nou cererea.
+{0} este oprită în setări.
+Deschide „Rețele”
+Lipsesc {0} {1}. Ai liber {2}.
+Ce ceri
+Trimite-mi {0} (rețeaua {1}) prin Skhovok. Totul este completat:
+Cod QR care cere {0}
+Prietenul scanează codul cu camera sau deschide linkul. În Skhovok moneda, suma și adresa ta sunt deja puse, rămâne doar confirmarea. Fără Skhovok se deschide o pagină de unde poate fi descărcat.
+Schimbă suma
+Cere o sumă
+Prietenul are totul completat
+Cât ceri
+Prietenul trimite exact atât {0}. Valoarea se poate schimba puțin.
+Arată codul
+zi|zile|de zile
+oră|ore|de ore
+minut|minute|de minute
+Actualizează Skhovok
+Versiuni noi și avertismente de la dezvoltator
+Noutăți Skhovok
+Avertismente de la dezvoltator
+O cerere nouă se poate face la o săptămână după ultima.
+Aprobat
+Numără acest telefon
+Codul dispozitivului
+De exemplu: am găsit o eroare, am ajutat la traducere, am recomandat Skhovok
+Indisponibil deocamdată
+De data asta nu
+O dată pe zi: versiunea și limba. Fără adrese, sume sau cod
+## 1000
+Recompensă
+Trimite cererea
+Trimis la adresa ta
+Mulțumesc că ajuți Skhovok.
+Dezvoltatorul decide cine primește și cât, deci recompensa nu este garantată. Va vedea acest text, codul {0} și adresa ta din {1}, iar o adresă își arată soldul.
+Dezvoltatorul a închis asta pentru telefonul tău. Îți poți trimite banii oricând.
+Dezvoltatorul a oprit asta deocamdată, cât repară ceva. Banii sunt în siguranță și trimiterea funcționează.
+Dezvoltatorul o citește personal. Răspunsul vine aici și ca notificare.
+Dezvoltatorul trimite banii personal, poate dura câteva zile.
+Cererea a fost trimisă
+Azi sunt multe cereri. Încearcă mâine.
+Această versiune este veche. Actualizează Skhovok la {0} și totul va funcționa. Trimiterea și primirea merg și acum.
+Pentru ce e recompensa
+Unde primești
+Ai nevoie de un portofel cu adresă Ethereum sau Solana.
+Pentru o recompensă nu trebuie niciodată să plătești sau să spui fraza. Cine cere asta e un escroc.
+Ultima ta cerere încă așteaptă răspuns.
+Pentru ajutorul dat, decide dezvoltatorul
+Skhovok nu are conturi. Dezvoltatorul vede doar totaluri: câte telefoane, ce versiuni, limbi și țări. Când aplicația cade, se trimite doar locul din cod. Nodurile și serviciile de mai jos îți văd adresa și IP-ul când aplicația cere soldul.
+Din alt portofel sau de la o bursă
+Atinge pentru a deschide Skhovok
+Cererea ta are un răspuns
+Recompensa ta e aprobată
+Recompensa ta e trimisă
+O întrebare de la dezvoltator
+Dezvoltatorul a răspuns
+Monedele și NFT-urile sunt acum aici: glisează de la stânga la dreapta
+Mulțumesc pentru răspuns
+Răspunsul tău
+Sondajul s-a încheiat.
+Scrie dezvoltatorului
+Pare o frază sau o cheie. Nu le arăta nimănui, nici măcar dezvoltatorului.
+Ai scris deja de trei ori azi. Continuăm mâine.
+Azi sunt deja multe mesaje. Încearcă mâine.
+Acum nu se primesc mesaje.
+Mesajul tău
+Dezvoltatorul va vedea textul, codul dispozitivului {0}, versiunea și limba Skhovok. Răspunsul vine aici și ca notificare.
+Răspunsul dezvoltatorului
+Raportează erorile
+Doar versiunea, Android și locul din cod
+Există un răspuns
+O întrebare, o idee sau o eroare
+Serviciul care ia comisionul în {0} nu răspunde acum. Banii tăi sunt în siguranță, încearcă puțin mai târziu.
+Operațiunea anterioară este încă pe drum. Așteapt-o și încearcă din nou.
+Comisionul rețelei {0} este mai mare decât suma. Trimite mai mult.
+Mesaje
+Totul e liniștit
+Aici vor apărea mesajele de la Skhovok: actualizări, sfaturi și avertismente.
+Comisionul ≈ {0} îl ia rețeaua, nu noi
+Ajunge ≈ {0}
+## 1050
+Nu ai {0} pentru comision, așa că va fi luat din {1}. Serviciul Pimlico plătește rețeaua {2}. Skhovok nu ia nimic.
+Prima plată de acest fel îți configurează o singură dată adresa în această rețea. Cheia și banii rămân la tine.
+Acest comision merge la rețeaua {0}. Skhovok nu ia nimic.
+Destinatarul primește
+Din sumă
+În plus
+Pleacă din portofel
+Se va schimba
+restul rămâne pentru comision
+Acest NFT a fost deja cumpărat sau retras de la vânzare. Alege altul.
+OpenSea nu vinde NFT-uri către această adresă. Banii tăi sunt în siguranță.
+Skhovok nu a putut verifica această cumpărare, așa că nu a semnat-o. Banii tăi sunt în siguranță.
+NFT cumpărat
+Caută o colecție
+Colecții
+Acum nu există astfel de colecții.
+Prețuri din {0}, {1}. Date OpenSea
+Date OpenSea
+de la {0}
+Colecție
+Cel mai mic preț
+Vândute în 24 h
+Proprietari
+Acum la vânzare
+Acum nu se vinde nimic
+Revino mai târziu.
+Cumpără un NFT
+Acest portofel este doar pentru vizualizare și nu poate cumpăra.
+Ai nevoie de circa {0} în rețeaua {1} într-o singură monedă: {2}.
+Bani insuficienți
+Comisionul OpenSea este deja în preț
+Arată altele
+Ține apăsat pentru a cumpăra
+Prețul s-a schimbat puțin. Verifică noua sumă și ține din nou apăsat butonul.
+Caută un autor
+Imaginile nu s-au încărcat
+Mai scumpe
+Autori
+Încearcă alt nume.
+Deschide pe tot ecranul
+Autor
+Imaginea ta a fost acceptată
+Imaginea ta a fost cumpărată
+Imaginea ta nu a fost acceptată
+„{0}” poate fi pusă la vânzare.
+NFT creat
+Pune-ți propria imagine
+Imaginile mele
+Acceptată, gata de vânzare
+Stabilește un preț, iar banii vin la tine
+## 1100
+De la oameni cu Skhovok
+Aceasta este imaginea ta.
+Totul merge la autor
+Se verifică
+Neacceptată
+A rămas un pas
+La vânzare
+Vândută
+Retrasă de la vânzare
+Ai trimis deja multe imagini azi. Încearcă mâine.
+Azi sunt deja prea multe imagini. Încearcă mâine.
+Prețul trebuie să fie între 0,10 $ și 100.000 $.
+Această imagine nu se potrivește. Alege alta.
+Ceva s-a schimbat. Reîncarcă pagina și încearcă din nou.
+Rețeaua nu vede încă imaginea ta. Încearcă peste un minut.
+Verifică titlul și numele: fără linkuri sau coduri lungi.
+Imagine nouă
+Vinde o imagine făcută de tine
+Ai desenat-o sau ai fotografiat-o chiar tu? Trimite-o, stabilește un preț, iar după verificare va putea fi cumpărată în Skhovok. Banii vin direct în portofelul tău.
+Pe acest telefon nu există galerie.
+Trimite la verificare
+Trimisă. Răspunsul va veni ca notificare.
+Imaginea aleasă
+Alege o imagine
+Titlu
+Autor: numele pe care îl vor vedea toți
+Preț în dolari
+Cumpărătorul plătește în USDT sau USDC. Totul e al tău, Skhovok nu ia nimic.
+Trimite doar ce ai făcut tu. Lucrările altora, imaginile intime și violența nu vor fi acceptate. Odată acceptată, imaginea rămâne în rețea pentru totdeauna și nimeni nu o poate șterge.
+Dezvoltatorul se uită personal la fiecare imagine. Vei primi o notificare când răspunde.
+Dezvoltatorul nu a admis această imagine pe piață.
+Banii au ajuns în portofelul tău. Vezi istoricul.
+Toți văd imaginea pe piață. Când va fi cumpărată, {0} vor veni în portofelul tău.
+Retrage de la vânzare
+Imaginea este deja în rețea. Mai rămâne să o pui la vânzare.
+Acceptată! Acum imaginea devine un NFT în portofelul tău și poate fi cumpărată.
+Pune la vânzare
+Deschide portofelul cu care ai creat această imagine.
+Pentru a scrie imaginea în rețea e nevoie de puțin USDT, USDC sau ETH într-una dintre rețelele: Base, Arbitrum, Optimism sau Ethereum.
+Pasul 1 din 3: scriu imaginea în rețea…
+Pasul 2 din 3: permit vânzarea…
+Pasul 3 din 3: o pun pe piață…
+Ține apăsat pentru a retrage
+Ține apăsat pentru a vinde
+Imaginea este pe piață
+Rețeaua ia comisionul de două ori: pentru scrierea imaginii și pentru permisiunea de vânzare. Al doilea este mult mai mic.
+Economii
+Lucrează: {0}
+Banii tăi lucrează
+Până la {0} pe an, rată variabilă
+## 1150
+Monede care aduc dobândă
+Pune o sumă deoparte pentru un timp
+Blocat: {0}
+Arhivă
+Arhiva este goală
+Aici ajung obiectivele atinse, seifurile deschise și depunerile retrase.
+Obiective atinse
+Seifuri deschise
+Deschis {0}
+Depuneri retrase
+Ai deja atât. Introdu o sumă mai mare
+{0} pentru autor, {1} pentru Skhovok
+Cumpărătorul plătește în USDT sau USDC. Skhovok ia {0} din preț.
+Primești {0}. Restul, {1}, este comisionul Skhovok.
+Skhovok este gratuit și fără reclame. Trăiește din {0} din schimburi și {1} din imaginile vândute aici. Dacă vrei, mulțumește cu orice sumă.
+LI.FI găsește rutele. Comisionul lui și cel al Skhovok sunt deja incluse în ce primești.
+Comisionul Skhovok, {0}
+PIN, copie, site-uri
+Monedă, contacte, rețele
+Pictogramă, temă, limbă
+Bani, obiective, prețuri
+Scrie
+O întrebare sau o eroare
+Pentru ajutorul dat lui Skhovok
+Despre Skhovok, versiunea {0}
+Mulțumește
+Copiază o adresă
+Mulțumirea mea
+Ai {0}
+Noutăți
+Permisiuni
+Notificări, cameră și altele în setările telefonului
+Pasul {0} din {1}
+Cameră
+Te anunț când vin bani, se termină un transfer sau apare o actualizare.
+Pentru a scana coduri QR. Camera nu pornește niciodată singură.
+Ca versiunile noi să se instaleze direct din Skhovok. Telefonul își va deschide setările: activează comutatorul acolo și revino aici.
+Goale: {0}

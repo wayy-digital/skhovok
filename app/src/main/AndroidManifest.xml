@@ -1,0 +1,47 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- Lets the wallet keep other apps' windows from being drawn over it. -->
+    <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <!-- Google Pay on a page inside the app: the page asks for it, and Android has to let the app see that it is there. -->
+    <queries><intent><action android:name="org.chromium.intent.action.PAY"/></intent><intent><action android:name="org.chromium.intent.action.IS_READY_TO_PAY"/></intent><intent><action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS"/></intent></queries>
+    <!-- Keys never go to a cloud backup or another phone: only the user's own backup file may leave. -->
+    <application
+        android:name=".App" android:label="@string/app_name" android:icon="@mipmap/ic_lime" android:theme="@style/Theme.Splash"
+        android:allowBackup="false" android:dataExtractionRules="@xml/rules" android:fullBackupContent="false"
+        android:usesCleartextTraffic="false" android:supportsRtl="true" android:enableOnBackInvokedCallback="true" tools:targetApi="37">
+        <activity android:name=".HomeActivity" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|fontScale|keyboard|keyboardHidden|navigation|uiMode|locale|layoutDirection">
+            <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="bitcoin"/><data android:scheme="ethereum"/><data android:scheme="solana"/><data android:scheme="tron"/></intent-filter>
+            <!-- The code on a visiting card. Android checks with the site that the link is ours and then opens the app without asking. -->
+            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https" android:host="skhovok-app.vercel.app" android:path="/c"/></intent-filter>
+            <!-- Sites in a phone browser open the wallet with these. -->
+            <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="wc"/><data android:scheme="skhovok"/></intent-filter>
+        </activity>
+        <!-- One entry per icon; the app switches between them. ".MainActivity" was the only entry before 1.9.0 and keeps its name. -->
+        <activity-alias android:name=".MainActivity" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="true" android:icon="@mipmap/ic_lime" android:roundIcon="@mipmap/ic_lime"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Lime" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_moss" android:roundIcon="@mipmap/ic_moss"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Milk" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_milk" android:roundIcon="@mipmap/ic_milk"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Rose" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_rose" android:roundIcon="@mipmap/ic_rose"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Night" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_night" android:roundIcon="@mipmap/ic_night"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Hollow" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_glass" android:roundIcon="@mipmap/ic_glass"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Bloom" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_plum" android:roundIcon="@mipmap/ic_plum"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Leaf" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_dawn" android:roundIcon="@mipmap/ic_dawn"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <activity-alias android:name=".icon.Plan" android:targetActivity=".HomeActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_plan" android:roundIcon="@mipmap/ic_plan"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+        <receiver android:name=".widget.BalanceReceiver" android:exported="true" android:label="@string/w_balance"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_balance"/></receiver>
+        <receiver android:name=".widget.CardReceiver" android:exported="true" android:label="@string/w_card"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_card"/></receiver>
+        <receiver android:name=".widget.GoalReceiver" android:exported="true" android:label="@string/w_goal"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_goal"/></receiver>
+        <receiver android:name=".widget.PricesReceiver" android:exported="true" android:label="@string/w_prices"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_prices"/></receiver>
+        <!-- Usage reports of the system part that shows sites. -->
+        <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true"/>
+        <!-- Lends the picture of the visiting card or a receipt, and nothing else, to the app chosen for sharing. -->
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.share" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share"/></provider>
+    </application>
+</manifest>

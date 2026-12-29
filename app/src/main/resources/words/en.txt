@@ -1,0 +1,1188 @@
+{0} is waiting
+Open Skhovok to see the request
+Use PIN
+Skhovok's developer
+The update did not pass the check, so it was not installed.
+The download failed. Check the internet and try again.
+Skhovok is updated
+You now have version {0}. Tap to open.
+Version {0} is ready
+You have {0}. Tap to install.
+There is not enough space on the phone.
+The phone did not accept the update. Try again.
+{0}: target reached
+The price is above {0}
+The price is below {0}
+Received {0}
+Received {0} {1}
+Sent 
+Swap done
+To {0}. The receipt is ready
+The receipt is ready
+The transaction failed
+{0} stayed with you. The network may have taken its fee.
+Goal reached: {0}
+Well done!
+The whole sum is there: {0}
+Version {0} is out
+You have {0}. Tap to update.
+Money in and out
+Updates
+Goals
+Prices
+Site requests
+Copied
+No browser to open the page
+~{0} min
+Today
+Yesterday
+Not enough {0} for the {1} network fee. Top up {0} and try again.
+The balance does not cover the amount and the fee.
+The contract would reject this
+Too small. This network's minimum is {0}.
+Leave at least {0} on the account or send everything.
+This token cannot be sent to that address.
+The network did not accept it
+No route for this pair and amount right now. Try another amount or token.
+The service is busy. Try again in a minute.
+The service answered with error {0}. Try again.
+The service's answer failed a safety check, so this was stopped.
+No connection. Check the internet and try again.
+Something went wrong. Try again.
+Ethereum and compatible
+Done: {0} {1} confirmed
+The {0} transaction failed
+Close
+Back
+Loading
+Clear
+Nobody swaps USDC for this coin right now. Try later.
+Buy 
+Buy USDC
+Buy ETH
+Swap for 
+Buy more USDC
+Getting the price…
+For 
+Looking for a way…
+The swap takes 
+less than a cent
+. Mercuryo's card fee is separate.
+This coin cannot be bought through USDC.
+Try again
+USDC with a card
+You have 
+On Base, bought at Mercuryo
+A little ETH for the fee
+Already there
+The app takes it from the USDC
+Arrives on 
+This swap loses a lot. Try a larger amount or another coin.
+To send or sell {0} later you will need a little {1} on {2}.
+Swap the {0} you have
+No card, 
+Done
+Now
+Later
+My wallet
+My card
+My QR code
+Card settings
+Share
+Copy
+One address for these networks: {0}. 
+For the {0} network only. 
+The balance is hidden: a friend in Skhovok will not see it. Nobody can take anything with an address.
+Whoever scans the card sees this address's balance but cannot take anything.
+QR code of {0}
+ and more
+Name on the card
+Seen by those you show the card to
+Show the balance
+Those who scan the card in Skhovok will not see it. On the blockchain an address is open to everyone, and pictures sent earlier stay as they were.
+Seen by everyone who scans the card
+Color
+Background
+The address {0} is verified
+WalletConnect could not verify the address. Make sure you opened exactly {0} yourself.
+The request did not come from {0}, though the site says so. It looks like a fake.
+Address mismatch
+This site is reported as a scam. Reject the request.
+Scam site
+Waiting for the site…
+Not connected
+The code is out of date or already used. Reload the site and scan a new one.
+The site uses WalletConnect version 1, which no longer works.
+WalletConnect refused the connection. Check that the phone's date and time are right.
+No connection to WalletConnect or the site. Check the internet and try again.
+Got it
+Connect the wallet?
+The site needs a network that Skhovok lacks or that is off. See Settings → Networks.
+You need a wallet with an Ethereum address that can sign.
+Wallet
+Networks: 
+The site will see the address, balance and history. It cannot spend without your approval.
+Reject
+Connect for sure
+Connect despite the risk
+Connect
+Connect a site
+On the site press Connect wallet, choose WalletConnect and scan the code.
+Scan the code
+Or paste a wc: link
+This is not a WalletConnect link.
+Paste
+Sign the message?
+Give permission?
+Send?
+Approve the transaction?
+This is not readable text. Sign only if you fully trust the site.
+This signature may let the site take your tokens with no further transaction. Check who gets it and how much.
+unlimited
+Permission to spend
+Spender
+The contract could take all your {0} at any time, even future ones. Agree only for sites you trust.
+Contract {0} will control all your NFTs of this collection. NFTs are often stolen this way.
+You send
+To
+Sent with the call
+Contract
+Test network
+Network
+Hold
+Sign
+Show less
+Show all
+{0} of {1} entered
+Fingerprint or face
+Delete
+Too many tries. Wait 
+{0} min
+Biometrics changed on this phone. Enter the PIN and turn it on again in settings.
+Wrong PIN. 
+Tries left: {0}
+Welcome back
+Enter your PIN to open the wallet
+Confirm it is you
+Skhovok
+Coins falling into the stash
+Your crypto.\nYour keys.
+Keys are made and kept only on this phone. No sign-up.
+Create a wallet
+I already have one
+New PIN
+Choose a PIN
+6 digits. It opens the app and confirms payments.
+That PIN is easy to guess. Pick another.
+Repeat the PIN
+The PINs differ. Start again.
+Open with fingerprint or face?
+It is quicker. The PIN will still work.
+Turn on
+Not now
+Turn on biometrics
+Main
+Wallet {0}
+New wallet
+Create
+Name
+Recovery phrase length
+12 words
+24 words
+Next you will see the words that open this wallet on any phone. Have pen and paper ready.
+One wallet holds addresses for Bitcoin, Ethereum and compatible networks, Solana and TRON.
+Could not read the file.
+“{0}” is not a BIP-39 word. Check the spelling.
+Now {0}. A phrase has 12, 15, 18, 21 or 24.
+The checksum does not match. Check the word order.
+This does not look like a {0} address.
+Already added: {0}.
+Wallet restored
+Wallet added
+Watching the address
+The password does not fit this file.
+The file has no wallets.
+Restored: {0}
+This is not a Skhovok backup.
+This key does not work. Check that you copied all of it.
+Add existing
+Watch
+Add
+Restore
+Phrase
+Key
+Address
+File
+Words separated by spaces
+Enter your phrase only here. No support team will ever ask for it.
+Private key
+WIF format, starts with K or L
+Base58 string
+64 hex characters
+You see the balance and history but cannot send.
+Choose a backup file
+File chosen
+Usually named skhovok-backup.json
+There is no files app on this phone.
+Backup password
+Show the secret
+Recovery phrase
+Written down, check me
+Do it later
+Anyone who sees this can take all the money. Write it on paper, take no photos. Without your note it cannot be recovered.
+Phrase saved. Your wallet is safe.
+Quick check
+Finish
+Which word is number {0}?
+Right
+Wrong
+Your card
+Card
+Send
+“{0}” in your contacts has a different address. Check whose card this is before sending.
+This is the address of the wallet you are using now.
+This is your wallet “{0}”.
+The current wallet is view-only, so it cannot send.
+Could not load the balance.
+No answer from {0}. There may be more there.
+Edit contact
+Saved as “{0}”
+Save to contacts
+The card stays with you
+Copy address
+Share the card
+Coins on the card
+Card without a name
+The owner has hidden the balance
+This network is off in the settings
+Loading the balance
+Balance unknown
+Balance
+Get ETH for 0.5 USDC
+The price is poor right now. Try a little later.
+The swap did not happen and all your USDC is still yours. You can try again.
+ETH for fees
+Hold to swap
+Confirm the swap
+The ETH is in your wallet
+Now you can send and sell USDC.
+Waiting for ETH
+Usually under a minute. If it fails within half an hour, your USDC stays with you.
+You give
+You get about
+At least
+Network fee
+already included
+Swapped by
+You already have ETH on {0}, so this swap is not needed.
+You need at least 0.5 USDC on {0}.
+This swap needs no ETH. The permission covers only these 0.5 USDC; the rest is not touched.
+ of 
+Set a goal
+Reached
+New goal
+What are you saving for?
+Give it a name and a sum. Skhovok will count what is there and what is left.
+{0}% saved
+Goal reached. Well done!
+Amounts are hidden
+Waiting for the rate
+Left: 
+. The date was {0}
+. By {0} it takes {1} a week
+Several goals may count the same money. 
+The money stays in the wallet and can be spent at any time. The sum moves with the coins' prices.
+Edit the goal
+What for
+How much, {0}
+Enter the sum as a number
+What to count
+The whole wallet
+By when
+No date
+A month
+3 months
+6 months
+A year
+Save
+Delete the goal
+Sent
+Received
+Swap to {0}
+Contract approval
+Staked
+Deposit
+Withdrawal
+NFT sent
+Cancellation
+App action
+Waiting for confirmation
+Do not copy this address
+Failed
+Pending
+From 
+To 
+Looking for your transfers
+The first time takes up to a minute. They will appear here by themselves.
+The history service did not answer: {0}. That does not mean there were no transfers, and the balance is not affected.
+The history is incomplete: {0}. Some transfers could not be read.
+No history yet
+Incoming funds, payments and swaps will show up here.
+All history
+History
+All
+In
+Out
+Swaps
+Market
+Swap
+Switch wallet
+Scan QR
+Settings
+Show amounts
+Hide amounts
+Amounts hidden. Tap to show
+ in 24 h
+Checking the balance…
+Balance unknown: no connection
+The total of all assets will be here
+Top up
+Receive
+Earn
+Last time Skhovok closed because of an error. The money is safe. A report will help fix it.
+Show the report
+Until the phrase is written down, losing the phone means losing the money.
+Save your phrase
+Do it now
+To send or swap {0} you need a little {1} on {2}.
+Add 
+View only: there is no key for this address here.
+No answer from {0}. Showing the last known amounts.
+Refresh
+Assets
+coins and NFTs
+Manage list
+Coins
+Other
+Wallet makeup: 
+Wallets
+Wallet addresses
+Back to wallets
+ · view only
+Addresses of {0}
+My addresses
+Manage
+Tap an address to copy it
+{0} and {1} more
+The Ethereum address also works on {0}.
+Price alerts
+Find a coin
+Prices did not load
+Getting the prices…
+Popular
+My coins
+Mine and saved
+All coins
+in a week
+in 24 h
+Largest
+Rising
+Falling
+Nothing found
+Try another name or symbol.
+Searching…
+None of the large coins is rising now.
+None of the large coins is falling now.
+Prices as of {0}, {1}. Data by CoinGecko
+Data by CoinGecko
+Remove {0} from saved
+Save {0}
+in 24 hours
+in a month
+in a year
+in 5 years
+Price chart, change {0}
+No chart for this period
+Day
+Week
+Mon.
+Year
+Price alert
+Buy
+The price did not load
+You have
+Alerts
+Above 
+Below 
+Here this coin can only be followed: Skhovok does not support its network yet.
+24 h low and high
+All-time high
+Market cap
+No. {0} among coins
+24 h volume
+{0} price alert
+Now {0}
+Price, {0}
+The alert fires once
+When the price rises to this level
+When the price falls to this level
+Checking the price about every 15 minutes
+More
+Copy contract address
+Hide from the list
+This is a test network. Its coins have no value, which is handy for practice.
+No NFTs yet
+Collections show in wallets with an Ethereum address.
+When you receive one on Ethereum or a compatible network, it will show up here.
+Token ID
+Send NFT
+Hold to send
+Recipient address
+Not an Ethereum address.
+Scan
+Payment
+Incoming payment
+Confirmed by the network
+Not confirmed yet
+≈ {0} at the time
+Date
+From
+Transaction ID
+Made in Skhovok from the {0} network's data. This is not a bank document.
+Receipt
+Receipt saved
+Could not write the file
+Could not share
+Save PDF
+There is no files app on this phone. Use Share instead.
+This is a link to a site, not a wallet address.
+There is no wallet address in this code.
+No QR code in this picture.
+Camera access needed
+Or pick a screenshot with a QR code from the gallery.
+Allow camera
+Pick from gallery
+There is no gallery on this phone. Point the camera at the code.
+What to send
+No coins for this address
+It takes only {0} coins.
+Nothing to send yet
+Fund the wallet first.
+Name not found.
+This is a {0} address. {1} needs a {2} address.
+The address is wrong. Check that you copied all of it.
+Recipient
+Next
+Address or .eth name
+{0} address
+Contacts
+My wallets
+Recent
+Amount
+This is more than you have
+Available
+Time
+Cheaper
+Normal
+Faster
+Review
+Confirm the payment
+This address looks like one you know, {0}, but the middle differs. Scammers forge addresses this way. Compare all of it.
+Possible forgery
+This is your own address.
+This address is a contract. Unless it is an exchange or an app you know, coins may be stuck there for good.
+You have not sent here before. Transfers cannot be undone, so check the address.
+The fee is paid in ETH and you have none yet. Swap half a dollar of USDC and come back here.
+Cancel it
+Speed it up
+Confirmed
+Waiting for the network
+Looks like spam. Do not follow links in the token's name or copy this address.
+Taking long? Raise the fee, or cancel before the network accepts it.
+Speed up
+Cancel
+When
+Fee
+Copy transaction ID
+Add to contacts
+Send again
+What to receive
+Coin or network
+Receive {0}
+Send only {0} on {1} here. Coins from another network may be lost.
+ in Skhovok
+Protection
+PIN and biometrics
+Auto-lock, payment checks
+Backup
+All wallets in one encrypted file
+Connected sites
+Money
+Currency
+Networks
+App
+Look
+Icon, theme, colors, motion
+Widgets
+Balance, card, goal and prices on the home screen
+Language
+Same as the phone: 
+Notifications
+Money, goals, news, prices
+Hide spam
+Unknown tokens and empty transfers in history
+Hide small balances
+Assets worth less than $1
+About and updates
+Version {0} is out, you have {1}
+Version {0}
+Theme
+System
+Light
+Dark
+Colors
+Oak
+Plum
+Sea
+Rowan
+Ink
+Wallpaper
+Motion
+Haptics
+App icon
+It changes on the phone as soon as you go to the home screen. If the icon disappears from there, drag it back from the app list.
+Right away
+After a minute
+After 5 minutes
+After an hour
+Change PIN
+Current PIN
+To open and confirm
+Add a fingerprint or face in the phone settings first
+Auto-lock
+Confirm every payment
+PIN or biometrics before sending
+Turn off confirmation
+Block screenshots
+Phrases and keys are always protected
+Lock now
+Erase everything on this phone
+When to ask for the PIN after you leave the app
+Erase all wallets
+Erase
+Keep
+Erase all wallets?
+The keys will be gone from this phone. Only a phrase or a backup file can bring the money back.
+\n\nPhrase not saved: 
+Backup saved
+Save file
+Create a backup
+The file holds every wallet and contact. Keep it on Google Drive or a computer: it opens nothing without the password.
+Password
+At least 10 characters
+Password again
+The passwords differ.
+A forgotten password cannot be recovered. A phrase on paper is still the safest.
+Own node
+For practice
+Sepolia test network
+Free coins with no value
+Own nodes
+Default
+{0} node
+RPC address
+The node did not answer. An https address is needed.
+This node belongs to another network.
+Use default
+No alerts
+Open a coin in the Market tab and tap the bell.
+Disconnect {0}
+No connections
+Sites that can see your address will be listed here.
+Disconnecting hides your address but does not take back token approvals. Check those on revoke.cash.
+Open
+About Skhovok
+For updates to install themselves, allow Skhovok to install them once.
+Allow
+Update automatically
+A new version installs itself while the app is closed
+Check now
+You have the latest version
+An update is out
+Error report
+If the app has closed by itself
+Skhovok has no accounts and no tracking. To learn about a new version the app reads one file and says nothing about you. The blockchain nodes and services below see your address and IP when the app asks for a balance.
+Where data comes from
+Prices and charts
+Market and logos
+Blockchain nodes
+History on Ethereum networks
+Links to sites
+Deposits
+The code has not had an independent audit yet. Start with small amounts.
+Licenses
+Only technical lines: when and where the app closed. No addresses, sums, phrases or keys. Only you can send the full report.
+Phrase saved
+Phrase not saved yet
+View only
+Create new
+With its own recovery phrase
+Phrase, key, address or backup file
+Use this wallet
+Mark
+Mark {0}
+Addresses
+Secrets
+Saved
+Write it down now
+Solana address
+Path {0}
+Remove from this phone
+Wallets derive the Solana address differently. If the balance looks empty after moving, pick the other path.
+Phantom, Solflare and others
+Remove {0}
+Remove
+Remove {0}?
+The address just leaves the list.
+The money stays on the blockchain. Only the phrase or key can bring the wallet back.
+This wallet's phrase is not saved. If you remove it, the money is lost for good.
+Asset list
+Add token
+Token or network
+Add another token
+Bitcoin has no tokens
+Pick a wallet with another network.
+Name or contract address
+Paste address
+Search by name, or paste the contract address from the project's official site. Fakes can share a name.
+Not found
+Check the network and the address.
+{0} added
+ · not verified
+Already listed
+Add contact
+No contacts yet
+Save an address under a name so you need not check it each time.
+New contact
+Contact
+The address is wrong.
+{0}: saved
+Delete contact
+Support the developer
+Skhovok is free and has no ads
+Thank you for being here
+Skhovok is free, with no ads and no fees of its own. If it has been useful, you can say thanks with any amount.
+How much
+With what
+This wallet has no coin worth that much. Choose less or copy an address below.
+Or copy an address
+{0} and compatible networks
+This is voluntary and changes nothing in the app. A transfer cannot be undone.
+Same as the phone
+Amounts are hidden in the whole app now
+The home screen is seen without the PIN
+Hold an empty spot on the phone's home screen, choose Widgets and find Skhovok.
+The phone refused. Hold an empty spot on the home screen and choose Widgets.
+To resize a widget, hold it on the home screen and drag its edge.
+Sell
+The address is copied for you. Just paste it on the site.
+Nothing to sell yet
+Coins from your wallet will show up here.
+Nothing to buy here
+There is nothing on sale for this wallet's networks.
+To send {0} later you need a little {1} on {2}. Better buy it first.
+Choose 
+In the EU {0} is usually not sold for a card. If the site does not have it, buy USDC and swap it.
+Sending USDC for sale takes a little ETH for the fee. Get it here first, then sell all the rest.
+The money goes to a card in $ or €. The first time, Mercuryo will ask you to confirm your identity.
+Pay with a card in $ or €, or with Google Pay. A Ukrainian bank will most likely decline a hryvnia card.
+Save your phrase first
+If the phone is lost, only these words can bring the money back. Writing them down takes a minute.
+Top up anyway
+On the site, tap “Sell”
+Change the coin on the site
+change to
+ marked {0}
+Mercuryo opens on buying. Switch to “Sell” at the top.
+Switch to “Sell” at the top. Then tap BTC and choose {0}.
+Mercuryo always opens with BTC. Tap BTC there and choose {0}. The address will not fit any other coin.
+To sell everything, paste the amount {0}. It is copied for you.
+You have no {0} on {1} yet. Without it {2} cannot be sent.
+Got it, open
+More: 
+More coins
+Need another one? Find it in the Market, “Buy” is there too.
+To the Market
+Buy another coin
+Already in your wallet
+Waiting for {0}
+As soon as Mercuryo sends the coins, they will show up here.
+Copy the address again
+Open Mercuryo again
+Did Mercuryo give an address?
+Copy it on the site and send exactly the amount it shows from here.
+Copy the full amount
+There: “Sell”, coin 
+The network on the site must be {0}, or the coins will be lost.
+Swaps are not available here
+This wallet is view only.
+Swaps work on Ethereum and compatible networks. Pick a wallet with such an address.
+Have 
+{0} amount
+You get
+Flip
+Rate
+Route
+Slippage limit
+Change
+Lost to rate and fees
+Enter an amount
+Not enough {0}
+Review swap
+LI.FI finds the routes. Its fee is already in the amount; Skhovok adds nothing.
+If the price moves more than this, the swap fails and the network fee is spent.
+Pick a token
+Name, symbol or contract address
+Token not found
+Check the network or paste the contract address.
+all
+You get at least
+You will lose about {0} of the value. Try a smaller amount or another pair.
+First the contract is allowed to use exactly this amount, then the action runs. The network fee is paid twice.
+Step 1 of 2: waiting for the approval…
+Step 2 of 2: sending…
+Hold to confirm
+the price got worse, refresh the swap
+An Ethereum address is needed
+Deposits work on Ethereum and compatible networks.
+Rates did not load. Check the internet and reopen this page.
+Working now
+Staking
+Dollar coin deposits
+Rates float and are not guaranteed. The money sits in Lido and Aave contracts: if one is hacked, it can be lost.
+per year
+ETH staking
+{0} deposit
+Open Lido
+Withdraw
+a year at the current rate
+Already working: {0} {1}
+Withdrawing stETH takes from one to several days. The easiest way is to swap stETH for ETH in the Swap tab, which is instant. Or make a request on the Lido site.
+Amount, {0}
+Only {0} available
+{0} available
+In a month
+In a year
+How it works
+Your ETH helps confirm Ethereum blocks. You get stETH in return, and its amount grows a little every day.
+Other people borrow the coins against collateral and pay interest. You can withdraw any time while the pool has free funds.
+Review deposit
+Review withdrawal
+Outdated
+New
+Current
+Downloading: {0}%
+Installing. Skhovok will close; open it again afterwards.
+Update
+The first time, the phone will ask to allow installs from Skhovok. Wallets and settings stay in place.
+The phone does not let Skhovok show notifications.
+Incoming funds, payments and swaps
+When the whole sum is there
+When a new version is out
+Coin prices
+Watching none
+Watching: {0}
+The app checks about every 15 minutes. If the phone is saving battery, a notice may come later.
+Open Skhovok and create a wallet
+As of 
+Show the amount
+Hide the amount
+Balance not known yet
+The amount is hidden
+Checking the balance
+Tap the eye to show
+{0} network. Tap to change
+The card's QR code, {0} network
+Tap to set a goal
+Reached!
+{0} saved
+Refresh the prices
+Getting the prices
+Lime
+Mint
+Night
+Cherry
+Sky
+Shapes
+Sun
+Plain
+Flag
+Phone
+Computer
+Trip
+Home
+Gift
+Studies
+Dream
+Moss
+Milk
+Rose
+Glass
+Dawn
+Blueprint
+The total, the day's change and buttons
+A QR code for others to send you money
+Goal
+How much is already saved
+Your own and starred coins
+The wallet total, the day's change and buttons to send, receive and scan
+How much is saved for the nearest goal
+#word
+#wallet
+#coin
+#address
+#network
+T
+B
+M
+~{0} s
+~{0} h
+{0} s
+5 y.
+Skhovok has no accounts and no tracking. The blockchain nodes and services below see your address and IP when the app asks for a balance.
+Privacy policy
+The network fee jumped several times, so nothing was signed. Try again.
+This token is not on any checked list. A fake can be given any familiar name.
+Skhovok could not check what this transaction does. Approve it only if you fully trust the site.
+What will change
+Nothing leaves and nothing comes.
+After this, contract {0} will be able to take your {1}.
+You give and get nothing back. If you did not mean to, reject it.
+Swap for {0}
+The swap for {0} on {1} is still under way.
+Show
+Without {1} you can neither send nor swap {0} on {2}. No top-up needed: a little of what you already have is enough.
+No coin for the fee
+Coin for fees
+Even with nothing to pay the fee
+Not available here
+Turn on the network you need in the settings.
+{0} is in your wallet
+The swap failed. The coins are coming back to your address.
+The swap did not happen and all your coins are still yours. You can try again.
+Now you can send and swap on {0}.
+Usually a few minutes. You can close this page; the swap will finish by itself.
+Usually under a minute. If it fails, your coins stay with you.
+Nothing to swap for {0}
+TRON takes fees only in TRX, so TRON tokens cannot help themselves out. A coin from another network or a little TRX will do.
+It takes any other coin worth at least a few dollars that can be swapped.
+Buy with a card
+{0} leaves from {1}, where you can pay the fee. If the swap fails, the coins return to your address.
+This swap needs no {0}: the fee is kept out of your {1}. The rest of your coins is not touched.
+What to give
+The price is poor right now. Try another sum, another coin or a little later.
+This coin takes at least {0} dollars right now. Pick a larger sum or another coin.
+You are short of {0} for the fee. Swap a little of what you have and I will bring you back to this payment.
+For another wallet or an exchange
+A code with the address only
+Any phone's camera opens this code: right in Skhovok, or on a page where it can be downloaded.
+No
+Let the site use the camera?
+{0} wants to use the camera. It is usually needed to confirm your identity.
+Minimize
+Copy the link
+Open in another browser
+The page did not open
+Check the internet and try again.
+Back to the page
+Close the page
+If the page has no Google Pay, open it in another browser: the button is in the menu with three dots.
+Point the camera at a QR code
+Gallery
+Flashlight
+The clipboard is empty.
+Analytics
+Month
+All time
+This wallet
+All wallets
+No operations in this time
+Choose a longer period.
+Nothing to count yet
+Spending, fees and your favorite coin will show up here after the first operation.
+Network fees
+Largest purchase
+By card or swap
+Fees by network
+The price service did not answer, so some sums may be missing.
+Operations without a known price: {0}. The sums leave them out.
+The history is not read yet: {0}. Open that wallet for a minute, and it will be counted too.
+Sums use the prices of the day of each operation and today's currency rate. Transfers between your own wallets and swaps are not spending. Card purchases are remembered since version 1.21.
+Spent
+Transfers {0}, fees {1}
+Spending over time. The most: {0}
+Favorite coin
+The most you have had
+Balance on that day
+Balance chart
+Who you send to most
+last {0}
+My analytics
+Last 30 days
+Last 12 months
+Sent to the same person
+#operation
+#time
+The safe is open
+{0} can be spent again.
+{0} is in the safe, so this was stopped.
+Ask for money
+A code or a link with the sum in it
+Goals and safe
+There is money in the safe
+Put in the safe
+Safe
+In the safe
+Opens {0}
+What to put away?
+Pick a sum and a time. Until then Skhovok will not let it be sent, swapped or taken by a site.
+Open. This money can be spent again.
+Opens early: {0}
+Left: {0}
+Remove from the list
+Open early
+The safe works only in Skhovok on this phone. Whoever knows the secret phrase can take the money through another wallet. If you delete Skhovok, the safe is gone and the money stays with the phrase.
+The money is free in a day: {0}. This gives you time to change your mind or to notice that scammers are rushing you.
+Open in a day
+Keep it shut
+A little {0} stays out of the safe for fees.
+For how long
+A day
+A week
+Opens
+The money cannot be reached before that.
+If you need the money sooner, the safe opens a day after you ask.
+Lock the safe
+{0} more in the safe
+You are asked for
+Who asks
+as the request says
+Pay only if you agreed on this money yourself. A request can carry any name.
+This wallet is view only. Pick another one and open the request again.
+This wallet does not work with {0}. Pick another one and open the request again.
+{0} is switched off in the settings.
+Open Networks
+You are {0} {1} short. You have {2} free.
+What to ask for
+Send me {0} (on {1}) with Skhovok. Everything is filled in:
+QR code asking for {0}
+Your friend scans the code with a camera or opens the link. In Skhovok the coin, the sum and your address are already there, and only the yes is left. Without Skhovok a page opens where it can be downloaded.
+Change the sum
+Ask for a sum
+Everything is filled in for your friend
+How much to ask for
+Your friend sends exactly this much {0}. Its value may move a little.
+Show the code
+#day
+#hour
+#minute
+Update Skhovok
+New versions and warnings from the developer
+Skhovok news
+Warnings from the developer
+A new request can be made a week after the last one.
+Approved
+Count this phone
+Device code
+For example: found a bug, helped with a translation, told others about Skhovok
+Not available for now
+Not this time
+Once a day: the version and the language. No addresses, sums or code
+Reward
+Send the request
+Sent to your address
+Thank you for helping Skhovok.
+The developer decides who gets a reward and how much, so it is not guaranteed. They will see this text, the device code {0} and your {1} address, and an address shows its balance.
+The developer has closed this for your phone. You can send your money at any time.
+The developer has switched this off for now while fixing something. The money is safe and sending works.
+The developer reads it in person. The answer comes here and as a notification.
+The developer sends the money in person, which may take a few days.
+The request is sent
+There are many requests today. Try tomorrow.
+This version is out of date. Update Skhovok to {0} and everything will work. Sending and receiving work even now.
+What the reward is for
+Where to receive
+You need a wallet with an Ethereum or Solana address.
+You never have to pay or name your phrase to get a reward. Whoever asks for that is a scammer.
+Your last request is still waiting for an answer.
+For helping Skhovok, as the developer decides
+Skhovok has no accounts. The developer sees only totals: how many phones, which versions, languages and countries. When the app fails, only the place in the code is sent. The blockchain nodes and services below see your address and IP when the app asks for a balance.
+From another wallet or an exchange
+Tap to open Skhovok
+Your request has an answer
+Your reward is approved
+Your reward is sent
+A question from the developer
+The developer has answered
+Coins and NFTs are here now: swipe from left to right
+Thank you for the answer
+Your answer
+The poll is over.
+Write to the developer
+This looks like a phrase or a key. Never show them to anyone, not even to the developer.
+You have written three times today. Let's go on tomorrow.
+There are many letters today. Try tomorrow.
+Letters are not accepted right now.
+Your letter
+The developer will see the text, the device code {0}, and Skhovok's version and language. The answer comes here and as a notification.
+The developer's answer
+Report errors
+Only the version, Android and the place in the code
+There is an answer
+A question, an idea or a bug
+The service that takes the fee in {0} does not answer right now. Your money is safe, try a little later.
+The one before is still on its way. Wait for it and try again.
+The {0} network fee is larger than this sum. Send more.
+Notices
+All quiet
+Skhovok's messages will show up here: updates, tips and warnings.
+The network takes ≈ {0} as its fee, not us
+Arrives ≈ {0}
+There is no {0} for the fee, so it comes out of your {1}. The Pimlico service pays the {2} network. Skhovok takes nothing.
+The first payment like this sets up your address on this network once. The key and the money stay with you.
+This fee goes to the {0} network. Skhovok takes nothing.
+The recipient gets
+From the sum
+On top
+Leaves the wallet
+Will be swapped
+the rest stays for the fee
+This one has been bought or taken off sale. Choose another.
+OpenSea does not sell NFTs to this address. Your money is safe.
+Skhovok could not check this purchase, so it was not signed. Your money is safe.
+NFT bought
+Find a collection
+Collections
+There are no such collections right now.
+Prices as of {0}, {1}. Data by OpenSea
+Data by OpenSea
+from {0}
+Collection
+Lowest price
+Sold in 24 h
+Owners
+On sale now
+Nothing is on sale now
+Look in later.
+Buy an NFT
+This wallet is view only and cannot buy.
+You need about {0} on the {1} network in one coin: {2}.
+Not enough money
+OpenSea's fee is already in the price
+Show others
+Hold to buy
+The price has changed a little. Check the new amount and hold the button again.
+Find an author
+The pictures did not load
+Dearer
+Authors
+Try another name.
+Open full screen
+Author
+Your picture is accepted
+Your picture has been bought
+Your picture was not accepted
+“{0}” can be put on sale.
+NFT made
+Put up your own picture
+My pictures
+Accepted, ready to sell
+Set a price, and the money comes to you
+From people with Skhovok
+This picture is yours.
+All of it goes to the author
+Being checked
+Not accepted
+One step left
+On sale
+Sold
+Off sale
+You have sent many pictures today. Try tomorrow.
+There are too many pictures today. Try tomorrow.
+The price has to be from $0.10 to $100,000.
+This picture does not fit. Choose another.
+Something has changed. Refresh the page and try again.
+The network does not see your picture yet. Try in a minute.
+Check the title and the name: no links or long codes.
+New picture
+Sell a picture of your own
+Have you drawn it or taken the photo yourself? Send it, set a price, and once it is checked people can buy it in Skhovok. The money comes straight to your wallet.
+There is no gallery on this phone.
+Send to be checked
+Sent. The answer will come as a notification.
+The chosen picture
+Choose a picture
+Title
+Author: the name everybody will see
+Price in dollars
+The buyer pays in USDT or USDC. All of it is yours, Skhovok takes nothing.
+Send only what you have made yourself. Somebody else's work, intimate pictures and violence will not be accepted. Once accepted, the picture stays on the network for good and nobody can delete it.
+The developer looks at every picture himself. You will get a notification when he answers.
+The developer has not let this picture onto the market.
+The money has come to your wallet. See the history.
+Everybody can see the picture on the market. When it is bought, {0} will come to your wallet.
+Take off sale
+The picture is already on the network. All that is left is to put it on sale.
+Accepted! Now the picture becomes an NFT in your wallet and can be bought.
+Put on sale
+Open the wallet you made this picture with.
+Writing the picture to a network takes a little USDT, USDC or ETH on one of these: Base, Arbitrum, Optimism or Ethereum.
+Step 1 of 3: writing the picture to the network…
+Step 2 of 3: allowing the sale…
+Step 3 of 3: putting it on the market…
+Hold to take off
+Hold to put on sale
+The picture is on the market
+The network takes its fee twice: for writing the picture and for allowing the sale. The second is much smaller.
+Savings
+At work: {0}
+Your money is at work
+Up to {0} a year, the rate floats
+Coins that earn interest
+Put a sum away for a time
+Locked: {0}
+Archive
+The archive is empty
+Goals you reach, safes that open and deposits you withdraw will come here.
+Goals reached
+Opened safes
+Opened {0}
+Withdrawn deposits
+You already have that much. Enter a larger sum
+{0} to the author, {1} to Skhovok
+The buyer pays in USDT or USDC. Skhovok takes {0} of the price.
+You get {0}. The rest, {1}, is Skhovok's fee.
+Skhovok is free and has no ads. It lives on {0} of swaps and {1} of the pictures sold here. If you like, say thanks with any amount.
+LI.FI finds the routes. Its fee and Skhovok's are already counted in what you get.
+Skhovok's fee, {0}
+PIN, backup, sites
+Currency, contacts, networks
+Icon, theme, language
+Money, goals, prices
+Write
+A question or a bug
+For helping Skhovok
+About Skhovok, version {0}
+Say thanks
+Copy an address
+My thanks
+You have {0}
+What's new
+Permissions
+Notifications, camera and more in the phone's settings
+Step {0} of {1}
+Camera
+I'll tell you when money comes in, a transfer is done or an update is out.
+To scan QR codes. The camera never turns on by itself.
+So that new versions install right from Skhovok. The phone will open its settings: turn the switch on there and come back.
+Empty: {0}

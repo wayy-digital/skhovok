@@ -1,0 +1,1188 @@
+{0} đang chờ
+Mở Skhovok để xem yêu cầu
+Dùng PIN
+Nhà phát triển Skhovok
+Bản cập nhật không qua kiểm tra nên không được cài.
+Tải xuống thất bại. Kiểm tra mạng rồi thử lại.
+Skhovok đã được cập nhật
+Bạn đang có phiên bản {0}. Chạm để mở.
+Phiên bản {0} đã sẵn sàng
+Bạn có {0}. Chạm để cài.
+Điện thoại không đủ chỗ trống.
+Điện thoại không nhận bản cập nhật. Hãy thử lại.
+{0}: đã chạm mốc
+Giá trên {0}
+Giá dưới {0}
+Đã nhận {0}
+Đã nhận {0} {1}
+Đã gửi 
+Đổi xong
+Tới {0}. Biên lai đã sẵn sàng
+Biên lai đã sẵn sàng
+Giao dịch thất bại
+{0} vẫn là của bạn. Mạng có thể đã thu phí.
+Đạt mục tiêu: {0}
+Chúc mừng!
+Đã gom đủ số tiền: {0}
+Đã có phiên bản {0}
+Bạn có {0}. Chạm để cập nhật.
+Tiền vào và tiền ra
+Cập nhật
+Mục tiêu
+Giá
+Yêu cầu từ trang web
+Đã chép
+Không có trình duyệt để mở trang
+~{0} phút
+Hôm nay
+Hôm qua
+Không đủ {0} để trả phí mạng {1}. Nạp thêm {0} rồi thử lại.
+Số dư không đủ cho số tiền và phí.
+Hợp đồng sẽ từ chối việc này
+Quá ít. Mức tối thiểu của mạng là {0}.
+Giữ lại ít nhất {0} trong tài khoản hoặc gửi hết.
+Không thể gửi token này tới địa chỉ đó.
+Mạng không chấp nhận
+Hiện không có tuyến cho cặp và số tiền này. Hãy đổi số tiền hoặc token.
+Dịch vụ đang bận. Thử lại sau một phút.
+Dịch vụ báo lỗi {0}. Hãy thử lại.
+Phản hồi của dịch vụ không qua kiểm tra an toàn nên đã dừng.
+Không có kết nối. Kiểm tra mạng rồi thử lại.
+Có lỗi xảy ra. Hãy thử lại.
+Ethereum và mạng tương thích
+Xong: {0} {1} đã xác nhận
+Giao dịch {0} thất bại
+Đóng
+Quay lại
+Đang tải
+Xóa
+Hiện chưa ai đổi USDC sang đồng này. Hãy thử sau.
+Mua 
+Mua USDC
+Mua ETH
+Đổi sang 
+Mua thêm USDC
+Đang lấy giá…
+Với 
+Đang tìm tuyến…
+Phí đổi 
+dưới một xu
+. Phí thẻ của Mercuryo tính riêng.
+Không thể mua đồng này qua USDC.
+Thử lại
+USDC bằng thẻ
+Bạn có 
+Trên Base, mua ở Mercuryo
+Một ít ETH trả phí
+Đã có sẵn
+Ứng dụng lấy từ USDC
+Về trên mạng 
+Đổi kiểu này mất nhiều. Hãy thử số tiền lớn hơn hoặc đồng khác.
+Để gửi hoặc bán {0} sau này, bạn cần một ít {1} trên {2}.
+Đổi {0} bạn đang có
+Không cần thẻ, 
+Xong
+Ngay
+Để sau
+Ví của tôi
+Thẻ của tôi
+Mã QR của tôi
+Cài đặt thẻ
+Chia sẻ
+Chép
+Một địa chỉ cho các mạng: {0}. 
+Chỉ cho mạng {0}. 
+Số dư đang ẩn: bạn bè trong Skhovok sẽ không thấy. Có địa chỉ cũng không ai lấy được gì.
+Ai quét thẻ sẽ thấy số dư của địa chỉ nhưng không lấy được gì.
+Mã QR của {0}
+ và khác
+Tên trên thẻ
+Người bạn cho xem thẻ sẽ thấy
+Hiện số dư
+Người quét thẻ trong Skhovok sẽ không thấy. Trên blockchain, địa chỉ là công khai, và ảnh đã gửi trước đó không đổi.
+Ai quét thẻ cũng thấy
+Màu
+Nền
+Địa chỉ {0} đã được xác minh
+WalletConnect không xác minh được địa chỉ. Hãy chắc rằng chính bạn đã mở {0}.
+Yêu cầu không đến từ {0}, dù trang web nói vậy. Có vẻ là giả mạo.
+Địa chỉ không khớp
+Trang này bị báo là lừa đảo. Hãy từ chối.
+Trang lừa đảo
+Đang chờ trang web…
+Chưa kết nối
+Mã đã hết hạn hoặc đã dùng. Tải lại trang và quét mã mới.
+Trang dùng WalletConnect phiên bản 1, không còn hoạt động.
+WalletConnect từ chối kết nối. Kiểm tra ngày giờ trên điện thoại.
+Không kết nối được với WalletConnect hoặc trang web. Kiểm tra mạng rồi thử lại.
+Đã hiểu
+Kết nối ví?
+Trang cần một mạng Skhovok không có hoặc đang tắt. Xem Cài đặt → Mạng.
+Cần ví có địa chỉ Ethereum và ký được.
+Ví
+Mạng: 
+Trang sẽ thấy địa chỉ, số dư và lịch sử. Không thể tiêu tiền nếu bạn chưa duyệt.
+Từ chối
+Vẫn kết nối
+Kết nối dù có rủi ro
+Kết nối
+Kết nối trang web
+Trên trang, bấm Connect wallet, chọn WalletConnect rồi quét mã.
+Quét mã
+Hoặc dán liên kết wc:
+Đây không phải liên kết WalletConnect.
+Dán
+Ký thông điệp?
+Cấp quyền?
+Gửi?
+Duyệt giao dịch?
+Không đọc được nội dung này. Chỉ ký nếu bạn hoàn toàn tin trang web.
+Chữ ký này có thể cho trang lấy token của bạn mà không cần giao dịch khác. Kiểm tra ai nhận và bao nhiêu.
+không giới hạn
+Quyền chi tiêu
+Cho ai
+Hợp đồng có thể lấy toàn bộ {0} của bạn bất cứ lúc nào, kể cả sau này. Chỉ đồng ý với trang bạn tin.
+Hợp đồng {0} sẽ quản lý mọi NFT của bạn trong bộ này. NFT thường bị trộm theo cách này.
+Bạn gửi
+Tới
+Gửi kèm lệnh gọi
+Hợp đồng
+Mạng thử nghiệm
+Mạng
+Giữ
+Ký
+Thu gọn
+Hiện tất cả
+Đã nhập {0} trên {1}
+Vân tay hoặc khuôn mặt
+Xóa
+Thử quá nhiều lần. Chờ 
+{0} phút
+Sinh trắc học trên điện thoại đã đổi. Nhập PIN rồi bật lại trong cài đặt.
+Sai PIN. 
+Số lần còn lại: {0}
+Chào mừng trở lại
+Nhập PIN để mở ví
+Xác nhận đó là bạn
+Skhovok
+Đồng xu rơi vào chỗ cất giấu
+Crypto của bạn.\nKhóa của bạn.
+Khóa được tạo và chỉ nằm trên điện thoại này. Không cần đăng ký.
+Tạo ví
+Tôi đã có ví
+PIN mới
+Chọn PIN
+6 chữ số. Dùng để mở ứng dụng và xác nhận thanh toán.
+PIN này dễ đoán. Hãy chọn PIN khác.
+Nhập lại PIN
+PIN không khớp. Làm lại từ đầu.
+Mở bằng vân tay hoặc khuôn mặt?
+Như vậy nhanh hơn. PIN vẫn dùng được.
+Bật
+Không phải bây giờ
+Bật sinh trắc học
+Chính
+Ví {0}
+Ví mới
+Tạo
+Tên
+Độ dài cụm từ khôi phục
+12 từ
+24 từ
+Tiếp theo bạn sẽ thấy các từ mở ví này trên mọi điện thoại. Chuẩn bị giấy và bút.
+Một ví có địa chỉ Bitcoin, Ethereum và mạng tương thích, Solana và TRON.
+Không đọc được tệp.
+“{0}” không phải từ BIP-39. Kiểm tra chính tả.
+Hiện có {0}. Cụm từ gồm 12, 15, 18, 21 hoặc 24.
+Mã kiểm tra không khớp. Kiểm tra thứ tự các từ.
+Đây không giống địa chỉ {0}.
+Đã thêm rồi: {0}.
+Đã khôi phục ví
+Đã thêm ví
+Đang theo dõi địa chỉ
+Mật khẩu không đúng với tệp này.
+Tệp không có ví nào.
+Đã khôi phục: {0}
+Đây không phải bản sao lưu Skhovok.
+Khóa này không dùng được. Kiểm tra xem đã chép đủ chưa.
+Thêm ví có sẵn
+Theo dõi
+Thêm
+Khôi phục
+Cụm từ
+Khóa
+Địa chỉ
+Tệp
+Các từ cách nhau bằng dấu cách
+Chỉ nhập cụm từ ở đây. Không bộ phận hỗ trợ nào hỏi nó.
+Khóa riêng
+Dạng WIF, bắt đầu bằng K hoặc L
+Chuỗi base58
+64 ký tự thập lục phân
+Bạn xem được số dư và lịch sử nhưng không gửi được.
+Chọn tệp sao lưu
+Đã chọn tệp
+Thường có tên skhovok-backup.json
+Điện thoại không có ứng dụng quản lý tệp.
+Mật khẩu bản sao lưu
+Hiện bí mật
+Cụm từ khôi phục
+Đã ghi, kiểm tra tôi
+Để sau
+Ai thấy cụm này có thể lấy hết tiền. Hãy ghi ra giấy, đừng chụp ảnh. Không có bản ghi thì không khôi phục được.
+Đã lưu cụm từ. Ví của bạn an toàn.
+Kiểm tra nhanh
+Hoàn tất
+Từ số {0} là từ nào?
+Đúng
+Sai
+Thẻ của bạn
+Thẻ
+Gửi
+“{0}” có địa chỉ khác trong danh bạ. Kiểm tra thẻ của ai trước khi gửi.
+Đây là địa chỉ của ví bạn đang dùng.
+Đây là ví “{0}” của bạn.
+Ví hiện tại chỉ để xem, không gửi được.
+Không tải được số dư.
+{0} không trả lời. Có thể ở đó còn nữa.
+Sửa liên hệ
+Đã lưu là “{0}”
+Lưu vào danh bạ
+Thẻ sẽ ở lại với bạn
+Chép địa chỉ
+Chia sẻ thẻ
+Đồng trên thẻ
+Thẻ không tên
+Chủ thẻ đã ẩn số dư
+Mạng này đang tắt trong cài đặt
+Đang tải số dư
+Không rõ số dư
+Số dư
+Lấy ETH bằng 0,5 USDC
+Giá lúc này chưa tốt. Thử lại sau một chút.
+Chưa đổi được và toàn bộ USDC vẫn là của bạn. Bạn có thể thử lại.
+ETH để trả phí
+Giữ để đổi
+Xác nhận đổi
+ETH đã vào ví
+Giờ bạn có thể gửi và bán USDC.
+Đang chờ ETH
+Thường dưới một phút. Nếu sau nửa giờ chưa được, USDC vẫn là của bạn.
+Bạn đưa
+Bạn nhận khoảng
+Ít nhất
+Phí mạng
+đã tính sẵn
+Đổi qua
+Bạn đã có ETH trên {0}, không cần đổi.
+Cần ít nhất 0,5 USDC trên {0}.
+Lần đổi này không cần ETH. Quyền chỉ áp dụng cho 0,5 USDC này, phần còn lại không bị đụng tới.
+ trên 
+Đặt mục tiêu
+Đã đạt
+Mục tiêu mới
+Bạn tiết kiệm để làm gì?
+Đặt tên và số tiền. Skhovok sẽ đếm đã có bao nhiêu và còn thiếu bao nhiêu.
+Đã được {0}%
+Đã đạt mục tiêu. Chúc mừng!
+Số tiền đang ẩn
+Đang chờ tỷ giá
+Còn lại: 
+. Hạn là {0}
+. Đến {0} cần {1} mỗi tuần
+Nhiều mục tiêu có thể tính chung một khoản tiền. 
+Tiền vẫn ở trong ví và dùng được bất cứ lúc nào. Số tiền thay đổi theo giá đồng.
+Sửa mục tiêu
+Để làm gì
+Bao nhiêu, {0}
+Nhập số tiền bằng số
+Tính cái gì
+Cả ví
+Đến khi nào
+Không có hạn
+Một tháng
+3 tháng
+6 tháng
+Một năm
+Lưu
+Xóa mục tiêu
+Đã gửi
+Đã nhận
+Đổi sang {0}
+Quyền cho hợp đồng
+Staking
+Tiền gửi
+Rút
+Đã gửi NFT
+Hủy
+Thao tác ứng dụng
+Đang chờ xác nhận
+Đừng chép địa chỉ này
+Thất bại
+Đang chờ
+Từ 
+Tới 
+Đang tìm các lần chuyển của bạn
+Lần đầu mất tới một phút. Chúng sẽ tự hiện ra ở đây.
+Dịch vụ lịch sử không trả lời: {0}. Điều đó không có nghĩa là không có giao dịch, và số dư không bị ảnh hưởng.
+Lịch sử chưa đủ: {0}. Một số lần chuyển không đọc được.
+Chưa có lịch sử
+Tiền vào, thanh toán và lần đổi sẽ hiện ở đây.
+Toàn bộ lịch sử
+Lịch sử
+Tất cả
+Vào
+Ra
+Đổi
+Thị trường
+Đổi
+Chuyển ví
+Quét QR
+Cài đặt
+Hiện số tiền
+Ẩn số tiền
+Số tiền đang ẩn. Chạm để hiện
+ trong 24 giờ
+Đang kiểm tra số dư…
+Không rõ số dư: không có kết nối
+Tổng mọi tài sản sẽ ở đây
+Nạp tiền
+Nhận
+Sinh lời
+Lần trước Skhovok bị đóng do lỗi. Tiền vẫn an toàn. Báo cáo sẽ giúp sửa lỗi.
+Hiện báo cáo
+Khi chưa ghi cụm từ, mất điện thoại là mất tiền.
+Lưu cụm từ của bạn
+Làm ngay
+Để gửi hoặc đổi {0} bạn cần một ít {1} trên {2}.
+Thêm 
+Chỉ xem: không có khóa của địa chỉ này ở đây.
+{0} không trả lời. Đang hiện số liệu biết được gần nhất.
+Làm mới
+Tài sản
+đồng và NFT
+Quản lý danh sách
+Đồng
+Khác
+Thành phần: 
+Ví
+Địa chỉ ví
+Về danh sách ví
+ · chỉ xem
+Địa chỉ {0}
+Địa chỉ của tôi
+Quản lý
+Chạm vào địa chỉ để chép
+{0} và {1} mạng nữa
+Địa chỉ Ethereum cũng dùng được trên: {0}.
+Báo giá
+Tìm đồng
+Không tải được giá
+Đang lấy giá…
+Phổ biến
+Đồng của tôi
+Của tôi và đã lưu
+Tất cả các đồng
+trong tuần
+trong 24 giờ
+Lớn nhất
+Đang tăng
+Đang giảm
+Không tìm thấy
+Thử tên hoặc ký hiệu khác.
+Đang tìm…
+Hiện không có đồng lớn nào tăng.
+Hiện không có đồng lớn nào giảm.
+Giá lúc {0}, {1}. Dữ liệu CoinGecko
+Dữ liệu CoinGecko
+Bỏ {0} khỏi mục đã lưu
+Lưu {0}
+trong 24 giờ
+trong một tháng
+trong một năm
+trong 5 năm
+Biểu đồ giá, thay đổi {0}
+Không có biểu đồ cho khoảng này
+Ngày
+Tuần
+Tháng
+Năm
+Báo giá
+Mua
+Không tải được giá
+Bạn có
+Thông báo giá
+Trên 
+Dưới 
+Ở đây chỉ theo dõi được đồng này: Skhovok chưa hỗ trợ mạng của nó.
+Thấp và cao nhất 24 giờ
+Cao nhất mọi thời đại
+Vốn hóa
+Hạng {0} trong các đồng
+Khối lượng 24 giờ
+Báo giá {0}
+Hiện {0}
+Giá, {0}
+Thông báo chỉ đến một lần
+Khi giá tăng tới mức này
+Khi giá giảm tới mức này
+Giá được kiểm tra khoảng 15 phút một lần
+Thêm
+Chép địa chỉ hợp đồng
+Ẩn khỏi danh sách
+Đây là mạng thử nghiệm. Đồng ở đây không có giá trị, hợp để tập.
+Chưa có NFT
+Bộ sưu tập hiện trong ví có địa chỉ Ethereum.
+Khi bạn nhận NFT trên Ethereum hoặc mạng tương thích, nó sẽ hiện ở đây.
+Mã token
+Gửi NFT
+Giữ để gửi
+Địa chỉ người nhận
+Không phải địa chỉ Ethereum.
+Quét
+Thanh toán
+Tiền đến
+Mạng đã xác nhận
+Chưa xác nhận
+≈ {0} lúc đó
+Ngày
+Từ
+Mã giao dịch
+Tạo trong Skhovok từ dữ liệu mạng {0}. Đây không phải chứng từ ngân hàng.
+Biên lai
+Đã lưu biên lai
+Không ghi được tệp
+Không chia sẻ được
+Lưu PDF
+Điện thoại không có ứng dụng quản lý tệp. Hãy dùng “Chia sẻ”.
+Đây là liên kết trang web, không phải địa chỉ ví.
+Mã này không có địa chỉ ví.
+Ảnh này không có mã QR.
+Cần quyền dùng máy ảnh
+Hoặc chọn ảnh chụp màn hình có mã QR trong thư viện.
+Cho phép máy ảnh
+Chọn từ thư viện
+Điện thoại không có thư viện ảnh. Hướng máy ảnh vào mã.
+Gửi gì
+Không có đồng cho địa chỉ này
+Địa chỉ chỉ nhận đồng trên {0}.
+Chưa có gì để gửi
+Hãy nạp tiền vào ví trước.
+Không tìm thấy tên.
+Đây là địa chỉ {0}. {1} cần địa chỉ {2}.
+Địa chỉ sai. Kiểm tra xem đã chép đủ chưa.
+Người nhận
+Tiếp
+Địa chỉ hoặc tên .eth
+Địa chỉ {0}
+Danh bạ
+Ví của tôi
+Gần đây
+Số tiền
+Nhiều hơn số bạn có
+Khả dụng
+Thời gian
+Rẻ hơn
+Thường
+Nhanh hơn
+Kiểm tra
+Xác nhận thanh toán
+Địa chỉ này giống một địa chỉ quen, {0}, nhưng đoạn giữa khác. Kẻ lừa đảo giả địa chỉ như vậy. Hãy so toàn bộ.
+Có thể là giả
+Đây là địa chỉ của chính bạn.
+Địa chỉ này là hợp đồng. Nếu không phải sàn hay ứng dụng quen, đồng có thể kẹt ở đó mãi mãi.
+Bạn chưa từng gửi tới đây. Chuyển rồi không hoàn lại được, hãy kiểm tra địa chỉ.
+Phí trả bằng ETH và bạn chưa có. Đổi nửa đô la USDC rồi quay lại đây.
+Hủy giao dịch
+Tăng tốc
+Đã xác nhận
+Đang chờ mạng
+Giống thư rác. Đừng mở liên kết trong tên token và đừng chép địa chỉ này.
+Lâu quá? Tăng phí hoặc hủy trước khi mạng chấp nhận.
+Tăng tốc
+Hủy
+Khi nào
+Phí
+Chép mã giao dịch
+Thêm vào danh bạ
+Gửi lại
+Nhận gì
+Đồng hoặc mạng
+Nhận {0}
+Chỉ gửi {0} trên {1} tới đây. Đồng từ mạng khác có thể mất.
+ trong Skhovok
+Bảo vệ
+PIN và sinh trắc học
+Tự khóa, kiểm tra thanh toán
+Sao lưu
+Mọi ví trong một tệp mã hóa
+Trang đã kết nối
+Tiền
+Tiền tệ
+Mạng
+Ứng dụng
+Giao diện
+Biểu tượng, chủ đề, màu, chuyển động
+Tiện ích
+Số dư, thẻ, mục tiêu và giá trên màn hình chính
+Ngôn ngữ
+Theo điện thoại: 
+Thông báo
+Tiền, mục tiêu, tin mới, giá
+Ẩn thư rác
+Token lạ và lần chuyển rỗng trong lịch sử
+Ẩn số dư nhỏ
+Tài sản dưới 1 $
+Giới thiệu và cập nhật
+Đã có phiên bản {0}, bạn có {1}
+Phiên bản {0}
+Chủ đề
+Hệ thống
+Sáng
+Tối
+Màu
+Sồi
+Mận
+Biển
+Thanh lương
+Mực
+Từ hình nền
+Chuyển động
+Rung
+Biểu tượng ứng dụng
+Biểu tượng đổi ngay khi bạn ra màn hình chính. Nếu nó biến mất khỏi đó, hãy kéo lại từ danh sách ứng dụng.
+Ngay
+Sau một phút
+Sau 5 phút
+Sau một giờ
+Đổi PIN
+PIN hiện tại
+Để mở và xác nhận
+Trước hết thêm vân tay hoặc khuôn mặt trong cài đặt điện thoại
+Tự khóa
+Xác nhận mọi thanh toán
+PIN hoặc sinh trắc học trước khi gửi
+Tắt xác nhận
+Chặn chụp màn hình
+Cụm từ và khóa luôn được bảo vệ
+Khóa ngay
+Xóa mọi thứ khỏi điện thoại này
+Khi nào hỏi PIN sau khi bạn rời ứng dụng
+Xóa mọi ví
+Xóa
+Giữ lại
+Xóa mọi ví?
+Khóa sẽ biến mất khỏi điện thoại. Chỉ cụm từ hoặc tệp sao lưu mới lấy lại được tiền.
+\n\nChưa lưu cụm từ: 
+Đã lưu bản sao
+Lưu tệp
+Tạo bản sao lưu
+Tệp có mọi ví và liên hệ. Hãy để trên Google Drive hoặc máy tính: không có mật khẩu thì không mở được gì.
+Mật khẩu
+Ít nhất 10 ký tự
+Nhập lại mật khẩu
+Mật khẩu không khớp.
+Quên mật khẩu thì không khôi phục được. Cụm từ trên giấy vẫn an toàn nhất.
+Nút riêng
+Để tập
+Mạng thử nghiệm Sepolia
+Đồng miễn phí, không có giá trị
+Các nút riêng
+Mặc định
+Nút {0}
+Địa chỉ RPC
+Nút không trả lời. Cần địa chỉ https.
+Nút này thuộc mạng khác.
+Dùng mặc định
+Chưa có thông báo giá
+Mở một đồng trong thẻ Thị trường rồi chạm vào chuông.
+Ngắt kết nối {0}
+Chưa có kết nối
+Các trang thấy được địa chỉ của bạn sẽ ở đây.
+Ngắt kết nối sẽ ẩn địa chỉ nhưng không thu hồi quyền dùng token. Kiểm tra ở revoke.cash.
+Mở
+Về Skhovok
+Để bản cập nhật tự cài, hãy cho phép Skhovok cài một lần.
+Cho phép
+Tự động cập nhật
+Phiên bản mới được cài khi ứng dụng đang đóng
+Kiểm tra ngay
+Bạn có phiên bản mới nhất
+Đã có bản cập nhật
+Báo cáo lỗi
+Nếu ứng dụng tự đóng
+Skhovok không có tài khoản và không theo dõi. Để biết có phiên bản mới, ứng dụng đọc một tệp và không nói gì về bạn. Các nút và dịch vụ dưới đây thấy địa chỉ và IP của bạn khi ứng dụng hỏi số dư.
+Dữ liệu lấy từ đâu
+Giá và biểu đồ
+Thị trường và logo
+Nút blockchain
+Lịch sử các mạng Ethereum
+Kết nối trang web
+Tiền gửi
+Mã nguồn chưa được kiểm toán độc lập. Hãy bắt đầu với số tiền nhỏ.
+Giấy phép
+Chỉ có dòng kỹ thuật: ứng dụng đóng khi nào, ở đâu. Không có địa chỉ, số tiền, cụm từ hay khóa. Chỉ bạn mới có thể gửi báo cáo đầy đủ.
+Đã lưu cụm từ
+Chưa lưu cụm từ
+Chỉ xem
+Tạo ví mới
+Với cụm từ khôi phục riêng
+Cụm từ, khóa, địa chỉ hoặc tệp sao lưu
+Dùng ví này
+Dấu
+Dấu {0}
+Địa chỉ
+Bí mật
+Đã lưu
+Ghi lại ngay
+Địa chỉ Solana
+Đường dẫn {0}
+Gỡ khỏi điện thoại này
+Mỗi ví tạo địa chỉ Solana một kiểu. Nếu sau khi chuyển số dư trống, hãy chọn đường dẫn kia.
+Phantom, Solflare và khác
+Gỡ {0}
+Gỡ
+Gỡ {0}?
+Địa chỉ chỉ biến khỏi danh sách.
+Tiền vẫn ở trên blockchain. Chỉ cụm từ hoặc khóa mới lấy lại được ví.
+Chưa lưu cụm từ của ví này. Nếu gỡ, tiền sẽ mất vĩnh viễn.
+Danh sách tài sản
+Thêm token
+Token hoặc mạng
+Thêm token khác
+Bitcoin không có token
+Chọn ví có mạng khác.
+Tên hoặc địa chỉ hợp đồng
+Dán địa chỉ
+Tìm theo tên hoặc dán địa chỉ hợp đồng từ trang chính thức của dự án. Hàng giả có thể trùng tên.
+Không tìm thấy
+Kiểm tra mạng và địa chỉ.
+Đã thêm {0}
+ · chưa xác minh
+Đã có trong danh sách
+Thêm liên hệ
+Chưa có liên hệ
+Lưu địa chỉ kèm tên để không phải kiểm tra mỗi lần.
+Liên hệ mới
+Liên hệ
+Địa chỉ sai.
+{0}: đã lưu
+Xóa liên hệ
+Ủng hộ nhà phát triển
+Skhovok miễn phí và không quảng cáo
+Cảm ơn bạn đã ở đây
+Skhovok miễn phí, không quảng cáo, không thu phí riêng. Nếu thấy hữu ích, bạn có thể cảm ơn bằng số tiền bất kỳ.
+Bao nhiêu
+Bằng gì
+Ví này không có đồng nào đủ giá trị đó. Chọn ít hơn hoặc chép một địa chỉ bên dưới.
+Hoặc chép địa chỉ
+{0} và các mạng tương thích
+Việc này là tự nguyện và không thay đổi gì trong ứng dụng. Chuyển rồi không hoàn lại được.
+Theo điện thoại
+Số tiền đang ẩn trong toàn ứng dụng
+Màn hình chính hiện mà không cần PIN
+Giữ chỗ trống trên màn hình chính, chọn Tiện ích rồi tìm Skhovok.
+Điện thoại từ chối. Giữ chỗ trống trên màn hình chính rồi chọn Tiện ích.
+Để đổi cỡ tiện ích, hãy giữ rồi kéo cạnh.
+Bán
+Địa chỉ được chép sẵn. Trên trang chỉ cần dán.
+Chưa có gì để bán
+Đồng trong ví của bạn sẽ hiện ở đây.
+Ở đây không có gì để mua
+Không có gì được bán cho các mạng của ví này.
+Để gửi {0} sau này bạn cần một ít {1} trên {2}. Nên mua nó trước.
+Chọn 
+Ở EU, {0} thường không bán bằng thẻ. Nếu trang không có, hãy mua USDC rồi đổi.
+Gửi USDC đi bán cần một ít ETH trả phí. Lấy ở đây trước rồi bán phần còn lại.
+Tiền về thẻ $ hoặc €. Lần đầu Mercuryo sẽ yêu cầu xác minh danh tính.
+Trả bằng thẻ $ hoặc €, hoặc Google Pay. Ngân hàng Ukraina có thể từ chối thẻ hryvnia.
+Hãy lưu cụm từ trước
+Nếu mất điện thoại, chỉ những từ này lấy lại được tiền. Ghi ra mất một phút.
+Vẫn nạp
+Trên trang, chạm “Bán”
+Đổi đồng trên trang
+đổi sang
+ có dấu {0}
+Mercuryo mở ở mục mua. Chuyển sang “Bán” ở trên.
+Chuyển sang “Bán” ở trên. Rồi chạm BTC và chọn {0}.
+Mercuryo luôn mở với BTC. Chạm BTC và chọn {0}. Địa chỉ không hợp với đồng khác.
+Để bán hết, dán số tiền {0}. Nó được chép sẵn.
+Bạn chưa có {0} trên {1}. Không có nó thì không gửi được {2}.
+Đã hiểu, mở
+Thêm 
+Thêm đồng khác
+Cần đồng khác? Tìm trong Thị trường, ở đó cũng có “Mua”.
+Tới Thị trường
+Mua đồng khác
+Đã có trong ví
+Đang chờ {0}
+Ngay khi Mercuryo gửi, đồng sẽ hiện ở đây.
+Chép lại địa chỉ
+Mở lại Mercuryo
+Mercuryo đã cho địa chỉ chưa?
+Chép trên trang rồi gửi từ đây đúng số tiền hiển thị.
+Chép toàn bộ số tiền
+Ở đó: “Bán”, đồng 
+Mạng trên trang phải là {0}, nếu không đồng sẽ mất.
+Không đổi được ở đây
+Ví này chỉ để xem.
+Đổi được trên Ethereum và mạng tương thích. Chọn ví có địa chỉ như vậy.
+Bạn có 
+Số {0}
+Bạn nhận
+Đảo chiều
+Tỷ giá
+Tuyến
+Độ lệch cho phép
+Thay đổi
+Mất do tỷ giá và phí
+Nhập số tiền
+Không đủ {0}
+Xem lại lần đổi
+LI.FI tìm tuyến. Phí của họ đã gồm trong số tiền, Skhovok không thu thêm.
+Nếu giá lệch hơn mức này, lần đổi thất bại và mất phí mạng.
+Chọn token
+Tên, ký hiệu hoặc địa chỉ hợp đồng
+Không tìm thấy token
+Kiểm tra mạng hoặc dán địa chỉ hợp đồng.
+tất cả
+Bạn nhận ít nhất
+Bạn sẽ mất khoảng {0} giá trị. Thử số tiền nhỏ hơn hoặc cặp khác.
+Trước tiên hợp đồng được phép dùng đúng số tiền này, sau đó thao tác mới chạy. Phí mạng trả hai lần.
+Bước 1/2: đang chờ quyền…
+Bước 2/2: đang gửi…
+Giữ để xác nhận
+giá xấu đi, hãy làm mới lần đổi
+Cần địa chỉ Ethereum
+Tiền gửi hoạt động trên Ethereum và mạng tương thích.
+Không tải được lãi suất. Kiểm tra mạng rồi mở lại trang.
+Đang sinh lời
+Staking
+Gửi đồng đô la
+Lãi suất thay đổi và không được bảo đảm. Tiền nằm trong hợp đồng Lido và Aave: nếu bị tấn công, tiền có thể mất.
+mỗi năm
+Staking ETH
+Gửi {0}
+Mở Lido
+Rút
+mỗi năm theo lãi suất hiện tại
+Đang sinh lời: {0} {1}
+Rút stETH mất từ một đến vài ngày. Dễ nhất là đổi stETH sang ETH trong thẻ Đổi, ngay lập tức. Hoặc gửi yêu cầu trên trang Lido.
+Số tiền, {0}
+Chỉ còn {0}
+Khả dụng {0}
+Trong một tháng
+Trong một năm
+Cách hoạt động
+ETH của bạn giúp xác nhận các khối Ethereum. Đổi lại bạn nhận stETH, mỗi ngày tăng một chút.
+Người khác vay đồng có thế chấp và trả lãi. Bạn rút được bất cứ lúc nào khi còn vốn trống.
+Kiểm tra khoản gửi
+Kiểm tra khoản rút
+Cũ
+Mới
+Hiện tại
+Đang tải: {0}%
+Đang cài. Skhovok sẽ đóng, sau đó hãy mở lại.
+Cập nhật
+Lần đầu điện thoại sẽ hỏi quyền cài từ Skhovok. Ví và cài đặt vẫn giữ nguyên.
+Điện thoại không cho Skhovok hiện thông báo.
+Tiền vào, thanh toán và lần đổi
+Khi gom đủ số tiền
+Khi có phiên bản mới
+Giá đồng
+Chưa theo dõi đồng nào
+Đang theo dõi: {0}
+Ứng dụng kiểm tra khoảng 15 phút một lần. Nếu điện thoại tiết kiệm pin, thông báo có thể đến muộn.
+Mở Skhovok và tạo ví
+Lúc 
+Hiện số tiền
+Ẩn số tiền
+Chưa rõ số dư
+Số tiền đang ẩn
+Đang kiểm tra số dư
+Chạm vào con mắt để hiện
+Mạng {0}. Chạm để đổi
+Mã QR của thẻ, mạng {0}
+Chạm để đặt mục tiêu
+Đã đạt!
+Đã được {0}
+Làm mới giá
+Đang lấy giá
+Chanh
+Bạc hà
+Đêm
+Anh đào
+Bầu trời
+Hình khối
+Mặt trời
+Trơn
+Cờ
+Điện thoại
+Máy tính
+Chuyến đi
+Nhà
+Quà
+Học tập
+Ước mơ
+Rêu
+Sữa
+Hồng
+Kính
+Bình minh
+Bản vẽ
+Tổng, thay đổi trong ngày và các nút
+Mã QR để người khác gửi tiền cho bạn
+Mục tiêu
+Đã tiết kiệm được bao nhiêu
+Đồng của bạn và đã lưu
+Tổng ví, thay đổi trong ngày và các nút gửi, nhận, quét
+Đã tiết kiệm bao nhiêu cho mục tiêu gần nhất
+từ
+ví
+đồng
+địa chỉ
+mạng
+N tỷ
+tỷ
+Tr
+~{0} giây
+~{0} giờ
+{0} giây
+5 năm
+Skhovok không có tài khoản và không theo dõi. Các nút và dịch vụ dưới đây thấy địa chỉ và IP của bạn khi ứng dụng hỏi số dư.
+Chính sách quyền riêng tư
+Phí mạng tăng gấp nhiều lần nên chưa ký gì cả. Hãy thử lại.
+Token này không có trong danh sách đã kiểm tra nào. Token giả có thể mang bất kỳ tên quen thuộc nào.
+Skhovok không thể kiểm tra giao dịch này sẽ làm gì. Chỉ chấp thuận nếu bạn hoàn toàn tin trang web.
+Điều sẽ thay đổi
+Không có gì đi và không có gì đến.
+Sau việc này, hợp đồng {0} sẽ có thể lấy {1} của bạn.
+Bạn cho đi mà không nhận lại gì. Nếu không chủ ý, hãy từ chối.
+Đổi sang {0}
+Giao dịch đổi sang {0} trên {1} vẫn đang diễn ra.
+Hiện
+Không có {1} thì không thể gửi hay đổi {0} trên {2}. Không cần nạp thêm: một ít từ số bạn đang có là đủ.
+Không có coin trả phí
+Coin trả phí
+Kể cả khi không có gì để trả phí
+Không dùng được ở đây
+Bật mạng bạn cần trong cài đặt.
+{0} đã vào ví
+Đổi không thành công. Coin đang trở về địa chỉ của bạn.
+Giao dịch đổi không diễn ra và mọi coin vẫn là của bạn. Bạn có thể thử lại.
+Giờ bạn có thể gửi và đổi trên {0}.
+Thường mất vài phút. Bạn có thể đóng trang này, giao dịch sẽ tự hoàn tất.
+Thường dưới một phút. Nếu không được, coin vẫn ở lại với bạn.
+Không có gì để đổi sang {0}
+TRON chỉ thu phí bằng TRX, nên token TRON không tự giúp mình được. Cần một coin từ mạng khác hoặc một ít TRX.
+Cần một coin khác có thể đổi, trị giá ít nhất vài đô la.
+Mua bằng thẻ
+{0} đi từ {1}, nơi bạn có thể trả phí. Nếu đổi không thành công, coin sẽ trở về địa chỉ của bạn.
+Lần đổi này không cần {0}: phí được trừ từ {1}. Các coin còn lại không bị đụng tới.
+Đưa gì
+Giá lúc này không tốt. Thử số tiền khác, coin khác hoặc lát nữa.
+Coin này hiện cần ít nhất {0} đô la. Hãy chọn số tiền lớn hơn hoặc coin khác.
+Bạn thiếu {0} để trả phí. Đổi một ít từ số bạn có rồi bạn sẽ quay lại khoản chuyển này.
+Cho ví khác hoặc sàn giao dịch
+Mã chỉ có địa chỉ
+Camera của mọi điện thoại đều mở được mã này: ngay trong Skhovok hoặc trên trang để tải ứng dụng.
+Không
+Cho trang web dùng camera?
+{0} muốn dùng camera. Thường là để xác minh danh tính của bạn.
+Thu nhỏ
+Sao chép liên kết
+Mở bằng trình duyệt khác
+Trang không mở được
+Kiểm tra mạng rồi thử lại.
+Quay lại trang
+Đóng trang
+Nếu trang không có Google Pay, hãy mở bằng trình duyệt khác: nút nằm trong menu ba chấm.
+Hướng camera vào mã QR
+Thư viện
+Đèn pin
+Bảng tạm trống.
+Phân tích
+Tháng
+Toàn bộ
+Ví này
+Tất cả ví
+Không có giao dịch trong thời gian này
+Hãy chọn khoảng thời gian dài hơn.
+Chưa có gì để tính
+Chi tiêu, phí và đồng tiền yêu thích sẽ hiện ở đây sau giao dịch đầu tiên.
+Phí mạng
+Lần mua lớn nhất
+Bằng thẻ hoặc hoán đổi
+Phí theo mạng
+Dịch vụ giá không trả lời nên có thể thiếu một số khoản.
+Giao dịch không rõ giá: {0}. Chúng không được cộng vào tổng.
+Chưa đọc lịch sử: {0}. Hãy mở ví đó một phút, nó cũng sẽ được tính.
+Số tiền tính theo giá của ngày giao dịch và tỷ giá hôm nay. Chuyển giữa các ví của bạn và hoán đổi không phải là chi tiêu. Lần mua bằng thẻ được ghi nhớ từ phiên bản 1.21.
+Đã chi
+Chuyển {0}, phí {1}
+Chi tiêu theo thời gian. Nhiều nhất: {0}
+Đồng tiền yêu thích
+Nhiều nhất từng có trong ví
+Số dư ngày hôm đó
+Biểu đồ số dư
+Người bạn gửi nhiều nhất
+lần cuối {0}
+Phân tích của tôi
+30 ngày qua
+12 tháng qua
+Đã gửi cho cùng một người
+giao dịch
+lần
+Két đã mở
+{0} có thể tiêu lại.
+{0} đang trong két nên thao tác đã bị dừng.
+Yêu cầu tiền
+Mã hoặc liên kết có sẵn số tiền
+Mục tiêu và két
+Có tiền trong két
+Cất vào két
+Két
+Trong két
+Mở {0}
+Cất gì đây?
+Chọn số tiền và thời hạn. Đến lúc đó Skhovok không cho gửi, đổi hay để trang web lấy.
+Đã mở. Số tiền này có thể tiêu lại.
+Mở sớm: {0}
+Còn: {0}
+Xóa khỏi danh sách
+Mở sớm
+Két chỉ hoạt động trong Skhovok trên điện thoại này. Ai biết cụm từ bí mật có thể lấy tiền qua ví khác. Nếu xóa Skhovok, két sẽ mất còn tiền vẫn gắn với cụm từ.
+Tiền sẽ tự do sau một ngày: {0}. Đây là thời gian để nghĩ lại hoặc nhận ra kẻ lừa đảo đang hối thúc bạn.
+Mở sau một ngày
+Giữ đóng
+Một ít {0} ở ngoài két để trả phí.
+Trong bao lâu
+Một ngày
+Một tuần
+Mở
+Trước lúc đó không thể lấy tiền.
+Nếu cần tiền sớm hơn, két mở sau một ngày kể từ khi yêu cầu.
+Khóa két
+Còn {0} trong két
+Bạn được yêu cầu
+Ai yêu cầu
+theo lời yêu cầu
+Chỉ trả nếu chính bạn đã thỏa thuận số tiền này. Yêu cầu có thể mang tên bất kỳ.
+Ví này chỉ để xem. Chọn ví khác và mở lại yêu cầu.
+Ví này không dùng được với {0}. Chọn ví khác và mở lại yêu cầu.
+{0} đang tắt trong cài đặt.
+Mở Mạng
+Thiếu {0} {1}. Bạn có {2} dùng được.
+Yêu cầu gì
+Gửi cho tôi {0} (mạng {1}) bằng Skhovok. Mọi thứ đã điền sẵn:
+Mã QR yêu cầu {0}
+Bạn của bạn quét mã bằng camera hoặc mở liên kết. Trong Skhovok đã có sẵn đồng tiền, số tiền và địa chỉ của bạn, chỉ còn xác nhận. Nếu không có Skhovok, trang tải về sẽ mở ra.
+Đổi số tiền
+Yêu cầu một số tiền
+Bạn của bạn thấy mọi thứ đã điền sẵn
+Yêu cầu bao nhiêu
+Bạn của bạn gửi đúng chừng này {0}. Giá trị có thể thay đổi chút ít.
+Hiện mã
+ngày
+giờ
+phút
+Cập nhật Skhovok
+Phiên bản mới và cảnh báo từ nhà phát triển
+Tin Skhovok
+Cảnh báo từ nhà phát triển
+Có thể gửi yêu cầu mới sau yêu cầu trước một tuần.
+Đã duyệt
+Đếm điện thoại này
+Mã thiết bị
+Ví dụ: tìm ra lỗi, giúp dịch, giới thiệu Skhovok
+Tạm thời không dùng được
+Lần này thì không
+Mỗi ngày một lần: phiên bản và ngôn ngữ. Không địa chỉ, số tiền hay mã
+Phần thưởng
+Gửi yêu cầu
+Đã gửi đến địa chỉ của bạn
+Cảm ơn bạn đã giúp Skhovok.
+Nhà phát triển quyết định ai nhận và bao nhiêu, nên phần thưởng không được bảo đảm. Họ sẽ thấy nội dung này, mã thiết bị {0} và địa chỉ {1} của bạn, và địa chỉ cho thấy số dư.
+Nhà phát triển đã đóng mục này với điện thoại của bạn. Bạn vẫn gửi tiền của mình bất cứ lúc nào.
+Nhà phát triển tạm tắt mục này để sửa lỗi. Tiền an toàn và việc gửi vẫn hoạt động.
+Nhà phát triển tự đọc. Câu trả lời sẽ đến đây và qua thông báo.
+Nhà phát triển tự gửi tiền, có thể mất vài ngày.
+Đã gửi yêu cầu
+Hôm nay có nhiều yêu cầu. Hãy thử ngày mai.
+Phiên bản này đã cũ. Cập nhật Skhovok lên {0} thì mọi thứ sẽ hoạt động. Gửi và nhận vẫn dùng được ngay bây giờ.
+Thưởng vì điều gì
+Nhận ở đâu
+Cần ví có địa chỉ Ethereum hoặc Solana.
+Nhận thưởng không bao giờ phải trả tiền hay nói cụm từ. Ai đòi điều đó là kẻ lừa đảo.
+Yêu cầu trước của bạn vẫn đang chờ trả lời.
+Vì đã giúp Skhovok, nhà phát triển quyết định
+Skhovok không có tài khoản. Nhà phát triển chỉ thấy tổng số: bao nhiêu điện thoại, phiên bản, ngôn ngữ và quốc gia nào. Khi ứng dụng gặp sự cố, chỉ vị trí trong mã được gửi đi. Các nút và dịch vụ bên dưới thấy địa chỉ và IP của bạn khi ứng dụng hỏi số dư.
+Từ ví khác hoặc sàn giao dịch
+Chạm để mở Skhovok
+Yêu cầu của bạn đã có trả lời
+Phần thưởng đã được duyệt
+Phần thưởng đã được gửi
+Câu hỏi từ nhà phát triển
+Nhà phát triển đã trả lời
+Coin và NFT giờ ở đây: vuốt từ trái sang phải
+Cảm ơn câu trả lời của bạn
+Câu trả lời của bạn
+Cuộc khảo sát đã kết thúc.
+Viết cho nhà phát triển
+Nội dung này giống cụm từ hoặc khóa. Đừng cho ai xem, kể cả nhà phát triển.
+Hôm nay bạn đã viết ba lần. Mai ta tiếp tục.
+Hôm nay đã có nhiều thư. Hãy thử vào ngày mai.
+Hiện không nhận thư.
+Thư của bạn
+Nhà phát triển sẽ thấy nội dung, mã thiết bị {0}, phiên bản và ngôn ngữ của Skhovok. Câu trả lời sẽ đến đây và qua thông báo.
+Câu trả lời của nhà phát triển
+Báo lỗi
+Chỉ phiên bản, Android và vị trí trong mã
+Có câu trả lời
+Câu hỏi, ý tưởng hoặc lỗi
+Dịch vụ thu phí bằng {0} hiện không trả lời. Tiền của bạn vẫn an toàn, hãy thử lại sau ít phút.
+Giao dịch trước vẫn đang trên đường. Hãy đợi rồi thử lại.
+Phí mạng {0} lớn hơn số tiền này. Hãy gửi nhiều hơn.
+Tin nhắn
+Chưa có gì
+Tin từ Skhovok sẽ hiện ở đây: cập nhật, mẹo và cảnh báo.
+Phí ≈ {0} do mạng thu, không phải chúng tôi
+Sẽ đến ≈ {0}
+Không có {0} để trả phí nên phí được lấy từ {1} của bạn. Dịch vụ Pimlico trả cho mạng {2}. Skhovok không thu gì.
+Lần thanh toán đầu tiên kiểu này sẽ thiết lập địa chỉ của bạn trên mạng này một lần. Khóa và tiền vẫn ở chỗ bạn.
+Phí này thuộc về mạng {0}. Skhovok không thu gì.
+Người nhận được
+Trừ vào số tiền
+Cộng thêm
+Rời khỏi ví
+Sẽ được đổi
+phần còn lại để trả phí
+NFT này đã có người mua hoặc đã ngừng bán. Hãy chọn cái khác.
+OpenSea không bán NFT cho địa chỉ này. Tiền của bạn vẫn an toàn.
+Skhovok không kiểm tra được giao dịch mua này nên đã không ký. Tiền của bạn vẫn an toàn.
+Đã mua NFT
+Tìm bộ sưu tập
+Bộ sưu tập
+Hiện không có bộ sưu tập nào như vậy.
+Giá lúc {0}, {1}. Dữ liệu từ OpenSea
+Dữ liệu từ OpenSea
+từ {0}
+Bộ sưu tập
+Giá thấp nhất
+Đã bán trong 24 giờ
+Người sở hữu
+Đang bán
+Hiện không có gì được bán
+Hãy quay lại sau.
+Mua NFT
+Ví này chỉ để xem, không thể mua.
+Bạn cần khoảng {0} trên mạng {1} bằng một loại coin: {2}.
+Không đủ tiền
+Phí OpenSea đã có trong giá
+Xem cái khác
+Giữ để mua
+Giá đã thay đổi một chút. Kiểm tra số tiền mới và giữ nút lần nữa.
+Tìm tác giả
+Hình ảnh chưa tải được
+Đắt hơn
+Tác giả
+Thử tên khác.
+Mở toàn màn hình
+Tác giả
+Ảnh của bạn đã được duyệt
+Ảnh của bạn đã có người mua
+Ảnh của bạn không được duyệt
+“{0}” có thể đăng bán.
+Đã tạo NFT
+Đăng ảnh của riêng bạn
+Ảnh của tôi
+Đã duyệt, sẵn sàng bán
+Đặt giá, tiền sẽ về bạn
+Từ người dùng Skhovok
+Đây là ảnh của bạn.
+Toàn bộ thuộc về tác giả
+Đang kiểm tra
+Không được duyệt
+Còn một bước
+Đang bán
+Đã bán
+Đã ngừng bán
+Hôm nay bạn đã gửi nhiều ảnh. Hãy thử lại ngày mai.
+Hôm nay đã có quá nhiều ảnh. Hãy thử lại ngày mai.
+Giá phải từ 0,10 $ đến 100.000 $.
+Ảnh này không phù hợp. Hãy chọn ảnh khác.
+Có gì đó đã thay đổi. Tải lại trang và thử lại.
+Mạng chưa thấy ảnh của bạn. Thử lại sau một phút.
+Kiểm tra tiêu đề và tên: không có liên kết hay mã dài.
+Ảnh mới
+Bán ảnh của chính bạn
+Bạn tự vẽ hoặc tự chụp? Gửi ảnh, đặt giá, và sau khi kiểm tra mọi người có thể mua trong Skhovok. Tiền về thẳng ví của bạn.
+Điện thoại này không có thư viện ảnh.
+Gửi để kiểm tra
+Đã gửi. Câu trả lời sẽ đến qua thông báo.
+Ảnh đã chọn
+Chọn ảnh
+Tiêu đề
+Tác giả: tên mọi người sẽ thấy
+Giá bằng đô la
+Người mua trả bằng USDT hoặc USDC. Tất cả là của bạn, Skhovok không lấy gì.
+Chỉ gửi những gì bạn tự làm. Tác phẩm của người khác, ảnh riêng tư và bạo lực sẽ không được duyệt. Sau khi duyệt, ảnh ở lại trên mạng mãi mãi và không ai xóa được.
+Nhà phát triển tự xem từng ảnh. Bạn sẽ nhận thông báo khi có câu trả lời.
+Nhà phát triển không cho ảnh này lên chợ.
+Tiền đã về ví của bạn. Xem trong lịch sử.
+Mọi người đều thấy ảnh trên chợ. Khi có người mua, {0} sẽ về ví của bạn.
+Ngừng bán
+Ảnh đã có trên mạng. Chỉ còn đăng bán.
+Đã duyệt! Giờ ảnh sẽ thành NFT trong ví của bạn và có thể mua được.
+Đăng bán
+Mở ví mà bạn đã dùng để tạo ảnh này.
+Để ghi ảnh lên mạng cần một ít USDT, USDC hoặc ETH trên một trong các mạng: Base, Arbitrum, Optimism hoặc Ethereum.
+Bước 1/3: đang ghi ảnh lên mạng…
+Bước 2/3: đang cho phép bán…
+Bước 3/3: đang đưa lên chợ…
+Giữ để ngừng bán
+Giữ để đăng bán
+Ảnh đã lên chợ
+Mạng thu phí hai lần: khi ghi ảnh và khi cho phép bán. Lần thứ hai ít hơn nhiều.
+Tiết kiệm
+Đang sinh lời: {0}
+Tiền của bạn đang sinh lời
+Đến {0} mỗi năm, lãi suất thả nổi
+Các đồng sinh lãi
+Cất một khoản trong một thời gian
+Đã khóa: {0}
+Lưu trữ
+Kho lưu trữ trống
+Mục tiêu đã đạt, két đã mở và khoản gửi đã rút sẽ vào đây.
+Mục tiêu đã đạt
+Két đã mở
+Đã mở {0}
+Khoản gửi đã rút
+Bạn đã có chừng đó. Hãy nhập số lớn hơn
+{0} cho tác giả, {1} cho Skhovok
+Người mua trả bằng USDT hoặc USDC. Skhovok lấy {0} của giá.
+Bạn nhận {0}. Phần còn lại, {1}, là phí của Skhovok.
+Skhovok miễn phí và không có quảng cáo. Ứng dụng sống nhờ {0} từ các lần đổi và {1} từ tranh ảnh bán tại đây. Nếu muốn, hãy cảm ơn bằng số tiền bất kỳ.
+LI.FI tìm đường đi. Phí của LI.FI và của Skhovok đã được tính trong số bạn nhận.
+Phí của Skhovok, {0}
+PIN, bản sao, trang web
+Tiền tệ, danh bạ, mạng
+Biểu tượng, giao diện, ngôn ngữ
+Tiền, mục tiêu, giá
+Viết
+Câu hỏi hoặc lỗi
+Vì đã giúp Skhovok
+Về Skhovok, phiên bản {0}
+Cảm ơn
+Sao chép địa chỉ
+Lời cảm ơn của tôi
+Bạn đang có {0}
+Có gì mới
+Quyền
+Thông báo, máy ảnh và hơn nữa trong cài đặt điện thoại
+Bước {0} / {1}
+Máy ảnh
+Tôi sẽ báo khi có tiền đến, chuyển khoản xong hoặc có bản cập nhật.
+Để quét mã QR. Máy ảnh không bao giờ tự bật.
+Để các phiên bản mới cài thẳng từ Skhovok. Điện thoại sẽ mở cài đặt: hãy bật công tắc ở đó rồi quay lại đây.
+Trống: {0}

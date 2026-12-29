@@ -1,0 +1,1212 @@
+## 0
+{0} bekliyor
+İsteği görmek için Skhovok'u aç
+PIN kullan
+Skhovok geliştiricisi
+Güncelleme denetimden geçmedi, bu yüzden yüklenmedi.
+İndirme başarısız. İnterneti kontrol edip tekrar dene.
+Skhovok güncellendi
+Artık {0} sürümündesin. Açmak için dokun.
+{0} sürümü hazır
+Sende {0} var. Yüklemek için dokun.
+Telefonda yeterli yer yok.
+Telefon güncellemeyi kabul etmedi. Tekrar dene.
+{0}: hedefe ulaşıldı
+Fiyat {0} üzerinde
+Fiyat {0} altında
+{0} geldi
+{0} {1} geldi
+Gönderildi
+Takas tamam
+Alıcı: {0}. Dekont hazır
+Dekont hazır
+İşlem başarısız oldu
+{0} sende kaldı. Ağ ücretini almış olabilir.
+Hedefe ulaşıldı: {0}
+Tebrikler!
+Tutarın tamamı birikti: {0}
+{0} sürümü çıktı
+Sende {0} var. Güncellemek için dokun.
+Gelen ve giden para
+Güncellemeler
+Hedefler
+Fiyatlar
+Site istekleri
+Kopyalandı
+Sayfayı açacak tarayıcı yok
+~{0} dk
+Bugün
+Dün
+{1} ağ ücreti için {0} yetersiz. {0} yükleyip tekrar dene.
+Bakiye tutarı ve ücreti karşılamıyor.
+Sözleşme bunu reddederdi
+Çok az. Bu ağın alt sınırı {0}.
+Hesapta en az {0} bırak ya da hepsini gönder.
+Bu token o adrese gönderilemez.
+Ağ bunu kabul etmedi
+Bu çift ve tutar için şu an rota yok. Tutarı veya tokeni değiştir.
+Hizmet meşgul. Bir dakika sonra dene.
+Hizmet {0} hatasıyla yanıt verdi. Tekrar dene.
+Hizmetin yanıtı güvenlik denetiminden geçmedi, bu yüzden durduruldu.
+Bağlantı yok. İnterneti kontrol edip tekrar dene.
+## 50
+Bir şeyler ters gitti. Tekrar dene.
+Ethereum ve uyumlular
+Tamam: {0} {1} onaylandı
+{0} işlemi başarısız oldu
+Kapat
+Geri
+Yükleniyor
+Temizle
+Şu an kimse USDC'yi bu coinle takas etmiyor. Sonra dene.
+Satın al
+USDC al
+ETH al
+Şununla takas et:
+Daha fazla USDC al
+Fiyat alınıyor…
+Karşılık:
+Yol aranıyor…
+Takas maliyeti
+bir sentten az
+. Mercuryo kart ücreti ayrıdır.
+Bu coin USDC ile alınamaz.
+Tekrar dene
+Kartla USDC
+Sende
+Base ağında, Mercuryo'dan alınır
+Ücret için biraz ETH
+Zaten var
+Uygulama bunu USDC'den alır
+Geleceği ağ:
+Bu takasta çok kayıp var. Daha büyük bir tutar ya da başka coin dene.
+{0} göndermek ya da satmak için sonra {2} ağında biraz {1} gerekecek.
+Elindeki {0} ile takas et
+Kartsız,
+Tamam
+Şimdi
+Sonra
+Cüzdanım
+Kartım
+QR kodum
+Kart ayarları
+Paylaş
+Kopyala
+Şu ağlar için tek adres: {0}.
+Yalnızca {0} ağı için.
+Bakiye gizli: Skhovok'taki arkadaşın görmez. Adresle kimse bir şey alamaz.
+Kartı tarayan bu adresin bakiyesini görür ama bir şey alamaz.
+{0} QR kodu
+ve diğerleri
+Karttaki ad
+Kartı gösterdiğin kişiler görür
+## 100
+Bakiyeyi göster
+Kartı Skhovok'ta tarayanlar görmez. Blokzincirde adres herkese açıktır, daha önce gönderilen görseller değişmez.
+Kartı tarayan herkes görür
+Renk
+Arka plan
+{0} adresi doğrulandı
+WalletConnect adresi doğrulayamadı. {0} adresini kendin açtığından emin ol.
+Site öyle dese de istek {0} adresinden gelmedi. Sahte görünüyor.
+Adres uyuşmuyor
+Bu site dolandırıcılık olarak bildirildi. İsteği reddet.
+Dolandırıcı site
+Site bekleniyor…
+Bağlanmadı
+Kodun süresi dolmuş veya kullanılmış. Siteyi yenileyip yeni kod tara.
+Site artık çalışmayan WalletConnect 1. sürümü kullanıyor.
+WalletConnect bağlantıyı reddetti. Telefonun tarih ve saatini kontrol et.
+WalletConnect'e ya da siteye bağlantı yok. İnterneti kontrol edip tekrar dene.
+Anladım
+Cüzdan bağlansın mı?
+Site, Skhovok'ta olmayan ya da kapalı bir ağ istiyor. Ayarlar → Ağlar'a bak.
+Ethereum adresi olan ve imzalayabilen bir cüzdan gerekli.
+Cüzdan
+Ağlar:
+Site adresi, bakiyeyi ve geçmişi görür. Onayın olmadan harcayamaz.
+Reddet
+Kesin bağla
+Riske rağmen bağla
+Bağla
+Site bağla
+Sitede Connect wallet'a bas, WalletConnect'i seç ve kodu tara.
+Kodu tara
+Ya da wc: bağlantısı yapıştır
+Bu bir WalletConnect bağlantısı değil.
+Yapıştır
+Mesaj imzalansın mı?
+İzin verilsin mi?
+Gönderilsin mi?
+İşlem onaylansın mı?
+Bu metin okunamıyor. Yalnızca siteye tamamen güveniyorsan imzala.
+Bu imza, sitenin tokenlerini başka işlem olmadan almasına izin verebilir. Kimin ne kadar aldığını kontrol et.
+sınırsız
+Harcama izni
+Kime
+Sözleşme tüm {0} varlığını istediği an alabilir, gelecektekileri de. Yalnızca güvendiğin sitelerde onayla.
+{0} sözleşmesi bu koleksiyondaki tüm NFT'lerini yönetecek. NFT'ler çoğu kez böyle çalınır.
+Gönderiyorsun
+Kime
+Çağrıyla gönderilen
+Sözleşme
+Test ağı
+## 150
+Ağ
+Basılı tut
+İmzala
+Daha az göster
+Tümünü göster
+{1} haneden {0} girildi
+Parmak izi veya yüz
+Sil
+Çok fazla deneme. Bekle
+{0} dk
+Telefondaki biyometri değişti. PIN'i gir ve ayarlardan yeniden aç.
+Yanlış PIN.
+Kalan deneme: {0}
+Tekrar hoş geldin
+Cüzdanı açmak için PIN'ini gir
+Sen olduğunu doğrula
+Skhovok
+Zulaya düşen paralar
+Senin kripton.\nSenin anahtarların.
+Anahtarlar yalnızca bu telefonda oluşur ve kalır. Kayıt yok.
+Cüzdan oluştur
+Zaten var
+Yeni PIN
+PIN seç
+6 hane. Uygulamayı açar ve ödemeleri onaylar.
+Bu PIN kolay tahmin edilir. Başka seç.
+PIN'i tekrarla
+PIN'ler farklı. Baştan başla.
+Parmak izi veya yüzle açılsın mı?
+Daha hızlıdır. PIN yine çalışır.
+Aç
+Şimdi değil
+Biyometriyi aç
+Ana
+Cüzdan {0}
+Yeni cüzdan
+Oluştur
+Ad
+Kurtarma ifadesi uzunluğu
+12 kelime
+24 kelime
+Şimdi bu cüzdanı her telefonda açan kelimeleri göreceksin. Kâğıt ve kalem hazırla.
+Bir cüzdanda Bitcoin, Ethereum ve uyumlu ağlar, Solana ve TRON adresleri vardır.
+Dosya okunamadı.
+“{0}” BIP-39 kelimesi değil. Yazımı kontrol et.
+Şu an {0}. İfade 12, 15, 18, 21 ya da 24 kelimedir.
+Sağlama toplamı uyuşmuyor. Kelime sırasını kontrol et.
+Bu bir {0} adresine benzemiyor.
+Zaten ekli: {0}.
+Cüzdan kurtarıldı
+## 200
+Cüzdan eklendi
+Adres izleniyor
+Parola bu dosyaya uymuyor.
+Dosyada cüzdan yok.
+Kurtarıldı: {0}
+Bu bir Skhovok yedeği değil.
+Bu anahtar çalışmıyor. Tamamını kopyaladığını kontrol et.
+Var olanı ekle
+İzle
+Ekle
+Kurtar
+İfade
+Anahtar
+Adres
+Dosya
+Boşlukla ayrılmış kelimeler
+İfadeni yalnızca buraya gir. Hiçbir destek ekibi onu istemez.
+Özel anahtar
+WIF biçimi, K veya L ile başlar
+Base58 dizisi
+64 onaltılık karakter
+Bakiyeyi ve geçmişi görürsün ama gönderemezsin.
+Yedek dosyası seç
+Dosya seçildi
+Genelde adı skhovok-backup.json
+Bu telefonda dosya uygulaması yok.
+Yedek parolası
+Sırrı göster
+Kurtarma ifadesi
+Yazdım, sına beni
+Sonra yap
+Bunu gören tüm parayı alabilir. Kâğıda yaz, fotoğraf çekme. Notun olmadan kurtarılamaz.
+İfade kaydedildi. Cüzdanın güvende.
+Hızlı kontrol
+Bitir
+{0} numaralı kelime hangisi?
+Doğru
+Yanlış
+Kartın
+Kart
+Gönder
+“{0}” kişilerinde başka adresle kayıtlı. Göndermeden önce kartın kime ait olduğunu kontrol et.
+Bu, şu an kullandığın cüzdanın adresi.
+Bu senin “{0}” cüzdanın.
+Şu anki cüzdan yalnızca görüntüleme içindir, gönderemez.
+Bakiye yüklenemedi.
+{0} yanıt vermedi. Orada daha fazlası olabilir.
+Kişiyi düzenle
+“{0}” olarak kaydedildi
+Kişilere kaydet
+## 250
+Kart sende kalır
+Adresi kopyala
+Kartı paylaş
+Karttaki coinler
+Adsız kart
+Sahibi bakiyeyi gizledi
+Bu ağ ayarlarda kapalı
+Bakiye yükleniyor
+Bakiye bilinmiyor
+Bakiye
+0,5 USDC ile ETH al
+Fiyat şu an kötü. Biraz sonra dene.
+Takas gerçekleşmedi, tüm USDC'n hâlâ senin. Tekrar deneyebilirsin.
+Ücretler için ETH
+Takas için basılı tut
+Takası onayla
+ETH cüzdanında
+Artık USDC gönderip satabilirsin.
+ETH bekleniyor
+Genelde bir dakikadan az. Yarım saatte olmazsa USDC'n sende kalır.
+Veriyorsun
+Alacağın yaklaşık
+En az
+Ağ ücreti
+zaten dahil
+Takas eden
+{0} ağında zaten ETH'n var, bu takas gerekmez.
+{0} ağında en az 0,5 USDC gerekli.
+Bu takas ETH istemez. İzin yalnızca bu 0,5 USDC içindir, kalana dokunulmaz.
+/
+Hedef belirle
+Ulaşıldı
+Yeni hedef
+Ne için biriktiriyorsun?
+Ad ve tutar ver. Skhovok ne kadar olduğunu ve ne kaldığını sayar.
+%{0} birikti
+Hedefe ulaşıldı. Tebrikler!
+Tutarlar gizli
+Kur bekleniyor
+Kalan:
+. Tarih {0} idi
+. {0} tarihine kadar haftada {1} gerekli
+Birkaç hedef aynı parayı sayabilir.
+Para cüzdanda kalır, istediğin an harcanabilir. Tutar coin fiyatlarıyla değişir.
+Hedefi düzenle
+Ne için
+Ne kadar, {0}
+Tutarı sayıyla gir
+Ne sayılsın
+Tüm cüzdan
+## 300
+Ne zamana kadar
+Tarihsiz
+Bir ay
+3 ay
+6 ay
+Bir yıl
+Kaydet
+Hedefi sil
+Gönderildi
+Alındı
+Takas: {0}
+Sözleşme izni
+Staking
+Mevduat
+Çekim
+NFT gönderildi
+İptal
+Uygulama işlemi
+Onay bekleniyor
+Bu adresi kopyalama
+Başarısız
+Beklemede
+Gönderen
+Alıcı
+Transferlerin aranıyor
+İlk seferde bir dakika sürebilir. Burada kendiliğinden görünürler.
+Geçmiş hizmeti yanıt vermedi: {0}. Bu, transfer olmadığı anlamına gelmez, bakiyeyi de etkilemez.
+Geçmiş eksik: {0}. Bazı transferler okunamadı.
+Henüz geçmiş yok
+Gelen para, ödemeler ve takaslar burada görünür.
+Tüm geçmiş
+Geçmiş
+Tümü
+Gelen
+Giden
+Takaslar
+Piyasa
+Takas
+Cüzdan değiştir
+QR tara
+Ayarlar
+Tutarları göster
+Tutarları gizle
+Tutarlar gizli. Göstermek için dokun
+24 saatte
+Bakiye kontrol ediliyor…
+Bakiye bilinmiyor: bağlantı yok
+Tüm varlıkların toplamı burada olacak
+Para yükle
+Al
+## 350
+Kazan
+Son seferde Skhovok bir hata yüzünden kapandı. Para güvende. Rapor düzeltmeye yardım eder.
+Raporu göster
+İfade yazılmadıkça telefonu kaybetmek parayı kaybetmektir.
+İfadeni kaydet
+Şimdi yap
+{0} göndermek ya da takas etmek için {2} ağında biraz {1} gerekli.
+Ekle
+Yalnızca görüntüleme: burada bu adresin anahtarı yok.
+{0} yanıt vermedi. Son bilinen tutarlar gösteriliyor.
+Yenile
+Varlıklar
+coinler ve NFT'ler
+Listeyi yönet
+Coinler
+Diğer
+Dağılım:
+Cüzdanlar
+Cüzdan adresleri
+Cüzdanlara dön
+· yalnızca görüntüleme
+{0} adresleri
+Adreslerim
+Yönet
+Kopyalamak için adrese dokun
+{0} ve {1} ağ daha
+Ethereum adresi şu ağlarda da geçerli: {0}.
+Fiyat uyarıları
+Coin bul
+Fiyatlar yüklenmedi
+Fiyatlar alınıyor…
+Popüler
+Coinlerim
+Benim ve kayıtlı
+Tüm coinler
+haftada
+24 saatte
+En büyük
+Yükselen
+Düşen
+Sonuç yok
+Başka ad veya simge dene.
+Aranıyor…
+Büyük coinlerin hiçbiri şu an yükselmiyor.
+Büyük coinlerin hiçbiri şu an düşmüyor.
+Fiyatlar: {0}, {1}. Veri: CoinGecko
+Veri: CoinGecko
+{0} kayıtlılardan çıkar
+{0} kaydet
+24 saatte
+## 400
+bir ayda
+bir yılda
+5 yılda
+Fiyat grafiği, değişim {0}
+Bu dönem için grafik yok
+Gün
+Hafta
+Ay
+Yıl
+Fiyat uyarısı
+Satın al
+Fiyat yüklenmedi
+Sende
+Uyarılar
+Üstünde:
+Altında:
+Bu coin burada yalnızca izlenebilir: Skhovok ağını henüz desteklemiyor.
+24 saatin en düşüğü ve en yükseği
+Tüm zamanların zirvesi
+Piyasa değeri
+Coinler arasında {0}. sırada
+24 saatlik hacim
+{0} fiyat uyarısı
+Şu an {0}
+Fiyat, {0}
+Uyarı bir kez gelir
+Fiyat bu düzeye çıkınca
+Fiyat bu düzeye inince
+Fiyat yaklaşık 15 dakikada bir kontrol edilir
+Daha fazla
+Sözleşme adresini kopyala
+Listeden gizle
+Bu bir test ağı. Coinlerinin değeri yok, alıştırma için uygun.
+Henüz NFT yok
+Koleksiyonlar Ethereum adresli cüzdanlarda görünür.
+Ethereum'da veya uyumlu ağda bir NFT alınca burada görünür.
+Token numarası
+NFT gönder
+Göndermek için basılı tut
+Alıcı adresi
+Ethereum adresi değil.
+Tara
+Ödeme
+Gelen ödeme
+Ağ onayladı
+Henüz onaylanmadı
+≈ {0} o an
+Tarih
+Gönderen
+İşlem numarası
+## 450
+Skhovok'ta {0} ağı verilerinden oluşturuldu. Banka belgesi değildir.
+Dekont
+Dekont kaydedildi
+Dosya yazılamadı
+Paylaşılamadı
+PDF kaydet
+Bu telefonda dosya uygulaması yok. “Paylaş”ı kullan.
+Bu bir site bağlantısı, cüzdan adresi değil.
+Bu kodda cüzdan adresi yok.
+Bu resimde QR kodu yok.
+Kamera erişimi gerekli
+Ya da galeriden QR kodlu ekran görüntüsü seç.
+Kameraya izin ver
+Galeriden seç
+Bu telefonda galeri yok. Kamerayı koda tut.
+Ne gönderilsin
+Bu adres için coin yok
+Yalnızca {0} coinlerini kabul eder.
+Henüz gönderecek bir şey yok
+Önce cüzdana para yükle.
+Ad bulunamadı.
+Bu bir {0} adresi. {1} için {2} adresi gerekli.
+Adres yanlış. Tamamını kopyaladığını kontrol et.
+Alıcı
+İleri
+Adres veya .eth adı
+{0} adresi
+Kişiler
+Cüzdanlarım
+Son kullanılanlar
+Tutar
+Bu, elindekinden fazla
+Kullanılabilir
+Süre
+Daha ucuz
+Normal
+Daha hızlı
+Kontrol et
+Ödemeyi onayla
+Bu adres bildiğin birine benziyor, {0}, ama ortası farklı. Dolandırıcılar adresleri böyle taklit eder. Tamamını karşılaştır.
+Sahte olabilir
+Bu senin kendi adresin.
+Bu adres bir sözleşme. Borsa ya da bildiğin bir uygulama değilse coinler orada kalıcı takılabilir.
+Buraya daha önce göndermedin. Transfer geri alınamaz, adresi kontrol et.
+Ücret ETH ile ödenir ve sende henüz yok. Yarım dolarlık USDC takas edip buraya dön.
+İşlemi iptal et
+Hızlandır
+Onaylandı
+Ağ bekleniyor
+Spam gibi görünüyor. Token adındaki bağlantıları açma, bu adresi kopyalama.
+## 500
+Uzun mu sürüyor? Ücreti artır ya da ağ kabul etmeden iptal et.
+Hızlandır
+İptal
+Ne zaman
+Ücret
+İşlem numarasını kopyala
+Kişilere ekle
+Tekrar gönder
+Ne alınsın
+Coin veya ağ
+{0} al
+Buraya yalnızca {1} ağında {0} gönder. Başka ağın coinleri kaybolabilir.
+Skhovok'ta
+Koruma
+PIN ve biyometri
+Otomatik kilit, ödeme kontrolü
+Yedek
+Tüm cüzdanlar tek şifreli dosyada
+Bağlı siteler
+Para
+Para birimi
+Ağlar
+Uygulama
+Görünüm
+Simge, tema, renkler, hareket
+Widget'lar
+Ana ekranda bakiye, kart, hedef ve fiyatlar
+Dil
+Telefondaki gibi:
+Bildirimler
+Para, hedefler, haberler, fiyatlar
+Spam'i gizle
+Geçmişteki bilinmeyen tokenler ve boş transferler
+Küçük bakiyeleri gizle
+1 $ altındaki varlıklar
+Hakkında ve güncellemeler
+{0} sürümü çıktı, sende {1} var
+Sürüm {0}
+Tema
+Sistem
+Açık
+Koyu
+Renkler
+Meşe
+Erik
+Deniz
+Üvez
+Mürekkep
+Duvar kâğıdı
+Hareket
+## 550
+Titreşim
+Uygulama simgesi
+Ana ekrana gittiğin an telefonda değişir. Simge oradan kaybolursa uygulama listesinden yeniden sürükle.
+Hemen
+Bir dakika sonra
+5 dakika sonra
+Bir saat sonra
+PIN'i değiştir
+Mevcut PIN
+Açmak ve onaylamak için
+Önce telefon ayarlarından parmak izi veya yüz ekle
+Otomatik kilit
+Her ödemeyi onayla
+Göndermeden önce PIN veya biyometri
+Onayı kapat
+Ekran görüntüsünü engelle
+İfadeler ve anahtarlar her zaman korunur
+Şimdi kilitle
+Bu telefondaki her şeyi sil
+Uygulamadan çıkınca PIN ne zaman sorulsun
+Tüm cüzdanları sil
+Sil
+Tut
+Tüm cüzdanlar silinsin mi?
+Anahtarlar bu telefondan gider. Parayı yalnızca ifade ya da yedek dosyası geri getirir.
+\n\nİfadesi kaydedilmeyen:
+Yedek kaydedildi
+Dosyayı kaydet
+Yedek oluştur
+Dosyada tüm cüzdanlar ve kişiler var. Google Drive'da ya da bilgisayarda sakla: parola olmadan hiçbir şey açmaz.
+Parola
+En az 10 karakter
+Parola tekrar
+Parolalar farklı.
+Unutulan parola kurtarılamaz. Kâğıttaki ifade yine en güvenlisi.
+Kendi düğümün
+Alıştırma için
+Sepolia test ağı
+Değersiz ücretsiz coinler
+Kendi düğümlerin
+Varsayılan
+{0} düğümü
+RPC adresi
+Düğüm yanıt vermedi. https adresi gerekli.
+Bu düğüm başka bir ağa ait.
+Varsayılanı kullan
+Uyarı yok
+Piyasa sekmesinde bir coin aç ve zile dokun.
+{0} bağlantısını kes
+Bağlantı yok
+## 600
+Adresini görebilen siteler burada listelenir.
+Bağlantıyı kesmek adresini gizler ama token izinlerini geri almaz. Onları revoke.cash'te kontrol et.
+Aç
+Skhovok hakkında
+Güncellemeler kendiliğinden yüklensin diye Skhovok'a bir kez yükleme izni ver.
+İzin ver
+Otomatik güncelle
+Yeni sürüm uygulama kapalıyken yüklenir
+Şimdi kontrol et
+En son sürüm sende
+Güncelleme çıktı
+Hata raporu
+Uygulama kendiliğinden kapandıysa
+Skhovok'ta hesap ve takip yok. Yeni sürüm için uygulama tek bir dosya okur, hakkında bir şey söylemez. Aşağıdaki düğümler ve hizmetler, uygulama bakiye sorduğunda adresini ve IP'ni görür.
+Veriler nereden geliyor
+Fiyatlar ve grafikler
+Piyasa ve logolar
+Blokzincir düğümleri
+Ethereum ağları geçmişi
+Site bağlantıları
+Mevduatlar
+Kod henüz bağımsız denetimden geçmedi. Küçük tutarlarla başla.
+Lisanslar
+Yalnızca teknik satırlar: uygulama ne zaman ve nerede kapandı. Adres, tutar, ifade ya da anahtar yok. Raporun tamamını yalnızca sen gönderebilirsin.
+İfade kaydedildi
+İfade henüz kaydedilmedi
+Yalnızca görüntüleme
+Yeni oluştur
+Kendi kurtarma ifadesiyle
+İfade, anahtar, adres veya yedek dosyası
+Bu cüzdanı kullan
+İşaret
+İşaret {0}
+Adresler
+Sırlar
+Kaydedildi
+Şimdi yaz
+Solana adresi
+Yol {0}
+Bu telefondan kaldır
+Cüzdanlar Solana adresini farklı türetir. Taşıdıktan sonra bakiye boşsa diğer yolu seç.
+Phantom, Solflare ve diğerleri
+{0} kaldır
+Kaldır
+{0} kaldırılsın mı?
+Adres yalnızca listeden çıkar.
+Para blokzincirde kalır. Cüzdanı yalnızca ifade veya anahtar geri getirir.
+Bu cüzdanın ifadesi kaydedilmedi. Kaldırırsan para kalıcı olarak kaybolur.
+Varlık listesi
+Token ekle
+## 650
+Token veya ağ
+Başka token ekle
+Bitcoin'de token yok
+Başka ağı olan bir cüzdan seç.
+Ad veya sözleşme adresi
+Adres yapıştır
+Ada göre ara ya da projenin resmî sitesinden sözleşme adresini yapıştır. Sahteler aynı adı taşıyabilir.
+Bulunamadı
+Ağı ve adresi kontrol et.
+{0} eklendi
+· doğrulanmamış
+Zaten listede
+Kişi ekle
+Henüz kişi yok
+Adresi adla kaydet, her seferinde kontrol etmek zorunda kalma.
+Yeni kişi
+Kişi
+Adres yanlış.
+{0}: kaydedildi
+Kişiyi sil
+Geliştiriciyi destekle
+Skhovok ücretsiz ve reklamsız
+Burada olduğun için teşekkürler
+Skhovok ücretsizdir; reklamı ve kendi ücreti yoktur. İşine yaradıysa istediğin tutarla teşekkür edebilirsin.
+Ne kadar
+Neyle
+Bu cüzdanda o değerde coin yok. Daha azını seç ya da aşağıdan bir adres kopyala.
+Ya da adres kopyala
+{0} ve uyumlu ağlar
+Bu gönüllüdür ve uygulamada bir şey değiştirmez. Transfer geri alınamaz.
+Telefondaki gibi
+Tutarlar şu an tüm uygulamada gizli
+Ana ekran PIN olmadan görünür
+Ana ekranda boş bir yere basılı tut, Widget'ları seç ve Skhovok'u bul.
+Telefon reddetti. Ana ekranda boş bir yere basılı tut ve Widget'ları seç.
+Boyutunu değiştirmek için widget'a basılı tut ve kenarını sürükle.
+Sat
+Adres senin için kopyalanır. Sitede yapıştırman yeterli.
+Henüz satacak bir şey yok
+Cüzdanındaki coinler burada görünür.
+Burada alınacak bir şey yok
+Bu cüzdanın ağları için satışta bir şey yok.
+Sonra {0} göndermek için {2} ağında biraz {1} gerekli. Önce onu alman daha iyi.
+Seç:
+AB'de {0} genelde kartla satılmaz. Sitede yoksa USDC al ve takas et.
+Satış için USDC göndermek biraz ETH ister. Önce onu buradan al, sonra kalanı sat.
+Para $ veya € kartına gelir. İlk seferde Mercuryo kimliğini doğrulamanı ister.
+$ veya € kartıyla ya da Google Pay ile öde. Ukrayna bankası grivna kartını büyük olasılıkla reddeder.
+Önce ifadeni kaydet
+Telefon kaybolursa parayı yalnızca bu kelimeler geri getirir. Yazmak bir dakika sürer.
+## 700
+Yine de yükle
+Sitede “Sat”a dokun
+Sitede coini değiştir
+şuna değiştir
+{0} işaretli
+Mercuryo alış ekranıyla açılır. Üstten “Sat”a geç.
+Üstten “Sat”a geç. Sonra BTC'ye dokun ve {0} seç.
+Mercuryo hep BTC ile açılır. BTC'ye dokun ve {0} seç. Adres başka coine uymaz.
+Hepsini satmak için {0} tutarını yapıştır. Senin için kopyalanır.
+{1} ağında henüz {0} yok. Onsuz {2} gönderilemez.
+Anladım, aç
+Daha:
+Daha fazla coin
+Başkası mı lazım? Piyasada bul, orada da “Satın al” var.
+Piyasaya git
+Başka coin al
+Zaten cüzdanında
+{0} bekleniyor
+Mercuryo coinleri gönderir göndermez burada görünür.
+Adresi tekrar kopyala
+Mercuryo'yu yeniden aç
+Mercuryo adres verdi mi?
+Sitede kopyala ve buradan tam gösterdiği tutarı gönder.
+Tüm tutarı kopyala
+Orada: “Sat”, coin
+Sitedeki ağ {0} olmalı, yoksa coinler kaybolur.
+Burada takas yapılamaz
+Bu cüzdan yalnızca görüntüleme içindir.
+Takas Ethereum ve uyumlu ağlarda çalışır. Böyle adresi olan bir cüzdan seç.
+Sende
+{0} tutarı
+Alıyorsun
+Ters çevir
+Kur
+Rota
+İzin verilen sapma
+Değiştir
+Kur ve ücret kaybı
+Tutar gir
+Yetersiz {0}
+Takası incele
+Rotaları LI.FI bulur. Ücreti tutara dahildir, Skhovok bir şey eklemez.
+Fiyat bundan fazla oynarsa takas başarısız olur ve ağ ücreti harcanır.
+Token seç
+Ad, simge veya sözleşme adresi
+Token bulunamadı
+Ağı kontrol et ya da sözleşme adresini yapıştır.
+tümü
+En az alacağın
+Değerin yaklaşık {0} kadarını kaybedersin. Daha küçük tutar ya da başka çift dene.
+## 750
+Önce sözleşmeye tam bu tutar için izin verilir, sonra işlem çalışır. Ağ ücreti iki kez ödenir.
+Adım 1/2: izin bekleniyor…
+Adım 2/2: gönderiliyor…
+Onaylamak için basılı tut
+fiyat kötüleşti, takası yenile
+Ethereum adresi gerekli
+Mevduat Ethereum ve uyumlu ağlarda çalışır.
+Oranlar yüklenmedi. İnterneti kontrol edip sayfayı yeniden aç.
+Şu an çalışıyor
+Staking
+Dolar coini mevduatları
+Oranlar değişir, garantisi yoktur. Para Lido ve Aave sözleşmelerindedir: saldırıya uğrarlarsa kaybolabilir.
+yıllık
+ETH staking
+{0} mevduatı
+Lido'yu aç
+Çek
+mevcut oranla yılda
+Zaten çalışıyor: {0} {1}
+stETH çekmek bir ile birkaç gün sürer. En kolayı Takas sekmesinde stETH'i hemen ETH'ye çevirmek. Ya da Lido sitesinde talep oluştur.
+Tutar, {0}
+Yalnızca {0} kullanılabilir
+{0} kullanılabilir
+Bir ayda
+Bir yılda
+Nasıl çalışır
+ETH'n Ethereum bloklarını onaylamaya yardım eder. Karşılığında her gün biraz artan stETH alırsın.
+Başkaları coinleri teminatla ödünç alır ve faiz öder. Havuzda boş para oldukça istediğin an çekebilirsin.
+Mevduatı kontrol et
+Çekimi kontrol et
+Eski
+Yeni
+Güncel
+İndiriliyor: %{0}
+Yükleniyor. Skhovok kapanacak, sonra yeniden aç.
+Güncelle
+İlk seferde telefon Skhovok'tan yüklemeye izin ister. Cüzdanlar ve ayarlar yerinde kalır.
+Telefon, Skhovok'un bildirim göstermesine izin vermiyor.
+Gelen para, ödemeler ve takaslar
+Tutarın tamamı birikince
+Yeni sürüm çıkınca
+Coin fiyatları
+İzlenen yok
+İzlenen: {0}
+Uygulama yaklaşık 15 dakikada bir kontrol eder. Telefon pil tasarrufundaysa bildirim geç gelebilir.
+Skhovok'u aç ve cüzdan oluştur
+Saat:
+Tutarı göster
+Tutarı gizle
+Bakiye henüz bilinmiyor
+## 800
+Tutar gizli
+Bakiye kontrol ediliyor
+Göstermek için göze dokun
+{0} ağı. Değiştirmek için dokun
+Kartın QR kodu, {0} ağı
+Hedef belirlemek için dokun
+Ulaşıldı!
+{0} birikti
+Fiyatları yenile
+Fiyatlar alınıyor
+Misket limonu
+Nane
+Gece
+Kiraz
+Gökyüzü
+Şekiller
+Güneş
+Düz
+Bayrak
+Telefon
+Bilgisayar
+Gezi
+Ev
+Hediye
+Eğitim
+Hayal
+Yosun
+Süt
+Pembe
+Cam
+Şafak
+Taslak
+Toplam, günlük değişim ve düğmeler
+Başkaları sana para göndersin diye QR kodu
+Hedef
+Ne kadar biriktiği
+Senin ve kayıtlı coinlerin
+Cüzdan toplamı, günlük değişim ve düğmeler: gönder, al, tara
+En yakın hedef için ne kadar birikti
+kelime
+cüzdan
+coin
+adres
+ağ
+Tn
+Mr
+Mn
+~{0} sn
+~{0} sa
+{0} sn
+## 850
+5 y.
+Skhovok'ta hesap ve takip yok. Aşağıdaki düğümler ve hizmetler, uygulama bakiye sorduğunda adresini ve IP'ni görür.
+Gizlilik politikası
+Ağ ücreti birkaç katına çıktı, bu yüzden hiçbir şey imzalanmadı. Tekrar dene.
+Bu token doğrulanmış hiçbir listede yok. Sahte bir token’a tanıdık herhangi bir ad verilebilir.
+Skhovok bu işlemin ne yapacağını kontrol edemedi. Yalnızca siteye tamamen güveniyorsan onayla.
+Ne değişecek
+Hiçbir şey çıkmıyor ve hiçbir şey gelmiyor.
+Bundan sonra {0} sözleşmesi {1} varlıklarını alabilecek.
+Veriyorsun ama karşılığında hiçbir şey almıyorsun. İstediğin bu değilse reddet.
+{0} ile değiştir
+{1} ağında {0} takası hâlâ sürüyor.
+Göster
+{1} olmadan {2} ağında {0} gönderemez ve takas edemezsin. Yükleme gerekmez: zaten sahip olduğundan biraz yeter.
+Ücret için coin yok
+Ücretler için coin
+Ücreti ödeyecek bir şey olmasa bile
+Burada kullanılamıyor
+Gereken ağı ayarlardan aç.
+{0} cüzdanında
+Takas başarısız oldu. Coinler adresine geri dönüyor.
+Takas gerçekleşmedi, tüm coinler hâlâ sende. Yeniden deneyebilirsin.
+Artık {0} ağında gönderip takas edebilirsin.
+Genelde birkaç dakika. Sayfayı kapatabilirsin, takas kendiliğinden biter.
+Genelde bir dakikadan az. Olmazsa coinlerin sende kalır.
+{0} için takas edilecek bir şey yok
+TRON ücreti yalnızca TRX ile alır, bu yüzden TRON tokenleri kendine yardım edemez. Başka ağdan bir coin veya biraz TRX yeter.
+En az birkaç dolar değerinde, takas edilebilen başka bir coin gerekir.
+Kartla satın al
+{0}, ücreti ödeyebildiğin {1} ağından çıkar. Takas başarısız olursa coinler adresine döner.
+Bu takas {0} gerektirmez: ücret {1} bakiyenden kesilir. Diğer coinlerine dokunulmaz.
+Ne vereceksin
+Fiyat şu an kötü. Başka bir tutar veya coin dene ya da biraz sonra gel.
+Bu coin için şu an en az {0} dolar gerekiyor. Daha büyük tutar veya başka coin seç.
+Ücret için {0} yetersiz. Elindekinden biraz takas et, sonra bu ödemeye geri dönersin.
+Başka bir cüzdan veya borsa için
+Yalnızca adresi içeren kod
+Her telefonun kamerası bu kodu açar: doğrudan Skhovok'ta veya indirilebileceği sayfada.
+Hayır
+Site kamerayı kullansın mı?
+{0} kamerayı kullanmak istiyor. Genelde kimliğini doğrulamak için gerekir.
+Küçült
+Bağlantıyı kopyala
+Başka tarayıcıda aç
+Sayfa açılmadı
+İnterneti kontrol edip yeniden dene.
+Sayfaya dön
+Sayfayı kapat
+Sayfada Google Pay yoksa başka bir tarayıcıda aç: düğme üç noktalı menüde.
+Kamerayı bir QR koda tut
+## 900
+Galeri
+Fener
+Pano boş.
+Analiz
+Ay
+Tüm zamanlar
+Bu cüzdan
+Tüm cüzdanlar
+Bu sürede işlem yok
+Daha uzun bir dönem seç.
+Henüz sayılacak bir şey yok
+Harcamalar, ücretler ve favori coin ilk işlemden sonra burada görünür.
+Ağ ücretleri
+En büyük alım
+Kartla veya takasla
+Ağlara göre ücretler
+Fiyat servisi yanıt vermedi, bazı tutarlar eksik olabilir.
+Fiyatı bilinmeyen işlemler: {0}. Toplamlara dahil değil.
+Geçmiş henüz okunmadı: {0}. O cüzdanı bir dakikalığına aç, o da sayılsın.
+Tutarlar her işlemin günündeki fiyatlarla ve bugünkü döviz kuruyla hesaplanır. Kendi cüzdanların arasındaki transferler ve takaslar harcama değildir. Kartla alımlar 1.21 sürümünden beri hatırlanır.
+Harcanan
+Transferler {0}, ücretler {1}
+Zaman içinde harcamalar. En çok: {0}
+Favori coin
+Cüzdanda en çok bu kadar vardı
+O günkü bakiye
+Bakiye grafiği
+En sık kime gönderiyorsun
+son olarak {0}
+Analizim
+Son 30 gün
+Son 12 ay
+Aynı kişiye gönderildi
+işlem|işlem
+kez|kez
+Kasa açıldı
+{0} yeniden harcanabilir.
+{0} kasada, bu yüzden işlem durduruldu.
+Para iste
+Tutarı hazır kod veya bağlantı
+Hedefler ve kasa
+Kasada para var
+Kasaya koy
+Kasa
+Kasada
+Açılış: {0}
+Neyi ayıracaksın?
+Bir tutar ve süre seç. O zamana kadar Skhovok gönderilmesine, takas edilmesine veya bir siteye verilmesine izin vermez.
+Açık. Bu para yeniden harcanabilir.
+Erken açılış: {0}
+## 950
+Kalan: {0}
+Listeden kaldır
+Erken aç
+Kasa yalnızca bu telefondaki Skhovok'ta çalışır. Gizli ifadeyi bilen biri parayı başka bir cüzdanla alabilir. Skhovok'u silersen kasa kaybolur, para ifadeye bağlı kalır.
+Para bir gün sonra serbest: {0}. Bu süre vazgeçmen veya dolandırıcıların seni acele ettirdiğini fark etmen için.
+Bir gün sonra aç
+Kapalı kalsın
+Ücretler için biraz {0} kasanın dışında kalır.
+Ne kadar süreyle
+Bir gün
+Bir hafta
+Açılış
+Bundan önce paraya ulaşılamaz.
+Para daha erken gerekirse kasa, istediğinden bir gün sonra açılır.
+Kasayı kilitle
+Kasada {0} daha var
+Senden istenen
+Kim istiyor
+istekte böyle yazıyor
+Yalnızca bu para için kendin anlaştıysan öde. İstekte herhangi bir ad yazabilir.
+Bu cüzdan yalnızca görüntüleme için. Başka birini seç ve isteği yeniden aç.
+Bu cüzdan {0} ile çalışmıyor. Başka birini seç ve isteği yeniden aç.
+{0} ayarlarda kapalı.
+Ağlar'ı aç
+{0} {1} eksik. Kullanılabilir: {2}.
+Ne isteyeceksin
+Bana Skhovok ile {0} gönder ({1} ağı). Her şey dolduruldu:
+{0} isteyen QR kodu
+Arkadaşın kodu kamerayla tarar veya bağlantıyı açar. Skhovok'ta coin, tutar ve adresin hazırdır, yalnızca onay kalır. Skhovok yoksa indirme sayfası açılır.
+Tutarı değiştir
+Tutar iste
+Arkadaşında her şey dolu gelir
+Ne kadar isteyeceksin
+Arkadaşın tam bu kadar {0} gönderir. Değeri biraz değişebilir.
+Kodu göster
+gün|gün
+saat|saat
+dakika|dakika
+Skhovok'u güncelle
+Yeni sürümler ve geliştiriciden uyarılar
+Skhovok haberleri
+Geliştiriciden uyarılar
+Yeni istek, öncekinden bir hafta sonra yapılabilir.
+Onaylandı
+Bu telefonu say
+Cihaz kodu
+Örneğin: hata buldum, çeviriye yardım ettim, Skhovok'u önerdim
+Şimdilik kullanılamıyor
+Bu sefer olmadı
+Günde bir kez: sürüm ve dil. Adres, tutar veya kod yok
+## 1000
+Ödül
+İsteği gönder
+Adresine gönderildi
+Skhovok'a yardım ettiğin için teşekkürler.
+Kime ne kadar verileceğine geliştirici karar verir, bu yüzden ödül garanti değildir. Bu metni, {0} cihaz kodunu ve {1} adresini görür; bir adres bakiyesini gösterir.
+Geliştirici bunu telefonun için kapattı. Paranı istediğin zaman gönderebilirsin.
+Geliştirici bir şeyi düzeltirken bunu şimdilik kapattı. Para güvende ve gönderim çalışıyor.
+Geliştirici bizzat okur. Yanıt buraya ve bildirim olarak gelir.
+Geliştirici parayı bizzat gönderir, birkaç gün sürebilir.
+İstek gönderildi
+Bugün çok istek var. Yarın dene.
+Bu sürüm eski. Skhovok'u {0} sürümüne güncelle, her şey çalışır. Gönderme ve alma şimdi de çalışıyor.
+Ödül ne için
+Nereye alınsın
+Ethereum veya Solana adresi olan bir cüzdan gerekir.
+Ödül için asla ödeme yapman veya ifadeni söylemen gerekmez. Bunu isteyen dolandırıcıdır.
+Son isteğin hâlâ yanıt bekliyor.
+Skhovok'a yardım için, geliştirici karar verir
+Skhovok'ta hesap yok. Geliştirici yalnızca toplamları görür: kaç telefon, hangi sürümler, diller ve ülkeler. Uygulama çöktüğünde yalnızca koddaki yer gönderilir. Aşağıdaki düğümler ve hizmetler, uygulama bakiye sorduğunda adresini ve IP'ni görür.
+Başka bir cüzdandan veya borsadan
+Skhovok'u açmak için dokun
+İsteğine yanıt var
+Ödülün onaylandı
+Ödülün gönderildi
+Geliştiriciden bir soru
+Geliştirici yanıtladı
+Coinler ve NFT'ler artık burada: soldan sağa kaydır
+Yanıtın için teşekkürler
+Senin yanıtın
+Anket sona erdi.
+Geliştiriciye yaz
+Bu bir ifadeye veya anahtara benziyor. Bunları kimseye gösterme, geliştiriciye bile.
+Bugün zaten üç kez yazdın. Yarın devam edelim.
+Bugün çok fazla mesaj var. Yarın dene.
+Şu anda mesaj kabul edilmiyor.
+Mesajın
+Geliştirici metni, cihaz kodunu ({0}), Skhovok sürümünü ve dilini görür. Yanıt buraya ve bildirim olarak gelir.
+Geliştiricinin yanıtı
+Hataları bildir
+Yalnızca sürüm, Android ve koddaki yer
+Bir yanıt var
+Soru, fikir veya hata
+Ücreti {0} olarak alan hizmet şu anda yanıt vermiyor. Paran güvende, biraz sonra dene.
+Önceki işlem hâlâ yolda. Onu bekle ve yeniden dene.
+{0} ağının ücreti bu tutardan büyük. Daha fazla gönder.
+Mesajlar
+Şimdilik sessiz
+Skhovok'un mesajları burada görünecek: güncellemeler, ipuçları ve uyarılar.
+≈ {0} ücreti ağ alıyor, biz değil
+Ulaşacak: ≈ {0}
+## 1050
+Ücret için {0} yok, bu yüzden {1} bakiyenden alınacak. {2} ağına Pimlico hizmeti ödeme yapar. Skhovok hiçbir şey almaz.
+Bu tür ilk ödeme, bu ağdaki adresini bir kez ayarlar. Anahtar ve para sende kalır.
+Bu ücret {0} ağına gider. Skhovok hiçbir şey almaz.
+Alıcıya ulaşacak
+Tutardan
+Tutara ek
+Cüzdandan çıkacak
+Takas edilecek
+gerisi ücret için kalır
+Bu NFT satın alınmış ya da satıştan kaldırılmış. Başka birini seç.
+OpenSea bu adrese NFT satmıyor. Paran güvende.
+Skhovok bu alımı kontrol edemedi, bu yüzden imzalamadı. Paran güvende.
+NFT satın alındı
+Koleksiyon bul
+Koleksiyonlar
+Şu anda böyle bir koleksiyon yok.
+Fiyatlar: {0}, {1}. Veriler OpenSea'den
+Veriler OpenSea'den
+en az {0}
+Koleksiyon
+En düşük fiyat
+24 saatte satılan
+Sahipler
+Şimdi satışta
+Şu anda satışta bir şey yok
+Daha sonra tekrar bak.
+NFT satın al
+Bu cüzdan yalnızca görüntüleme içindir, satın alamaz.
+{1} ağında tek bir coinde yaklaşık {0} gerekiyor: {2}.
+Para yetersiz
+OpenSea komisyonu fiyata dahil
+Diğerlerini göster
+Satın almak için basılı tut
+Fiyat biraz değişti. Yeni tutarı kontrol et ve düğmeyi yeniden basılı tut.
+Yazar bul
+Resimler yüklenmedi
+Daha pahalı
+Yazarlar
+Başka bir ad dene.
+Tam ekran aç
+Yazar
+Resmin onaylandı
+Resmin satın alındı
+Resmin kabul edilmedi
+“{0}” satışa çıkarılabilir.
+NFT oluşturuldu
+Kendi resmini koy
+Resimlerim
+Onaylandı, satışa hazır
+Fiyatını belirle, para sana gelsin
+## 1100
+Skhovok kullananlardan
+Bu resim senin.
+Tamamı yazara gider
+İnceleniyor
+Kabul edilmedi
+Bir adım kaldı
+Satışta
+Satıldı
+Satıştan kaldırıldı
+Bugün zaten çok resim gönderdin. Yarın dene.
+Bugün zaten çok fazla resim var. Yarın dene.
+Fiyat 0,10 $ ile 100.000 $ arasında olmalı.
+Bu resim uygun değil. Başka birini seç.
+Bir şey değişti. Sayfayı yenile ve tekrar dene.
+Ağ resmini henüz görmüyor. Bir dakika sonra dene.
+Başlığı ve adı kontrol et: bağlantı ve uzun kod olmasın.
+Yeni resim
+Kendi resmini sat
+Kendin mi çizdin ya da çektin? Gönder, fiyatını belirle; incelemeden sonra Skhovok'ta satın alınabilir. Para doğrudan cüzdanına gelir.
+Bu telefonda galeri yok.
+İncelemeye gönder
+Gönderildi. Yanıt bildirim olarak gelecek.
+Seçilen resim
+Resim seç
+Başlık
+Yazar: herkesin göreceği ad
+Dolar olarak fiyat
+Alıcı USDT veya USDC ile öder. Hepsi senin, Skhovok hiçbir şey almaz.
+Yalnızca kendi yaptığını gönder. Başkasının eseri, mahrem görüntüler ve şiddet kabul edilmez. Onaylanınca resim ağda sonsuza dek kalır ve kimse silemez.
+Geliştirici her resme kendisi bakar. Yanıtlayınca bildirim alırsın.
+Geliştirici bu resmi pazara almadı.
+Para cüzdanına geldi. Geçmişe bak.
+Resmi pazarda herkes görüyor. Satın alınınca {0} cüzdanına gelecek.
+Satıştan kaldır
+Resim zaten ağda. Geriye yalnızca satışa çıkarmak kaldı.
+Onaylandı! Şimdi resim cüzdanında bir NFT olacak ve satın alınabilecek.
+Satışa çıkar
+Bu resmi oluşturduğun cüzdanı aç.
+Resmi ağa yazmak için şu ağlardan birinde biraz USDT, USDC veya ETH gerekir: Base, Arbitrum, Optimism veya Ethereum.
+Adım 1/3: resim ağa yazılıyor…
+Adım 2/3: satışa izin veriliyor…
+Adım 3/3: pazara konuyor…
+Kaldırmak için basılı tut
+Satışa çıkarmak için basılı tut
+Resim pazarda
+Ağ iki kez ücret alır: resmi yazmak ve satışa izin vermek için. İkincisi çok daha küçüktür.
+Birikim
+Çalışıyor: {0}
+Paran çalışıyor
+Yılda {0} oranına kadar, oran değişir
+## 1150
+Faiz getiren coinler
+Bir tutarı bir süre kenara koy
+Kilitli: {0}
+Arşiv
+Arşiv boş
+Ulaşılan hedefler, açılan kasalar ve çekilen mevduatlar buraya gelecek.
+Ulaşılan hedefler
+Açılan kasalar
+Açıldı: {0}
+Çekilen mevduatlar
+Bu kadarı zaten var. Daha büyük bir tutar gir
+Yazara {0}, Skhovok’a {1}
+Alıcı USDT veya USDC ile öder. Skhovok fiyattan {0} alır.
+Sana {0} gelir. Kalan {1}, Skhovok ücretidir.
+Skhovok ücretsiz ve reklamsızdır. Takaslardan {0}, burada satılan resimlerden {1} ile yaşar. İstersen dilediğin tutarla teşekkür et.
+Rotaları LI.FI bulur. Onun ve Skhovok’un ücreti alacağın tutara zaten yansıtıldı.
+Skhovok ücreti, {0}
+PIN, yedek, siteler
+Para birimi, kişiler, ağlar
+Simge, tema, dil
+Para, hedefler, fiyatlar
+Yaz
+Bir soru veya hata
+Skhovok'a yardım için
+Skhovok hakkında, sürüm {0}
+Teşekkür et
+Adresi kopyala
+Teşekkürüm
+Sende {0} var
+Yenilikler
+İzinler
+Bildirimler, kamera ve diğerleri telefon ayarlarında
+Adım {0} / {1}
+Kamera
+Para geldiğinde, transfer bittiğinde veya güncelleme çıktığında haber veririm.
+QR kodlarını taramak için. Kamera asla kendiliğinden açılmaz.
+Yeni sürümler doğrudan Skhovok'tan kurulsun diye. Telefon ayarlarını açacak: oradaki anahtarı aç ve buraya dön.
+Boş: {0}

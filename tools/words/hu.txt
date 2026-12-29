@@ -1,0 +1,1212 @@
+## 0
+{0} vár
+Nyisd meg a Skhovokot a kérés megtekintéséhez
+PIN használata
+A Skhovok fejlesztője
+A frissítés nem ment át az ellenőrzésen, ezért nem lett telepítve.
+A letöltés nem sikerült. Ellenőrizd az internetet, és próbáld újra.
+A Skhovok frissült
+Most a(z) {0} verziód van. Koppints a megnyitáshoz.
+A(z) {0} verzió kész
+A tiéd {0}. Koppints a telepítéshez.
+Nincs elég hely a telefonon.
+A telefon nem fogadta el a frissítést. Próbáld újra.
+{0}: cél elérve
+Az ár {0} felett van
+Az ár {0} alatt van
+Érkezett {0}
+Érkezett {0} {1}
+Elküldve
+A csere kész
+Ide: {0}. A bizonylat kész
+A bizonylat kész
+A tranzakció nem sikerült
+{0} nálad maradt. A hálózat levonhatta a díjat.
+Cél elérve: {0}
+Gratulálok!
+Összejött a teljes összeg: {0}
+Megjelent a(z) {0} verzió
+A tiéd {0}. Koppints a frissítéshez.
+Bejövő és kimenő pénz
+Frissítések
+Célok
+Árak
+Oldalak kérései
+Másolva
+Nincs böngésző az oldal megnyitásához
+~{0} perc
+Ma
+Tegnap
+Kevés a(z) {0} a(z) {1} hálózati díjára. Tölts fel {0}-t, és próbáld újra.
+Az egyenleg nem fedezi az összeget és a díjat.
+A szerződés ezt elutasítaná
+Túl kevés. A hálózat minimuma {0}.
+Hagyj legalább {0} összeget a számlán, vagy küldj el mindent.
+Ez a token nem küldhető erre a címre.
+A hálózat nem fogadta el
+Erre a párra és összegre most nincs útvonal. Próbálj más összeget vagy tokent.
+A szolgáltatás foglalt. Próbáld egy perc múlva.
+A szolgáltatás {0} hibával válaszolt. Próbáld újra.
+A válasz nem ment át a biztonsági ellenőrzésen, ezért a művelet leállt.
+Nincs kapcsolat. Ellenőrizd az internetet, és próbáld újra.
+## 50
+Valami elromlott. Próbáld újra.
+Ethereum és kompatibilis
+Kész: {0} {1} megerősítve
+A(z) {0} tranzakció nem sikerült
+Bezárás
+Vissza
+Betöltés
+Törlés
+Most senki nem cserél USDC-t erre az érmére. Próbáld később.
+Vásárlás
+USDC vásárlása
+ETH vásárlása
+Csere erre:
+Több USDC vásárlása
+Ár lekérése…
+Ennyiért:
+Útvonal keresése…
+A csere ára
+kevesebb mint egy cent
+. A Mercuryo kártyadíja külön van.
+Ez az érme nem vehető meg USDC-n át.
+Újra
+USDC kártyával
+Van
+Base hálózat, vásárlás a Mercuryóban
+Kevés ETH a díjra
+Már megvan
+Az alkalmazás az USDC-ből veszi
+Ide érkezik:
+Ezen a cserén sok elvész. Próbálj nagyobb összeget vagy más érmét.
+A(z) {0} későbbi küldéséhez vagy eladásához kell egy kis {1} itt: {2}.
+A meglévő {0} cseréje
+Kártya nélkül,
+Kész
+Most
+Később
+Tárcám
+Kártyám
+Saját QR-kód
+Kártya beállításai
+Megosztás
+Másolás
+Egy cím ezekhez a hálózatokhoz: {0}.
+Csak a(z) {0} hálózathoz.
+Az egyenleg rejtett: a barátod a Skhovokban nem látja. Címmel senki nem vehet el semmit.
+Aki beolvassa a kártyát, látja a cím egyenlegét, de nem vehet el semmit.
+{0} QR-kódja
+és továbbiak
+Név a kártyán
+Azok látják, akiknek megmutatod a kártyát
+## 100
+Egyenleg mutatása
+Aki a Skhovokban olvassa be a kártyát, nem látja. A blokkláncon a cím nyilvános, a korábban küldött képek pedig nem változnak.
+Mindenki látja, aki beolvassa a kártyát
+Szín
+Háttér
+A(z) {0} cím ellenőrzött
+A WalletConnect nem tudta ellenőrizni a címet. Győződj meg róla, hogy te nyitottad meg ezt: {0}.
+A kérés nem innen jött: {0}, bár az oldal ezt állítja. Hamisnak tűnik.
+A cím nem egyezik
+Ezt az oldalt csalásként jelentették. Utasítsd el a kérést.
+Csaló oldal
+Várakozás az oldalra…
+Nem kapcsolódott
+A kód lejárt vagy már felhasználták. Töltsd újra az oldalt, és olvass be újat.
+Az oldal a WalletConnect 1. verzióját használja, amely már nem működik.
+A WalletConnect elutasította a kapcsolatot. Ellenőrizd a telefon dátumát és idejét.
+Nincs kapcsolat a WalletConnecttel vagy az oldallal. Ellenőrizd az internetet, és próbáld újra.
+Értem
+Csatlakoztatod a tárcát?
+Az oldalnak olyan hálózat kell, amely nincs a Skhovokban vagy ki van kapcsolva. Lásd: Beállítások → Hálózatok.
+Olyan tárca kell, amelynek van Ethereum-címe és tud aláírni.
+Tárca
+Hálózatok:
+Az oldal látja a címet, az egyenleget és az előzményeket. Jóváhagyásod nélkül nem költhet.
+Elutasítás
+Biztosan csatlakozom
+Csatlakozás a kockázat ellenére
+Csatlakozás
+Oldal csatlakoztatása
+Az oldalon nyomd meg a Connect wallet gombot, válaszd a WalletConnectet, és olvasd be a kódot.
+Kód beolvasása
+Vagy illessz be wc: linket
+Ez nem WalletConnect link.
+Beillesztés
+Aláírod az üzenetet?
+Megadod az engedélyt?
+Elküldöd?
+Jóváhagyod a tranzakciót?
+Ez nem olvasható szöveg. Csak akkor írd alá, ha teljesen megbízol az oldalban.
+Ezzel az aláírással az oldal további tranzakció nélkül elveheti a tokenjeidet. Nézd meg, ki és mennyit kap.
+korlátlan
+Költési engedély
+Kinek
+A szerződés bármikor elveheti az összes {0} egyenleged, a jövőbelit is. Csak megbízható oldalnál fogadd el.
+A(z) {0} szerződés kezeli majd a gyűjtemény összes NFT-det. Gyakran így lopnak NFT-t.
+Küldesz
+Címzett
+A hívással küldve
+Szerződés
+Teszthálózat
+## 150
+Hálózat
+Tartsd nyomva
+Aláírás
+Kevesebb
+Összes mutatása
+{0} / {1} megadva
+Ujjlenyomat vagy arc
+Törlés
+Túl sok próbálkozás. Várj
+{0} perc
+A telefon biometriája megváltozott. Add meg a PIN-t, és kapcsold be újra a beállításokban.
+Hibás PIN.
+Hátralévő próbálkozás: {0}
+Üdv újra
+Add meg a PIN-t a tárca megnyitásához
+Igazold, hogy te vagy
+Skhovok
+Érmék hullanak a rejtekhelyre
+A te kriptód.\nA te kulcsaid.
+A kulcsok csak ezen a telefonon jönnek létre és maradnak. Regisztráció nélkül.
+Tárca létrehozása
+Már van tárcám
+Új PIN
+Válassz PIN-t
+6 számjegy. Megnyitja az alkalmazást és megerősíti a fizetéseket.
+Ez a PIN könnyen kitalálható. Válassz másikat.
+PIN újra
+A PIN-ek eltérnek. Kezdd újra.
+Megnyitás ujjlenyomattal vagy arccal?
+Így gyorsabb. A PIN továbbra is működik.
+Bekapcsolás
+Most nem
+Biometria bekapcsolása
+Fő
+{0}. tárca
+Új tárca
+Létrehozás
+Név
+A helyreállító kifejezés hossza
+12 szó
+24 szó
+Most látod a szavakat, amelyek bármely telefonon megnyitják ezt a tárcát. Készíts elő papírt és tollat.
+Egy tárcában Bitcoin, Ethereum és kompatibilis hálózatok, Solana és TRON címek vannak.
+A fájl nem olvasható.
+A(z) „{0}” nem BIP-39 szó. Ellenőrizd a helyesírást.
+Most {0}. Egy kifejezés 12, 15, 18, 21 vagy 24 szó.
+Az ellenőrző összeg nem egyezik. Nézd meg a szavak sorrendjét.
+Ez nem tűnik {0} címnek.
+Már hozzáadva: {0}.
+Tárca helyreállítva
+## 200
+Tárca hozzáadva
+Cím figyelése
+A jelszó nem illik ehhez a fájlhoz.
+A fájlban nincs tárca.
+Helyreállítva: {0}
+Ez nem Skhovok-mentés.
+Ez a kulcs nem működik. Nézd meg, hogy a teljeset másoltad-e.
+Meglévő hozzáadása
+Figyelés
+Hozzáadás
+Helyreállítás
+Kifejezés
+Kulcs
+Cím
+Fájl
+Szavak szóközzel elválasztva
+A kifejezést csak itt add meg. Semmilyen ügyfélszolgálat nem kéri soha.
+Privát kulcs
+WIF formátum, K vagy L betűvel kezdődik
+Base58 karaktersor
+64 hexadecimális karakter
+Látod az egyenleget és az előzményeket, de nem küldhetsz.
+Válassz mentésfájlt
+Fájl kiválasztva
+Általában skhovok-backup.json a neve
+Nincs fájlkezelő a telefonon.
+A mentés jelszava
+Titok mutatása
+Helyreállító kifejezés
+Felírtam, ellenőrizz
+Később
+Aki ezt látja, az összes pénzt elviheti. Írd papírra, ne fotózd. A jegyzeted nélkül nem állítható helyre.
+Kifejezés elmentve. A tárcád biztonságban van.
+Gyors ellenőrzés
+Befejezés
+Melyik a(z) {0}. szó?
+Helyes
+Hibás
+Kártyád
+Kártya
+Küldés
+„{0}” más címmel szerepel a névjegyeid között. Küldés előtt nézd meg, kié a kártya.
+Ez a most használt tárca címe.
+Ez a te „{0}” tárcád.
+A mostani tárca csak megtekintésre való, nem küldhet.
+Az egyenleg nem töltődött be.
+Nincs válasz: {0}. Ott több is lehet.
+Névjegy szerkesztése
+Mentve mint „{0}”
+Mentés a névjegyekbe
+## 250
+A kártya nálad marad
+Cím másolása
+Kártya megosztása
+Érmék a kártyán
+Névtelen kártya
+A tulajdonos elrejtette az egyenleget
+Ez a hálózat ki van kapcsolva
+Egyenleg betöltése
+Ismeretlen egyenleg
+Egyenleg
+ETH szerzése 0,5 USDC-ért
+Most rossz az ár. Próbáld kicsit később.
+A csere nem történt meg, minden USDC a tiéd maradt. Újra próbálhatod.
+ETH a díjakra
+Tartsd nyomva a cseréhez
+Csere megerősítése
+Az ETH a tárcádban van
+Most már küldhetsz és eladhatsz USDC-t.
+Várakozás ETH-ra
+Általában egy percen belül. Ha fél órán belül nem sikerül, az USDC nálad marad.
+Adsz
+Körülbelül ennyit kapsz
+Legalább
+Hálózati díj
+már benne van
+Cseréli
+Már van ETH-d itt: {0}, ez a csere nem szükséges.
+Legalább 0,5 USDC kell itt: {0}.
+Ehhez a cseréhez nem kell ETH. Az engedély csak erre a 0,5 USDC-re szól, a többihez nem nyúl.
+ebből:
+Cél kitűzése
+Elérve
+Új cél
+Mire gyűjtesz?
+Adj nevet és összeget. A Skhovok számolja, mennyi van és mennyi hiányzik.
+{0}% megvan
+Cél elérve. Gratulálok!
+Az összegek rejtettek
+Várakozás az árfolyamra
+Hátravan:
+. A határidő ez volt: {0}
+. Eddig: {0} hetente {1} kell
+Több cél is számolhatja ugyanazt a pénzt.
+A pénz a tárcában marad, bármikor elkölthető. Az összeg az érmék árával változik.
+Cél szerkesztése
+Mire
+Mennyi, {0}
+Számmal add meg az összeget
+Mit számoljon
+Az egész tárca
+## 300
+Meddig
+Nincs határidő
+Egy hónap
+3 hónap
+6 hónap
+Egy év
+Mentés
+Cél törlése
+Elküldve
+Érkezett
+Csere erre: {0}
+Szerződés engedélye
+Staking
+Betét
+Kivétel
+NFT elküldve
+Visszavonás
+Alkalmazásművelet
+Megerősítésre vár
+Ne másold ezt a címet
+Sikertelen
+Függőben
+Feladó
+Címzett
+Átutalásaid keresése
+Első alkalommal akár egy percig tart. Maguktól megjelennek itt.
+Az előzményszolgáltatás nem válaszolt: {0}. Ez nem jelenti, hogy nem volt átutalás, és az egyenleget nem érinti.
+Az előzmények hiányosak: {0}. Néhány átutalás nem olvasható.
+Még nincs előzmény
+Itt jelennek meg a bejövő pénzek, fizetések és cserék.
+Teljes előzmény
+Előzmények
+Mind
+Be
+Ki
+Cserék
+Piac
+Csere
+Tárca váltása
+QR beolvasása
+Beállítások
+Összegek mutatása
+Összegek elrejtése
+Az összegek rejtettek. Koppints a megjelenítéshez
+24 óra alatt
+Egyenleg ellenőrzése…
+Ismeretlen egyenleg: nincs kapcsolat
+Itt lesz az összes eszközöd értéke
+Feltöltés
+Fogadás
+## 350
+Hozam
+Legutóbb a Skhovok hiba miatt bezárult. A pénz biztonságban van. Egy jelentés segít kijavítani.
+Jelentés mutatása
+Amíg a kifejezés nincs felírva, a telefon elvesztése a pénz elvesztését jelenti.
+Mentsd el a kifejezésed
+Megteszem most
+A(z) {0} küldéséhez vagy cseréjéhez kell egy kis {1} itt: {2}.
+Hozzáadás
+Csak megtekintés: ehhez a címhez itt nincs kulcs.
+Nincs válasz: {0}. Az utolsó ismert összegek láthatók.
+Frissítés
+Eszközök
+érmék és NFT-k
+Lista kezelése
+Érmék
+Egyéb
+Összetétel:
+Tárcák
+Tárca címei
+Vissza a tárcákhoz
+· csak megtekintés
+{0} címei
+Címeim
+Kezelés
+Koppints egy címre a másoláshoz
+{0} és még {1}
+Az Ethereum-cím itt is működik: {0}.
+Árriasztások
+Érme keresése
+Az árak nem töltődtek be
+Árak lekérése…
+Népszerű
+Érméim
+Sajátok és mentettek
+Összes érme
+egy hét alatt
+24 óra alatt
+Legnagyobb
+Emelkedik
+Esik
+Nincs találat
+Próbálj más nevet vagy jelet.
+Keresés…
+Most egyik nagy érme sem emelkedik.
+Most egyik nagy érme sem esik.
+Árak ekkor: {0}, {1}. Adatok: CoinGecko
+Adatok: CoinGecko
+{0} eltávolítása a mentettekből
+{0} mentése
+24 óra alatt
+## 400
+egy hónap alatt
+egy év alatt
+5 év alatt
+Árgrafikon, változás {0}
+Erre az időszakra nincs grafikon
+Nap
+Hét
+Hó
+Év
+Árriasztás
+Vásárlás
+Az ár nem töltődött be
+Van
+Riasztások
+Felette
+Alatta
+Ez az érme itt csak követhető: a Skhovok még nem támogatja a hálózatát.
+24 órás mély- és csúcspont
+Történelmi csúcs
+Piaci érték
+{0}. az érmék között
+24 órás forgalom
+{0} árriasztás
+Most {0}
+Ár, {0}
+A riasztás egyszer szól
+Ha az ár eddig emelkedik
+Ha az ár eddig esik
+Az árat kb. 15 percenként ellenőrzi
+Több
+Szerződéscím másolása
+Elrejtés a listáról
+Ez teszthálózat. Az érméi értéktelenek, gyakorlásra jók.
+Még nincs NFT
+A gyűjtemények Ethereum-című tárcákban látszanak.
+Ha kapsz egyet Ethereumon vagy kompatibilis hálózaton, itt jelenik meg.
+Token azonosító
+NFT küldése
+Tartsd nyomva a küldéshez
+Címzett címe
+Ez nem Ethereum-cím.
+Beolvasás
+Fizetés
+Bejövő fizetés
+A hálózat megerősítette
+Még nincs megerősítve
+≈ {0} akkor
+Dátum
+Feladó
+Tranzakcióazonosító
+## 450
+A Skhovok készítette a(z) {0} hálózat adataiból. Ez nem banki dokumentum.
+Bizonylat
+Bizonylat elmentve
+A fájl nem írható
+Nem sikerült megosztani
+PDF mentése
+Nincs fájlkezelő a telefonon. Használd a „Megosztás” gombot.
+Ez egy weboldal linkje, nem tárcacím.
+Ebben a kódban nincs tárcacím.
+Ezen a képen nincs QR-kód.
+Kamerahozzáférés kell
+Vagy válassz a galériából QR-kódos képernyőképet.
+Kamera engedélyezése
+Választás a galériából
+Nincs galéria a telefonon. Irányítsd a kamerát a kódra.
+Mit küldesz
+Nincs érme ehhez a címhez
+Csak {0} érméket fogad.
+Még nincs mit küldeni
+Előbb töltsd fel a tárcát.
+A név nem található.
+Ez {0} cím. A(z) {1} címe {2} kell legyen.
+A cím hibás. Nézd meg, hogy a teljeset másoltad-e.
+Címzett
+Tovább
+Cím vagy .eth név
+{0} cím
+Névjegyek
+Tárcáim
+Legutóbbiak
+Összeg
+Ez több, mint amennyid van
+Elérhető
+Idő
+Olcsóbb
+Normál
+Gyorsabb
+Ellenőrzés
+Fizetés megerősítése
+Ez a cím hasonlít egy ismertre: {0}, de a közepe eltér. A csalók így hamisítanak címeket. Hasonlítsd össze az egészet.
+Lehet, hogy hamis
+Ez a saját címed.
+Ez a cím egy szerződés. Ha nem tőzsde vagy ismert alkalmazás, az érmék örökre ott ragadhatnak.
+Ide még nem küldtél. Az átutalás nem vonható vissza, ezért ellenőrizd a címet.
+A díjat ETH-ban kell fizetni, és még nincs. Cserélj fél dollárnyi USDC-t, aztán gyere vissza.
+Visszavonás
+Gyorsítás
+Megerősítve
+Várakozás a hálózatra
+Spamnek tűnik. Ne nyiss meg linket a token nevéből, és ne másold ezt a címet.
+## 500
+Sokáig tart? Emeld a díjat, vagy vond vissza, mielőtt a hálózat elfogadja.
+Gyorsítás
+Mégse
+Mikor
+Díj
+Tranzakcióazonosító másolása
+Hozzáadás a névjegyekhez
+Küldés újra
+Mit fogadsz
+Érme vagy hálózat
+{0} fogadása
+Ide csak ezt küldd: {0}, itt: {1}. Más hálózat érméi elveszhetnek.
+a Skhovokban
+Védelem
+PIN és biometria
+Automatikus zár, fizetések ellenőrzése
+Biztonsági mentés
+Minden tárca egy titkosított fájlban
+Csatlakoztatott oldalak
+Pénz
+Pénznem
+Hálózatok
+Alkalmazás
+Megjelenés
+Ikon, téma, színek, mozgás
+Widgetek
+Egyenleg, kártya, cél és árak a kezdőképernyőn
+Nyelv
+Mint a telefon:
+Értesítések
+Pénz, célok, hírek, árak
+Spam elrejtése
+Ismeretlen tokenek és üres átutalások az előzményekben
+Kis egyenlegek elrejtése
+1 $ alatti eszközök
+Névjegy és frissítések
+Megjelent a(z) {0} verzió, neked {1} van
+{0} verzió
+Téma
+Rendszer
+Világos
+Sötét
+Színek
+Tölgy
+Szilva
+Tenger
+Berkenye
+Tinta
+Háttérképből
+Mozgás
+## 550
+Rezgés
+Alkalmazásikon
+A kezdőképernyőre lépve vált. Ha az ikon eltűnik onnan, húzd vissza az alkalmazáslistából.
+Azonnal
+Egy perc után
+5 perc után
+Egy óra után
+PIN módosítása
+Jelenlegi PIN
+Megnyitáshoz és megerősítéshez
+Előbb adj hozzá ujjlenyomatot vagy arcot a telefon beállításaiban
+Automatikus zár
+Minden fizetés megerősítése
+PIN vagy biometria küldés előtt
+Megerősítés kikapcsolása
+Képernyőképek tiltása
+A kifejezések és kulcsok mindig védettek
+Zárolás most
+Minden törlése a telefonról
+Mikor kérjen PIN-t, miután kilépsz az alkalmazásból
+Összes tárca törlése
+Törlés
+Megtartás
+Törlöd az összes tárcát?
+A kulcsok eltűnnek a telefonról. A pénzt csak a kifejezés vagy a mentésfájl hozhatja vissza.
+\n\nNincs elmentve a kifejezés:
+Mentés elkészült
+Fájl mentése
+Mentés készítése
+A fájlban minden tárca és névjegy benne van. Tartsd a Google Drive-on vagy számítógépen: jelszó nélkül semmit nem nyit meg.
+Jelszó
+Legalább 10 karakter
+Jelszó újra
+A jelszavak eltérnek.
+Az elfelejtett jelszó nem állítható helyre. A papírra írt kifejezés a legbiztosabb.
+Saját csomópont
+Gyakorláshoz
+Sepolia teszthálózat
+Ingyenes, értéktelen érmék
+Saját csomópontok
+Alapértelmezett
+{0} csomópont
+RPC-cím
+A csomópont nem válaszolt. https cím kell.
+Ez a csomópont másik hálózaté.
+Alapértelmezett használata
+Nincs riasztás
+Nyiss meg egy érmét a Piac lapon, és koppints a csengőre.
+{0} leválasztása
+Nincs kapcsolat
+## 600
+Itt lesznek azok az oldalak, amelyek látják a címed.
+A leválasztás elrejti a címed, de nem vonja vissza a tokenengedélyeket. Azokat a revoke.cash oldalon nézd meg.
+Megnyitás
+A Skhovokról
+Hogy a frissítések maguktól települjenek, egyszer engedélyezd a Skhovoknak a telepítést.
+Engedélyezés
+Automatikus frissítés
+Az új verzió akkor települ, amikor az alkalmazás be van zárva
+Ellenőrzés most
+A legújabb verziód van
+Megjelent egy frissítés
+Hibajelentés
+Ha az alkalmazás magától bezárult
+A Skhovokban nincs fiók és nincs követés. Az új verzióhoz egyetlen fájlt olvas, és semmit nem mond rólad. Az alábbi csomópontok és szolgáltatások látják a címed és IP-det, amikor az alkalmazás az egyenleget kéri.
+Honnan jönnek az adatok
+Árak és grafikonok
+Piac és logók
+Blokklánc-csomópontok
+Ethereum-hálózatok előzményei
+Kapcsolat az oldalakkal
+Betétek
+A kódot még nem vizsgálta független audit. Kezdj kis összegekkel.
+Licencek
+Csak technikai sorok: mikor és hol zárult be az alkalmazás. Nincs benne cím, összeg, kifejezés vagy kulcs. A teljes jelentést csak te küldheted el.
+Kifejezés elmentve
+A kifejezés még nincs elmentve
+Csak megtekintés
+Új létrehozása
+Saját helyreállító kifejezéssel
+Kifejezés, kulcs, cím vagy mentésfájl
+Ennek a tárcának a használata
+Jel
+{0}. jel
+Címek
+Titkok
+Elmentve
+Írd fel most
+Solana-cím
+Út: {0}
+Eltávolítás a telefonról
+A tárcák eltérően képzik a Solana-címet. Ha áthozatal után üres az egyenleg, válaszd a másik utat.
+Phantom, Solflare és mások
+{0} eltávolítása
+Eltávolítás
+Eltávolítod: {0}?
+A cím csak a listáról tűnik el.
+A pénz a blokkláncon marad. A tárcát csak a kifejezés vagy a kulcs hozhatja vissza.
+Ennek a tárcának a kifejezése nincs elmentve. Ha eltávolítod, a pénz végleg elveszik.
+Eszközlista
+Token hozzáadása
+## 650
+Token vagy hálózat
+Másik token hozzáadása
+A Bitcoinnak nincsenek tokenjei
+Válassz másik hálózatú tárcát.
+Név vagy szerződéscím
+Cím beillesztése
+Keress név szerint, vagy illeszd be a szerződéscímet a projekt hivatalos oldaláról. A hamisítványoknak ugyanaz lehet a nevük.
+Nem található
+Ellenőrizd a hálózatot és a címet.
+{0} hozzáadva
+· nem ellenőrzött
+Már a listán van
+Névjegy hozzáadása
+Még nincs névjegy
+Ments el egy címet névvel, hogy ne kelljen mindig ellenőrizni.
+Új névjegy
+Névjegy
+A cím hibás.
+{0}: elmentve
+Névjegy törlése
+A fejlesztő támogatása
+A Skhovok ingyenes és reklámmentes
+Köszönöm, hogy itt vagy
+A Skhovok ingyenes, reklám és saját díj nélkül. Ha hasznos volt, bármekkora összeggel megköszönheted.
+Mennyi
+Mivel
+Ebben a tárcában nincs ekkora értékű érme. Válassz kisebbet, vagy másolj lent egy címet.
+Vagy másolj egy címet
+{0} és kompatibilis hálózatok
+Ez önkéntes, és semmit nem változtat az alkalmazásban. Az átutalás nem vonható vissza.
+Mint a telefon
+Az összegek most az egész alkalmazásban rejtettek
+A kezdőképernyő PIN nélkül is látszik
+Tarts nyomva egy üres helyet a kezdőképernyőn, válaszd a Widgetek lehetőséget, és keresd a Skhovokot.
+A telefon elutasította. Tarts nyomva egy üres helyet a kezdőképernyőn, és válaszd a Widgetek lehetőséget.
+A widget átméretezéséhez tartsd nyomva, és húzd a szélét.
+Eladás
+A cím magától másolódik. Az oldalon csak illeszd be.
+Még nincs mit eladni
+Itt jelennek meg a tárcád érméi.
+Itt nincs mit venni
+E tárca hálózataihoz nincs semmi eladó.
+A(z) {0} későbbi küldéséhez kell egy kis {1} itt: {2}. Jobb azt venni meg előbb.
+Válaszd:
+Az EU-ban a(z) {0} általában nem vehető kártyával. Ha az oldalon nincs, vegyél USDC-t, és cseréld el.
+Az USDC eladásra küldéséhez kell egy kis ETH a díjra. Előbb szerezd meg itt, aztán add el a többit.
+A pénz $ vagy € kártyára megy. Első alkalommal a Mercuryo kéri, hogy igazold magad.
+Fizess $ vagy € kártyával, vagy Google Payjel. Hrivnyás kártyát az ukrán bank valószínűleg elutasít.
+Előbb mentsd el a kifejezésed
+Ha a telefon elvész, csak ezek a szavak hozzák vissza a pénzt. Egy perc felírni őket.
+## 700
+Feltöltés így is
+Az oldalon koppints az „Eladás” gombra
+Váltsd át az érmét az oldalon
+váltsd erre
+{0} jelöléssel
+A Mercuryo vásárlással nyílik. Fent válts „Eladás”-ra.
+Fent válts „Eladás”-ra. Aztán koppints a BTC-re, és válaszd: {0}.
+A Mercuryo mindig BTC-vel nyílik. Koppints a BTC-re, és válaszd: {0}. A cím más érméhez nem jó.
+Minden eladásához illeszd be ezt az összeget: {0}. Magától másolódik.
+Még nincs {0} itt: {1}. Enélkül {2} nem küldhető.
+Értem, megnyitás
+Még
+További érmék
+Másik kell? Keresd a Piacon, ott is van „Vásárlás”.
+A Piacra
+Másik érme vásárlása
+Már a tárcádban
+Várakozás: {0}
+Amint a Mercuryo elküldi az érméket, itt megjelennek.
+Cím másolása újra
+Mercuryo megnyitása újra
+Adott címet a Mercuryo?
+Másold ki az oldalon, és innen pontosan a mutatott összeget küldd.
+Teljes összeg másolása
+Ott: „Eladás”, érme
+Az oldalon a hálózat {0} legyen, különben az érmék elvesznek.
+Itt nem lehet cserélni
+Ez a tárca csak megtekintésre való.
+A csere Ethereumon és kompatibilis hálózatokon működik. Válassz ilyen című tárcát.
+Van
+{0} összege
+Kapsz
+Megfordítás
+Árfolyam
+Útvonal
+Megengedett eltérés
+Módosítás
+Veszteség árfolyamon és díjon
+Adj meg összeget
+Kevés a(z) {0}
+Csere ellenőrzése
+Az útvonalat a LI.FI keresi. A díja benne van az összegben, a Skhovok nem tesz hozzá semmit.
+Ha az ár ennél jobban mozdul, a csere meghiúsul, és a hálózati díj elvész.
+Válassz tokent
+Név, jel vagy szerződéscím
+A token nem található
+Ellenőrizd a hálózatot, vagy illeszd be a szerződéscímet.
+mind
+Legalább ennyit kapsz
+Az érték kb. {0} részét elveszíted. Próbálj kisebb összeget vagy más párt.
+## 750
+Előbb a szerződés engedélyt kap pontosan erre az összegre, aztán fut a művelet. A hálózati díjat kétszer kell fizetni.
+1. lépés a 2-ből: várakozás az engedélyre…
+2. lépés a 2-ből: küldés…
+Tartsd nyomva a megerősítéshez
+az ár romlott, frissítsd a cserét
+Ethereum-cím kell
+A betétek Ethereumon és kompatibilis hálózatokon működnek.
+A kamatok nem töltődtek be. Ellenőrizd az internetet, és nyisd meg újra az oldalt.
+Most dolgozik
+Staking
+Dollárérme-betétek
+A kamat változó és nem garantált. A pénz a Lido és az Aave szerződéseiben van: ha feltörik őket, elveszhet.
+évente
+ETH staking
+{0} betét
+Lido megnyitása
+Kivétel
+évente a mostani kamattal
+Már dolgozik: {0} {1}
+Az stETH kivétele egy vagy több nap. A legegyszerűbb az stETH-t ETH-ra cserélni a Csere lapon, azonnal. Vagy adj be kérelmet a Lido oldalán.
+Összeg, {0}
+Csak {0} elérhető
+{0} elérhető
+Egy hónap alatt
+Egy év alatt
+Hogyan működik
+Az ETH-d segít megerősíteni az Ethereum blokkjait. Cserébe stETH-t kapsz, amelynek mennyisége naponta kicsit nő.
+Mások fedezet mellett kölcsönveszik az érméket, és kamatot fizetnek. Bármikor kiveheted, amíg van szabad pénz.
+Betét ellenőrzése
+Kivétel ellenőrzése
+Elavult
+Új
+Jelenlegi
+Letöltés: {0}%
+Telepítés. A Skhovok bezárul, utána nyisd meg újra.
+Frissítés
+Első alkalommal a telefon kéri, hogy engedélyezd a telepítést a Skhovokból. A tárcák és beállítások megmaradnak.
+A telefon nem engedi a Skhovoknak az értesítéseket.
+Bejövő pénz, fizetések és cserék
+Ha összejött a teljes összeg
+Ha új verzió jelenik meg
+Érmeárak
+Egyet sem figyel
+Figyelve: {0}
+Az alkalmazás kb. 15 percenként ellenőriz. Ha a telefon kíméli az akkut, az értesítés később jöhet.
+Nyisd meg a Skhovokot, és hozz létre tárcát
+Ekkor:
+Összeg mutatása
+Összeg elrejtése
+Az egyenleg még ismeretlen
+## 800
+Az összeg rejtett
+Egyenleg ellenőrzése
+Koppints a szemre a megjelenítéshez
+{0} hálózat. Koppints a váltáshoz
+A kártya QR-kódja, {0} hálózat
+Koppints cél kitűzéséhez
+Elérve!
+{0} megvan
+Árak frissítése
+Árak lekérése
+Lime
+Menta
+Éjszaka
+Cseresznye
+Égbolt
+Alakzatok
+Nap
+Sima
+Zászló
+Telefon
+Számítógép
+Utazás
+Otthon
+Ajándék
+Tanulás
+Álom
+Moha
+Tej
+Rózsaszín
+Üveg
+Hajnal
+Tervrajz
+Összeg, napi változás és gombok
+QR-kód, hogy mások pénzt küldhessenek
+Cél
+Mennyi gyűlt már össze
+Saját és mentett érméid
+Tárca összege, napi változás és gombok: küldés, fogadás, beolvasás
+Mennyi gyűlt össze a legközelebbi célra
+szó
+tárca
+érme
+cím
+hálózat
+bill.
+mrd
+M
+~{0} mp
+~{0} óra
+{0} mp
+## 850
+5 év
+A Skhovokban nincs fiók és nincs követés. Az alábbi csomópontok és szolgáltatások látják a címed és IP-det, amikor az alkalmazás az egyenleget kéri.
+Adatvédelmi irányelvek
+A hálózati díj a többszörösére ugrott, ezért semmi sem lett aláírva. Próbáld újra.
+Ez a token egyetlen ellenőrzött listán sincs rajta. Egy hamisítvány bármilyen ismerős nevet kaphat.
+A Skhovok nem tudta ellenőrizni, mit tesz ez a művelet. Csak akkor hagyd jóvá, ha teljesen megbízol az oldalban.
+Mi fog változni
+Semmi sem megy ki, és semmi sem érkezik.
+Ezután a(z) {0} szerződés elviheti a(z) {1} egyenlegedet.
+Adsz valamit, és semmit sem kapsz érte. Ha nem ez volt a szándékod, utasítsd el.
+Csere erre: {0}
+A csere még tart: {0}, {1} hálózat.
+Mutasd
+{1} nélkül a(z) {0} nem küldhető és nem cserélhető a(z) {2} hálózaton. Nem kell feltölteni: elég egy kevés abból, amid már van.
+Nincs érme a díjra
+Érme a díjakra
+Akkor is, ha a díjra semmid sincs
+Itt nem érhető el
+Kapcsold be a szükséges hálózatot a beállításokban.
+{0} már a tárcádban van
+A csere nem sikerült. Az érmék visszatérnek a címedre.
+A csere nem történt meg, minden érméd megmaradt. Megpróbálhatod újra.
+Most már küldhetsz és cserélhetsz a(z) {0} hálózaton.
+Általában néhány perc. Bezárhatod az oldalt, a csere magától befejeződik.
+Általában egy percen belül. Ha nem sikerül, az érméid nálad maradnak.
+Nincs mit cserélni erre: {0}
+A TRON csak TRX-ben kér díjat, ezért a TRON-tokenek nem tudnak magukon segíteni. Egy másik hálózat érméje vagy egy kevés TRX megoldja.
+Kell egy másik, cserélhető érme legalább néhány dollár értékben.
+Vásárlás kártyával
+A(z) {0} a(z) {1} hálózatról indul, ahol van miből fizetni a díjat. Ha a csere nem sikerül, az érmék visszatérnek a címedre.
+Ehhez a cseréhez nem kell {0}: a díjat ebből vonják le: {1}. A többi érméd érintetlen marad.
+Mit adsz
+Most rossz az ár. Próbálj más összeget, más érmét, vagy próbáld kicsit később.
+Ehhez az érméhez most legalább {0} dollár kell. Válassz nagyobb összeget vagy más érmét.
+Nincs elég {0} a díjra. Cserélj be egy keveset abból, amid van, és visszatérsz ehhez a fizetéshez.
+Másik tárcához vagy tőzsdéhez
+Csak a címet tartalmazó kód
+Bármely telefon kamerája megnyitja ezt a kódot: rögtön a Skhovokban vagy egy oldalon, ahonnan letölthető.
+Nem
+Használhatja az oldal a kamerát?
+{0} használni szeretné a kamerát. Ez általában a személyazonosság igazolásához kell.
+Kis méret
+Link másolása
+Megnyitás másik böngészőben
+Az oldal nem nyílt meg
+Ellenőrizd az internetet, és próbáld újra.
+Vissza az oldalra
+Oldal bezárása
+Ha az oldalon nincs Google Pay, nyisd meg másik böngészőben: a gomb a három pontos menüben van.
+Irányítsd a kamerát egy QR-kódra
+## 900
+Galéria
+Zseblámpa
+A vágólap üres.
+Statisztika
+Hónap
+Teljes idő
+Ez a tárca
+Minden tárca
+Ebben az időben nem volt művelet
+Válassz hosszabb időszakot.
+Még nincs mit számolni
+A kiadások, a díjak és a kedvenc érméd az első művelet után jelennek meg itt.
+Hálózati díjak
+Legnagyobb vásárlás
+Kártyával vagy cserével
+Díjak hálózatonként
+Az árszolgáltatás nem válaszolt, ezért néhány összeg hiányozhat.
+Ismert ár nélküli műveletek: {0}. Az összegekben nincsenek benne.
+Az előzmények még nincsenek beolvasva: {0}. Nyisd meg azt a tárcát egy percre, és az is beleszámít.
+Az összegek a művelet napjának árával és a mai devizaárfolyammal készülnek. A saját tárcáid közti átutalás és a csere nem kiadás. A kártyás vásárlásokat az 1.21-es verziótól jegyzi meg.
+Elköltve
+Átutalások {0}, díjak {1}
+Kiadások időben. A legtöbb: {0}
+Kedvenc érme
+Ennyi volt benne a legtöbb
+Egyenleg aznap
+Egyenleggrafikon
+Kinek küldesz leggyakrabban
+legutóbb {0}
+A statisztikám
+Utolsó 30 nap
+Utolsó 12 hónap
+Ugyanannak az embernek küldve
+művelet|művelet
+alkalom|alkalom
+A széf nyitva van
+{0} újra elkölthető.
+{0} a széfben van, ezért a műveletet leállítottuk.
+Pénz kérése
+Kód vagy link kész összeggel
+Célok és széf
+Van pénz a széfben
+Betétel a széfbe
+Széf
+A széfben
+Nyílik: {0}
+Mit tennél félre?
+Válassz összeget és időt. Addig a Skhovok nem engedi elküldeni, elcserélni vagy egy oldalnak odaadni.
+Nyitva. Ez a pénz újra elkölthető.
+Korábban nyílik: {0}
+## 950
+Hátravan: {0}
+Törlés a listáról
+Nyitás korábban
+A széf csak a Skhovokban, ezen a telefonon működik. Aki tudja a titkos kifejezést, másik tárcával elviheti a pénzt. Ha törlöd a Skhovokot, a széf eltűnik, a pénz a kifejezésnél marad.
+A pénz egy nap múlva szabadul fel: {0}. Ez idő alatt meggondolhatod magad, vagy észreveheted, ha csalók sürgetnek.
+Nyitás egy nap múlva
+Maradjon zárva
+Egy kevés {0} a széfen kívül marad a díjakra.
+Mennyi időre
+Egy nap
+Egy hét
+Nyílik
+Ezelőtt a pénz nem vehető ki.
+Ha előbb kell a pénz, a széf a kérés után egy nappal nyílik.
+Széf bezárása
+Még {0} a széfben
+Kérnek tőled
+Ki kéri
+a kérés szerint
+Csak akkor fizess, ha te magad egyeztél meg erről a pénzről. A kérésben bármilyen név állhat.
+Ez a tárca csak megtekintésre való. Válassz másikat, és nyisd meg újra a kérést.
+Ez a tárca nem működik ezzel: {0}. Válassz másikat, és nyisd meg újra a kérést.
+{0} ki van kapcsolva a beállításokban.
+Hálózatok megnyitása
+Hiányzik {0} {1}. Szabadon van: {2}.
+Mit kérsz
+Küldj nekem {0}-t ({1} hálózat) a Skhovokkal. Minden ki van töltve:
+QR-kód {0} kérésével
+A barátod beolvassa a kódot a kamerával, vagy megnyitja a linket. A Skhovokban már ott az érme, az összeg és a címed, csak jóvá kell hagyni. Skhovok nélkül egy letöltőoldal nyílik meg.
+Összeg módosítása
+Összeg kérése
+A barátodnál minden ki van töltve
+Mennyit kérsz
+A barátod pontosan ennyi {0}-t küld. Az értéke kissé változhat.
+Kód megjelenítése
+nap|nap
+óra|óra
+perc|perc
+Frissítsd a Skhovokot
+Új verziók és figyelmeztetések a fejlesztőtől
+Skhovok-hírek
+Figyelmeztetések a fejlesztőtől
+Új kérést egy héttel az előző után küldhetsz.
+Jóváhagyva
+Számolja ezt a telefont
+Eszközkód
+Például: hibát találtam, segítettem fordítani, ajánlottam a Skhovokot
+Most nem elérhető
+Most nem
+Naponta egyszer: verzió és nyelv. Cím, összeg és kód nélkül
+## 1000
+Jutalom
+Kérés küldése
+Elküldve a címedre
+Köszönöm, hogy segíted a Skhovokot.
+A fejlesztő dönti el, ki mennyit kap, ezért a jutalom nem garantált. Látni fogja ezt a szöveget, a {0} eszközkódot és a {1} címedet, a cím pedig mutatja az egyenlegét.
+A fejlesztő ezt a telefonodon lezárta. A pénzedet bármikor elküldheted.
+A fejlesztő ezt egy javítás idejére kikapcsolta. A pénz biztonságban van, a küldés működik.
+A fejlesztő személyesen olvassa el. A válasz ide és értesítésben érkezik.
+A fejlesztő személyesen küldi a pénzt, ez pár napig is tarthat.
+A kérés elküldve
+Ma sok a kérés. Próbáld holnap.
+Ez a verzió elavult. Frissítsd a Skhovokot erre: {0}, és minden működni fog. Küldeni és fogadni most is lehet.
+Miért jár a jutalom
+Hová érkezzen
+Ethereum- vagy Solana-címmel rendelkező tárca kell hozzá.
+Jutalomért soha nem kell fizetni vagy kifejezést mondani. Aki ezt kéri, csaló.
+Az előző kérésed még válaszra vár.
+A Skhovok segítéséért, a fejlesztő dönt
+A Skhovokban nincsenek fiókok. A fejlesztő csak összesítést lát: hány telefon, milyen verziók, nyelvek és országok. Ha az alkalmazás összeomlik, csak a kódbeli hely kerül elküldésre. Az alábbi csomópontok és szolgáltatások látják a címedet és IP-det, amikor az app egyenleget kér.
+Másik tárcából vagy tőzsdéről
+Koppints a Skhovok megnyitásához
+Válasz érkezett a kérésedre
+A jutalmad jóváhagyva
+A jutalmad elküldve
+Kérdés a fejlesztőtől
+A fejlesztő válaszolt
+Az érmék és NFT-k most itt vannak: húzd balról jobbra
+Köszönöm a választ
+A te válaszod
+A szavazás véget ért.
+Írj a fejlesztőnek
+Ez kifejezésnek vagy kulcsnak tűnik. Ne mutasd meg senkinek, a fejlesztőnek sem.
+Ma már háromszor írtál. Folytassuk holnap.
+Ma már sok levél érkezett. Próbáld holnap.
+Most nem fogadunk leveleket.
+A leveled
+A fejlesztő látja a szöveget, az eszközkódot ({0}), valamint a Skhovok verzióját és nyelvét. A válasz ide és értesítésben érkezik.
+A fejlesztő válasza
+Hibák jelentése
+Csak a verzió, az Android és a kód helye
+Válasz érkezett
+Kérdés, ötlet vagy hiba
+A szolgáltatás, amely {0}-ban szedi a díjat, most nem válaszol. A pénzed biztonságban van, próbáld kicsit később.
+Az előző művelet még úton van. Várd meg, és próbáld újra.
+A(z) {0} hálózat díja nagyobb ennél az összegnél. Küldj többet.
+Üzenetek
+Minden csendes
+Itt jelennek meg a Skhovok üzenetei: frissítések, tippek és figyelmeztetések.
+A ≈ {0} díjat a hálózat kapja, nem mi
+Megérkezik: ≈ {0}
+## 1050
+Nincs {0} a díjra, ezért a(z) {1} egyenlegedből vonják le. A(z) {2} hálózatnak a Pimlico szolgáltatás fizet. A Skhovok semmit sem kap.
+Az első ilyen fizetés egyszer beállítja a címedet ezen a hálózaton. A kulcs és a pénz nálad marad.
+Ezt a díjat a(z) {0} hálózat kapja. A Skhovok semmit sem kap.
+A címzett ezt kapja
+Az összegből
+Az összegen felül
+Összesen levonva
+Ennyi lesz átváltva
+a többi a díjra marad
+Ezt az NFT-t már megvették vagy levették az eladásról. Válassz másikat.
+Az OpenSea nem ad el NFT-t erre a címre. A pénzed biztonságban van.
+A Skhovok nem tudta ellenőrizni ezt a vásárlást, ezért nem írta alá. A pénzed biztonságban van.
+NFT megvéve
+Gyűjtemény keresése
+Gyűjtemények
+Most nincs ilyen gyűjtemény.
+Árak ekkor: {0}, {1}. Adatok: OpenSea
+Adatok: OpenSea
+min. {0}
+Gyűjtemény
+Legalacsonyabb ár
+Eladva 24 óra alatt
+Tulajdonosok
+Most eladó
+Most semmi sem eladó
+Nézz vissza később.
+NFT vásárlása
+Ez a tárca csak megtekintésre való, nem tud vásárolni.
+Körülbelül {0} kell a(z) {1} hálózaton egyetlen érmében: {2}.
+Nincs elég pénz
+Az OpenSea díja már benne van az árban
+Mások mutatása
+Tartsd nyomva a vásárláshoz
+Az ár kicsit megváltozott. Ellenőrizd az új összeget, és tartsd nyomva újra a gombot.
+Szerző keresése
+A képek nem töltődtek be
+Drágábbak
+Szerzők
+Próbálj másik nevet.
+Megnyitás teljes képernyőn
+Szerző
+A képedet elfogadták
+Megvették a képedet
+A képedet nem fogadták el
+„{0}” eladásra kínálható.
+NFT létrehozva
+Tedd fel a saját képedet
+Képeim
+Elfogadva, eladható
+Szabj árat, a pénz a tiéd
+## 1100
+A Skhovok használóitól
+Ez a te képed.
+A teljes összeg a szerzőé
+Ellenőrzés alatt
+Nem fogadták el
+Egy lépés van hátra
+Eladó
+Eladva
+Levéve az eladásról
+Ma már sok képet küldtél. Próbáld holnap.
+Ma már túl sok a kép. Próbáld holnap.
+Az ár 0,10 $ és 100 000 $ között lehet.
+Ez a kép nem megfelelő. Válassz másikat.
+Valami megváltozott. Frissítsd az oldalt, és próbáld újra.
+A hálózat még nem látja a képedet. Próbáld egy perc múlva.
+Ellenőrizd a címet és a nevet: link és hosszú kód nélkül.
+Új kép
+Add el a saját képedet
+Magad rajzoltad vagy fotóztad? Küldd el, szabj árat, és ellenőrzés után megvehető lesz a Skhovokban. A pénz egyenesen a tárcádba érkezik.
+Ezen a telefonon nincs galéria.
+Küldés ellenőrzésre
+Elküldve. A válasz értesítésként érkezik.
+A kiválasztott kép
+Kép kiválasztása
+Cím
+Szerző: a név, amit mindenki lát
+Ár dollárban
+A vevő USDT-ben vagy USDC-ben fizet. Mind a tiéd, a Skhovok semmit sem vesz el.
+Csak olyat küldj, amit te készítettél. Más műve, intim kép és erőszak nem megy át. Elfogadás után a kép örökre a hálózaton marad, és senki sem törölheti.
+A fejlesztő minden képet maga néz meg. Ha válaszol, értesítést kapsz.
+A fejlesztő nem engedte a piacra ezt a képet.
+A pénz megérkezett a tárcádba. Nézd meg az előzményekben.
+A képet mindenki látja a piacon. Ha megveszik, {0} érkezik a tárcádba.
+Levétel az eladásról
+A kép már a hálózaton van. Már csak eladásra kell kínálni.
+Elfogadva! A kép most NFT lesz a tárcádban, és meg lehet majd venni.
+Eladásra kínálom
+Nyisd meg azt a tárcát, amellyel a képet létrehoztad.
+A kép hálózatra írásához kell egy kevés USDT, USDC vagy ETH ezek egyikén: Base, Arbitrum, Optimism vagy Ethereum.
+1/3. lépés: a kép írása a hálózatra…
+2/3. lépés: az eladás engedélyezése…
+3/3. lépés: piacra helyezés…
+Tartsd nyomva a levételhez
+Tartsd nyomva az eladáshoz
+A kép a piacon van
+A hálózat kétszer kér díjat: a kép felírásáért és az eladás engedélyezéséért. A második sokkal kisebb.
+Megtakarítás
+Dolgozik: {0}
+A pénzed dolgozik
+Akár évi {0}, a kamat változó
+## 1150
+Érmék, amelyek kamatoznak
+Tegyél félre egy összeget egy időre
+Lezárva: {0}
+Archívum
+Az archívum üres
+Ide kerülnek az elért célok, a kinyílt széfek és a kivett betétek.
+Elért célok
+Kinyílt széfek
+Kinyílt: {0}
+Kivett betétek
+Ennyi már van. Adj meg nagyobb összeget
+{0} a szerzőé, {1} a Skhovoké
+A vevő USDT-ben vagy USDC-ben fizet. A Skhovok az ár {0} részét kapja.
+Te ezt kapod: {0}. A többi, {1}, a Skhovok díja.
+A Skhovok ingyenes és reklámmentes. A váltások {0} és az itt eladott képek {1} részéből él. Ha szeretnéd, köszönd meg bármekkora összeggel.
+Az útvonalakat a LI.FI keresi. Az ő díja és a Skhovoké már benne van abban, amit kapsz.
+A Skhovok díja, {0}
+PIN, mentés, oldalak
+Pénznem, névjegyek, hálózatok
+Ikon, téma, nyelv
+Pénz, célok, árak
+Írás
+Kérdés vagy hiba
+A Skhovok segítéséért
+A Skhovokról, {0} verzió
+Köszönet
+Cím másolása
+Az én köszönetem
+Nálad: {0}
+Újdonságok
+Engedélyek
+Értesítések, kamera és más a telefon beállításaiban
+{0}. lépés, összesen {1}
+Kamera
+Szólok, ha pénz érkezik, befejeződik egy utalás vagy megjelenik egy frissítés.
+QR-kódok beolvasásához. A kamera soha nem kapcsol be magától.
+Hogy az új verziók közvetlenül a Skhovokból települjenek. A telefon megnyitja a beállításait: kapcsold be ott a kapcsolót, és gyere vissza.
+Üres: {0}

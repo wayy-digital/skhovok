@@ -1,0 +1,1188 @@
+{0} čeká
+Otevři Skhovok a podívej se na žádost
+Použít PIN
+Vývojář Skhovoku
+Aktualizace neprošla kontrolou, proto nebyla nainstalována.
+Stažení selhalo. Zkontroluj internet a zkus to znovu.
+Skhovok je aktualizován
+Teď máš verzi {0}. Klepni pro otevření.
+Verze {0} je připravena
+Máš {0}. Klepni pro instalaci.
+V telefonu není dost místa.
+Telefon aktualizaci nepřijal. Zkus to znovu.
+{0}: cíle dosaženo
+Cena je nad {0}
+Cena je pod {0}
+Přijato {0}
+Přijato {0} {1}
+Odesláno 
+Směna hotova
+Na {0}. Doklad je připraven
+Doklad je připraven
+Transakce selhala
+{0} zůstává u tebe. Síť mohla strhnout poplatek.
+Cíl splněn: {0}
+Gratuluji!
+Celá částka je pohromadě: {0}
+Vyšla verze {0}
+Máš {0}. Klepni pro aktualizaci.
+Příchozí a odchozí peníze
+Aktualizace
+Cíle
+Ceny
+Žádosti webů
+Zkopírováno
+Chybí prohlížeč pro otevření stránky
+~{0} min
+Dnes
+Včera
+Málo {0} na poplatek sítě {1}. Doplň {0} a zkus to znovu.
+Zůstatek nepokryje částku a poplatek.
+Kontrakt by to odmítl
+Příliš málo. Minimum této sítě je {0}.
+Nech na účtu aspoň {0}, nebo pošli vše.
+Tento token nelze na tu adresu poslat.
+Síť to nepřijala
+Pro tento pár a částku teď není cesta. Změň částku nebo token.
+Služba je zaneprázdněná. Zkus to za minutu.
+Služba vrátila chybu {0}. Zkus to znovu.
+Odpověď služby neprošla bezpečnostní kontrolou, proto byla akce zastavena.
+Bez připojení. Zkontroluj internet a zkus to znovu.
+Něco se pokazilo. Zkus to znovu.
+Ethereum a kompatibilní
+Hotovo: {0} {1} potvrzeno
+Transakce {0} selhala
+Zavřít
+Zpět
+Načítání
+Vymazat
+Teď nikdo nemění USDC za tuto minci. Zkus to později.
+Koupit 
+Koupit USDC
+Koupit ETH
+Směnit za 
+Dokoupit USDC
+Zjišťuji cenu…
+Za 
+Hledám cestu…
+Směna vezme 
+méně než cent
+. Poplatek Mercuryo za kartu je zvlášť.
+Tuto minci nelze koupit přes USDC.
+Zkusit znovu
+USDC kartou
+Máš 
+V síti Base, nákup v Mercuryo
+Trochu ETH na poplatek
+Už tam je
+Aplikace ho vezme z USDC
+Dorazí v síti 
+Na této směně hodně ztratíš. Zkus větší částku nebo jinou minci.
+Abys mohl {0} později poslat nebo prodat, potřebuješ trochu {1} v síti {2}.
+Směnit {0}, které máš
+Bez karty, 
+Hotovo
+Teď
+Později
+Moje peněženka
+Moje karta
+Můj QR kód
+Nastavení karty
+Sdílet
+Kopírovat
+Jedna adresa pro sítě: {0}. 
+Jen pro síť {0}. 
+Zůstatek je skrytý: přítel ve Skhovoku ho neuvidí. S adresou nikdo nic nevezme.
+Kdo kartu naskenuje, uvidí zůstatek adresy, ale nic nevezme.
+QR kód {0}
+ a další
+Jméno na kartě
+Uvidí ho ti, kterým kartu ukážeš
+Ukázat zůstatek
+Kdo naskenuje kartu ve Skhovoku, ho neuvidí. V blockchainu je adresa veřejná a dříve poslané obrázky se nezmění.
+Uvidí každý, kdo kartu naskenuje
+Barva
+Pozadí
+Adresa {0} je ověřena
+WalletConnect nemohl adresu ověřit. Ujisti se, že jsi sám otevřel přesně {0}.
+Žádost nepřišla z {0}, i když to web tvrdí. Vypadá to na podvrh.
+Adresa nesouhlasí
+Tento web je nahlášen jako podvod. Žádost odmítni.
+Podvodný web
+Čekám na web…
+Nepřipojeno
+Kód vypršel nebo už byl použit. Obnov web a naskenuj nový.
+Web používá WalletConnect verze 1, která už nefunguje.
+WalletConnect odmítl spojení. Zkontroluj datum a čas v telefonu.
+Bez spojení s WalletConnect nebo webem. Zkontroluj internet a zkus to znovu.
+Rozumím
+Připojit peněženku?
+Web potřebuje síť, kterou Skhovok nemá nebo je vypnutá. Viz Nastavení → Sítě.
+Potřebuješ peněženku s adresou Ethereum, která umí podepisovat.
+Peněženka
+Sítě: 
+Web uvidí adresu, zůstatek a historii. Bez tvého souhlasu nic neutratí.
+Odmítnout
+Opravdu připojit
+Připojit i přes riziko
+Připojit
+Připojit web
+Na webu klikni na Connect wallet, vyber WalletConnect a naskenuj kód.
+Naskenovat kód
+Nebo vlož odkaz wc:
+Toto není odkaz WalletConnect.
+Vložit
+Podepsat zprávu?
+Dát povolení?
+Odeslat?
+Schválit transakci?
+Toto není čitelný text. Podepiš jen tehdy, když webu plně věříš.
+Tento podpis může webu dovolit vzít tvé tokeny bez další transakce. Zkontroluj, kdo a kolik dostane.
+neomezeně
+Povolení utrácet
+Komu
+Kontrakt bude moci kdykoli vzít všechny tvé {0}, i budoucí. Souhlas jen u webů, kterým věříš.
+Kontrakt {0} bude ovládat všechna tvá NFT z této kolekce. Takto se NFT často kradou.
+Posíláš
+Komu
+Posláno s voláním
+Kontrakt
+Testovací síť
+Síť
+Podrž
+Podepsat
+Zobrazit méně
+Zobrazit vše
+Zadáno {0} z {1}
+Otisk nebo obličej
+Smazat
+Příliš mnoho pokusů. Počkej 
+{0} min
+Biometrie v telefonu se změnila. Zadej PIN a zapni ji znovu v nastavení.
+Špatný PIN. 
+Zbývá pokusů: {0}
+Vítej zpět
+Zadej PIN pro otevření peněženky
+Potvrď, že jsi to ty
+Skhovok
+Mince padají do skrýše
+Tvoje krypto.\nTvoje klíče.
+Klíče vznikají a zůstávají jen v tomto telefonu. Bez registrace.
+Vytvořit peněženku
+Už jednu mám
+Nový PIN
+Zvol PIN
+6 číslic. Otevírá aplikaci a potvrzuje platby.
+Tento PIN se snadno uhodne. Zvol jiný.
+Zopakuj PIN
+PINy se liší. Začni znovu.
+Otevírat otiskem nebo obličejem?
+Je to rychlejší. PIN bude fungovat dál.
+Zapnout
+Teď ne
+Zapnout biometrii
+Hlavní
+Peněženka {0}
+Nová peněženka
+Vytvořit
+Název
+Délka obnovovací fráze
+12 slov
+24 slov
+Dál uvidíš slova, která otevřou tuto peněženku v jakémkoli telefonu. Připrav si papír a tužku.
+Jedna peněženka má adresy Bitcoin, Ethereum a kompatibilních sítí, Solana a TRON.
+Soubor se nepodařilo přečíst.
+„{0}“ není slovo z BIP-39. Zkontroluj pravopis.
+Zatím {0}. Fráze jich má 12, 15, 18, 21 nebo 24.
+Kontrolní součet nesedí. Zkontroluj pořadí slov.
+Toto nevypadá jako adresa {0}.
+Už přidáno: {0}.
+Peněženka obnovena
+Peněženka přidána
+Sleduji adresu
+Heslo k tomuto souboru nesedí.
+V souboru nejsou peněženky.
+Obnoveno: {0}
+Toto není záloha Skhovoku.
+Tento klíč nefunguje. Zkontroluj, že jsi ho zkopíroval celý.
+Přidat existující
+Sledovat
+Přidat
+Obnovit
+Fráze
+Klíč
+Adresa
+Soubor
+Slova oddělená mezerami
+Frázi zadávej jen tady. Žádná podpora o ni nikdy nepožádá.
+Soukromý klíč
+Formát WIF, začíná K nebo L
+Řetězec base58
+64 hexadecimálních znaků
+Vidíš zůstatek a historii, ale nemůžeš posílat.
+Vyber soubor zálohy
+Soubor vybrán
+Obvykle se jmenuje skhovok-backup.json
+V telefonu není aplikace pro soubory.
+Heslo zálohy
+Ukázat tajemství
+Obnovovací fráze
+Zapsáno, vyzkoušej mě
+Udělám později
+Kdo toto uvidí, může vzít všechny peníze. Napiš to na papír, nefoť. Bez zápisu to nejde obnovit.
+Fráze uložena. Tvá peněženka je v bezpečí.
+Rychlá kontrola
+Dokončit
+Které slovo má číslo {0}?
+Správně
+Špatně
+Tvoje karta
+Karta
+Poslat
+„{0}“ má ve tvých kontaktech jinou adresu. Před odesláním ověř, čí je to karta.
+Toto je adresa peněženky, kterou právě používáš.
+Toto je tvá peněženka „{0}“.
+Tato peněženka je jen pro prohlížení, nemůže posílat.
+Zůstatek se nenačetl.
+{0} neodpovídá. Může tam být víc.
+Upravit kontakt
+Uloženo jako „{0}“
+Uložit do kontaktů
+Karta zůstane u tebe
+Kopírovat adresu
+Sdílet kartu
+Mince na kartě
+Karta beze jména
+Majitel zůstatek skryl
+Tato síť je v nastavení vypnutá
+Načítám zůstatek
+Zůstatek neznámý
+Zůstatek
+Získat ETH za 0,5 USDC
+Cena je teď nevýhodná. Zkus to o něco později.
+Směna neproběhla a všechny USDC jsou stále tvé. Můžeš to zkusit znovu.
+ETH na poplatky
+Podrž pro směnu
+Potvrdit směnu
+ETH je v tvé peněžence
+Teď můžeš USDC posílat i prodávat.
+Čekám na ETH
+Obvykle do minuty. Když to do půl hodiny nevyjde, USDC zůstanou u tebe.
+Dáváš
+Dostaneš asi
+Nejméně
+Poplatek sítě
+už započítán
+Směňuje
+V síti {0} už ETH máš, tato směna není potřeba.
+Potřebuješ aspoň 0,5 USDC v síti {0}.
+Tato směna nepotřebuje ETH. Povolení platí jen pro těchto 0,5 USDC, zbytek zůstane nedotčen.
+ z 
+Nastavit cíl
+Splněno
+Nový cíl
+Na co šetříš?
+Zadej název a částku. Skhovok spočítá, co už je a co chybí.
+Našetřeno {0} %
+Cíl splněn. Gratuluji!
+Částky jsou skryté
+Čekám na kurz
+Zbývá: 
+. Termín byl {0}
+. Do {0} je třeba {1} týdně
+Více cílů může počítat stejné peníze. 
+Peníze zůstávají v peněžence a lze je kdykoli utratit. Částka se mění s cenami mincí.
+Upravit cíl
+Na co
+Kolik, {0}
+Zadej částku číslem
+Co počítat
+Celou peněženku
+Do kdy
+Bez termínu
+Měsíc
+3 měsíce
+6 měsíců
+Rok
+Uložit
+Smazat cíl
+Odesláno
+Přijato
+Směna za {0}
+Povolení kontraktu
+Staking
+Vklad
+Výběr
+NFT odesláno
+Zrušení
+Akce aplikace
+Čeká na potvrzení
+Tuto adresu nekopíruj
+Neúspěšné
+Čeká
+Od 
+Komu 
+Hledám tvé převody
+Poprvé to trvá až minutu. Objeví se tu samy.
+Služba historie neodpověděla: {0}. Neznamená to, že převody nebyly, a zůstatku se to netýká.
+Historie není úplná: {0}. Některé převody nešlo přečíst.
+Zatím žádná historie
+Tady se objeví příchozí peníze, platby a směny.
+Celá historie
+Historie
+Vše
+Příchozí
+Odchozí
+Směny
+Trh
+Směna
+Změnit peněženku
+Skenovat QR
+Nastavení
+Ukázat částky
+Skrýt částky
+Částky skryté. Klepni pro zobrazení
+ za 24 h
+Zjišťuji zůstatek…
+Zůstatek neznámý: bez připojení
+Tady bude součet všech aktiv
+Dobít
+Přijmout
+Vydělat
+Minule se Skhovok zavřel kvůli chybě. Peníze jsou v bezpečí. Hlášení ji pomůže opravit.
+Ukázat hlášení
+Dokud není fráze zapsaná, ztráta telefonu znamená ztrátu peněz.
+Ulož si frázi
+Udělat teď
+Pro odeslání nebo směnu {0} potřebuješ trochu {1} v síti {2}.
+Přidat 
+Jen prohlížení: klíč k této adrese tu není.
+{0} neodpovídá. Ukazuji poslední známé částky.
+Obnovit
+Aktiva
+mince a NFT
+Spravovat seznam
+Mince
+Ostatní
+Složení: 
+Peněženky
+Adresy peněženky
+K peněženkám
+ · jen prohlížení
+Adresy {0}
+Moje adresy
+Spravovat
+Klepni na adresu pro zkopírování
+{0} a další {1}
+Adresa Ethereum platí i v sítích: {0}.
+Upozornění na cenu
+Najít minci
+Ceny se nenačetly
+Načítám ceny…
+Oblíbené
+Moje mince
+Moje a uložené
+Všechny mince
+za týden
+za 24 h
+Největší
+Rostou
+Klesají
+Nic nenalezeno
+Zkus jiný název nebo symbol.
+Hledám…
+Žádná z velkých mincí teď neroste.
+Žádná z velkých mincí teď neklesá.
+Ceny k {0}, {1}. Data CoinGecko
+Data CoinGecko
+Odebrat {0} z uložených
+Uložit {0}
+za 24 hodin
+za měsíc
+za rok
+za 5 let
+Graf ceny, změna {0}
+Pro toto období graf není
+Den
+Týd.
+Měs.
+Rok
+Upozornění na cenu
+Koupit
+Cena se nenačetla
+Máš
+Upozornění
+Nad 
+Pod 
+Tuto minci tu lze jen sledovat: Skhovok zatím její síť nepodporuje.
+Minimum a maximum 24 h
+Historické maximum
+Tržní kapitalizace
+Č. {0} mezi mincemi
+Objem 24 h
+Upozornění na cenu {0}
+Teď {0}
+Cena, {0}
+Upozornění přijde jednou
+Když cena stoupne na tuto úroveň
+Když cena klesne na tuto úroveň
+Cenu kontroluji zhruba každých 15 minut
+Více
+Kopírovat adresu kontraktu
+Skrýt ze seznamu
+Toto je testovací síť. Její mince nemají hodnotu, hodí se na zkoušení.
+Zatím žádná NFT
+Kolekce se ukazují v peněženkách s adresou Ethereum.
+Až dostaneš NFT v síti Ethereum nebo kompatibilní, objeví se tady.
+Číslo tokenu
+Poslat NFT
+Podrž pro odeslání
+Adresa příjemce
+Není to adresa Ethereum.
+Skenovat
+Platba
+Příchozí platba
+Potvrzeno sítí
+Zatím nepotvrzeno
+≈ {0} v té chvíli
+Datum
+Od koho
+ID transakce
+Vytvořeno ve Skhovoku z dat sítě {0}. Toto není bankovní doklad.
+Doklad
+Doklad uložen
+Soubor se nepodařilo zapsat
+Sdílení se nezdařilo
+Uložit PDF
+V telefonu není aplikace pro soubory. Použij „Sdílet“.
+Toto je odkaz na web, ne adresa peněženky.
+V tomto kódu není adresa peněženky.
+Na tomto obrázku není QR kód.
+Je potřeba přístup k fotoaparátu
+Nebo vyber z galerie snímek s QR kódem.
+Povolit fotoaparát
+Vybrat z galerie
+V telefonu není galerie. Namiř fotoaparát na kód.
+Co poslat
+Žádné mince pro tuto adresu
+Přijímá jen mince {0}.
+Zatím není co poslat
+Nejdřív peněženku dobij.
+Jméno nenalezeno.
+Toto je adresa {0}. {1} potřebuje adresu {2}.
+Adresa je chybná. Zkontroluj, že jsi ji zkopíroval celou.
+Příjemce
+Další
+Adresa nebo jméno .eth
+Adresa {0}
+Kontakty
+Moje peněženky
+Nedávné
+Částka
+To je víc, než máš
+K dispozici
+Čas
+Levněji
+Normálně
+Rychleji
+Zkontroluj
+Potvrdit platbu
+Tato adresa se podobá známé, {0}, ale střed je jiný. Tak podvodníci padělají adresy. Porovnej ji celou.
+Možný padělek
+Toto je tvá vlastní adresa.
+Tato adresa je kontrakt. Pokud to není burza nebo známá aplikace, mince tam mohou navždy uvíznout.
+Sem jsi ještě neposílal. Převod nelze vrátit, proto adresu zkontroluj.
+Poplatek se platí v ETH a zatím žádné nemáš. Směň půl dolaru USDC a vrať se sem.
+Zrušit transakci
+Zrychlit ji
+Potvrzeno
+Čekám na síť
+Vypadá to jako spam. Neotvírej odkazy v názvu tokenu a tuto adresu nekopíruj.
+Trvá to dlouho? Zvyš poplatek, nebo zruš, než to síť přijme.
+Zrychlit
+Zrušit
+Kdy
+Poplatek
+Kopírovat ID transakce
+Přidat do kontaktů
+Poslat znovu
+Co přijmout
+Mince nebo síť
+Přijmout {0}
+Posílej sem jen {0} v síti {1}. Mince z jiné sítě se mohou ztratit.
+ ve Skhovoku
+Ochrana
+PIN a biometrie
+Automatický zámek, kontrola plateb
+Záloha
+Všechny peněženky v jednom šifrovaném souboru
+Připojené weby
+Peníze
+Měna
+Sítě
+Aplikace
+Vzhled
+Ikona, motiv, barvy, pohyb
+Widgety
+Zůstatek, karta, cíl a ceny na ploše
+Jazyk
+Jako telefon: 
+Oznámení
+Peníze, cíle, novinky, ceny
+Skrýt spam
+Neznámé tokeny a prázdné převody v historii
+Skrýt malé zůstatky
+Aktiva pod 1 $
+O aplikaci a aktualizace
+Vyšla verze {0}, máš {1}
+Verze {0}
+Motiv
+Systém
+Světlý
+Tmavý
+Barvy
+Dub
+Švestka
+Moře
+Jeřáb
+Inkoust
+Z tapety
+Pohyb
+Vibrace
+Ikona aplikace
+Změní se, jakmile přejdeš na plochu. Pokud odtud ikona zmizí, přetáhni ji zpět ze seznamu aplikací.
+Hned
+Po minutě
+Po 5 minutách
+Po hodině
+Změnit PIN
+Současný PIN
+Pro otevření a potvrzení
+Nejdřív přidej otisk nebo obličej v nastavení telefonu
+Automatický zámek
+Potvrzovat každou platbu
+PIN nebo biometrie před odesláním
+Vypnout potvrzování
+Zakázat snímky obrazovky
+Fráze a klíče jsou vždy chráněné
+Zamknout teď
+Smazat vše v tomto telefonu
+Kdy žádat PIN po opuštění aplikace
+Smazat všechny peněženky
+Smazat
+Ponechat
+Smazat všechny peněženky?
+Klíče z tohoto telefonu zmizí. Peníze vrátí jen fráze nebo soubor zálohy.
+\n\nFráze není uložena: 
+Záloha uložena
+Uložit soubor
+Vytvořit zálohu
+Soubor obsahuje všechny peněženky a kontakty. Měj ho na Google Disku nebo v počítači: bez hesla nic neotevře.
+Heslo
+Aspoň 10 znaků
+Heslo znovu
+Hesla se liší.
+Zapomenuté heslo nelze obnovit. Fráze na papíře je stále nejjistější.
+Vlastní uzel
+Na zkoušení
+Testovací síť Sepolia
+Mince zdarma bez hodnoty
+Vlastní uzly
+Výchozí
+Uzel {0}
+Adresa RPC
+Uzel neodpověděl. Je potřeba adresa https.
+Tento uzel patří do jiné sítě.
+Použít výchozí
+Žádná upozornění
+Otevři minci na kartě Trh a klepni na zvonek.
+Odpojit {0}
+Žádná připojení
+Tady budou weby, které vidí tvou adresu.
+Odpojení adresu skryje, ale neodvolá povolení k tokenům. Ta zkontroluj na revoke.cash.
+Otevřít
+O Skhovoku
+Aby se aktualizace instalovaly samy, jednou to Skhovoku povol.
+Povolit
+Aktualizovat automaticky
+Nová verze se nainstaluje, když je aplikace zavřená
+Zkontrolovat teď
+Máš nejnovější verzi
+Vyšla aktualizace
+Hlášení chyb
+Pokud se aplikace sama zavřela
+Skhovok nemá účty ani sledování. O nové verzi se dozví z jednoho souboru a nic o tobě neprozradí. Uzly blockchainu a služby níže vidí tvou adresu a IP, když se aplikace ptá na zůstatek.
+Odkud jsou data
+Ceny a grafy
+Trh a loga
+Uzly blockchainu
+Historie sítí Ethereum
+Spojení s weby
+Vklady
+Kód zatím neprošel nezávislým auditem. Začni s malými částkami.
+Licence
+Jen technické řádky: kdy a kde se aplikace zavřela. Žádné adresy, částky, fráze ani klíče. Celou zprávu můžeš odeslat jen ty.
+Fráze uložena
+Fráze zatím neuložena
+Jen prohlížení
+Vytvořit novou
+S vlastní obnovovací frází
+Fráze, klíč, adresa nebo soubor zálohy
+Používat tuto peněženku
+Znak
+Znak {0}
+Adresy
+Tajemství
+Uloženo
+Zapiš si ji teď
+Adresa Solana
+Cesta {0}
+Odebrat z tohoto telefonu
+Peněženky odvozují adresu Solana různě. Pokud je po přenosu zůstatek prázdný, zvol druhou cestu.
+Phantom, Solflare a další
+Odebrat {0}
+Odebrat
+Odebrat {0}?
+Adresa jen zmizí ze seznamu.
+Peníze zůstávají v blockchainu. Peněženku vrátí jen fráze nebo klíč.
+Fráze této peněženky není uložena. Když ji odebereš, peníze jsou navždy pryč.
+Seznam aktiv
+Přidat token
+Token nebo síť
+Přidat jiný token
+Bitcoin nemá tokeny
+Vyber peněženku s jinou sítí.
+Název nebo adresa kontraktu
+Vložit adresu
+Hledej podle názvu nebo vlož adresu kontraktu z oficiálního webu projektu. Padělky mohou mít stejný název.
+Nenalezeno
+Zkontroluj síť a adresu.
+{0} přidán
+ · neověřeno
+Už je v seznamu
+Přidat kontakt
+Zatím žádné kontakty
+Ulož adresu pod jménem, ať ji nemusíš pokaždé kontrolovat.
+Nový kontakt
+Kontakt
+Adresa je chybná.
+{0}: uloženo
+Smazat kontakt
+Podpořit vývojáře
+Skhovok je zdarma a bez reklam
+Díky, že jsi tady
+Skhovok je zdarma, bez reklam a vlastních poplatků. Pokud ti pomohl, můžeš poděkovat libovolnou částkou.
+Kolik
+Čím
+V této peněžence není mince v takové hodnotě. Zvol méně nebo zkopíruj adresu níže.
+Nebo zkopíruj adresu
+{0} a kompatibilní sítě
+Je to dobrovolné a v aplikaci nic nemění. Převod nelze vrátit.
+Jako telefon
+Částky jsou teď skryté v celé aplikaci
+Plocha je vidět bez PINu
+Podrž prázdné místo na ploše, vyber Widgety a najdi Skhovok.
+Telefon odmítl. Podrž prázdné místo na ploše a vyber Widgety.
+Velikost widgetu změníš podržením a tažením okraje.
+Prodat
+Adresa se zkopíruje sama. Na webu ji jen vlož.
+Zatím není co prodat
+Tady se objeví mince z tvé peněženky.
+Tady není co koupit
+Pro sítě této peněženky není nic v prodeji.
+Pro pozdější odeslání {0} potřebuješ trochu {1} v síti {2}. Raději ho kup první.
+Vybrat 
+V EU se {0} kartou obvykle neprodává. Pokud ho web nemá, kup USDC a směň je.
+Poslání USDC k prodeji vyžaduje trochu ETH na poplatek. Nejdřív ho získej tady, pak prodej zbytek.
+Peníze přijdou na kartu v $ nebo €. Poprvé Mercuryo požádá o ověření totožnosti.
+Plať kartou v $ nebo €, nebo přes Google Pay. Hřivnovou kartu ukrajinská banka nejspíš odmítne.
+Nejdřív ulož frázi
+Když telefon ztratíš, peníze vrátí jen tato slova. Zapsat je trvá minutu.
+Přesto dobít
+Na webu klepni na „Prodat“
+Na webu změň minci
+změnit na
+ s označením {0}
+Mercuryo se otevře na nákupu. Nahoře přepni na „Prodat“.
+Nahoře přepni na „Prodat“. Pak klepni na BTC a vyber {0}.
+Mercuryo se vždy otevře s BTC. Klepni na BTC a vyber {0}. Adresa se nehodí pro jinou minci.
+Pro prodej všeho vlož částku {0}. Zkopíruje se sama.
+Zatím nemáš {0} v síti {1}. Bez toho nelze {2} poslat.
+Rozumím, otevřít
+Další 
+Další mince
+Potřebuješ jinou? Najdi ji na Trhu, i tam je „Koupit“.
+Na Trh
+Koupit jinou minci
+Už v peněžence
+Čekám na {0}
+Jakmile Mercuryo mince pošle, objeví se tady.
+Zkopírovat adresu znovu
+Otevřít Mercuryo znovu
+Dalo Mercuryo adresu?
+Zkopíruj ji na webu a pošli odsud přesně zobrazenou částku.
+Kopírovat celou částku
+Tam: „Prodat“, mince 
+Síť na webu musí být {0}, jinak se mince ztratí.
+Směna tu není dostupná
+Tato peněženka je jen pro prohlížení.
+Směna funguje v síti Ethereum a kompatibilních. Vyber peněženku s takovou adresou.
+Máš 
+Částka {0}
+Dostaneš
+Prohodit
+Kurz
+Cesta
+Povolená odchylka
+Změnit
+Ztráta na kurzu a poplatcích
+Zadej částku
+Málo {0}
+Zkontrolovat směnu
+Cesty hledá LI.FI. Jeho poplatek je už v částce, Skhovok nic nepřidává.
+Když se cena pohne víc, směna selže a poplatek sítě propadne.
+Vyber token
+Název, symbol nebo adresa kontraktu
+Token nenalezen
+Zkontroluj síť nebo vlož adresu kontraktu.
+vše
+Dostaneš nejméně
+Ztratíš asi {0} hodnoty. Zkus menší částku nebo jiný pár.
+Nejdřív kontrakt dostane povolení přesně na tuto částku, pak akce proběhne. Poplatek sítě se platí dvakrát.
+Krok 1 ze 2: čekám na povolení…
+Krok 2 ze 2: odesílám…
+Podrž pro potvrzení
+cena se zhoršila, obnov směnu
+Je potřeba adresa Ethereum
+Vklady fungují v síti Ethereum a kompatibilních.
+Sazby se nenačetly. Zkontroluj internet a otevři stránku znovu.
+Teď pracuje
+Staking
+Vklady v dolarových mincích
+Sazby se mění a nejsou zaručené. Peníze jsou v kontraktech Lido a Aave: když je někdo napadne, mohou se ztratit.
+ročně
+Staking ETH
+Vklad {0}
+Otevřít Lido
+Vybrat
+za rok při současné sazbě
+Už pracuje: {0} {1}
+Výběr stETH trvá jeden až několik dní. Nejsnazší je směnit stETH za ETH na kartě Směna, hned. Nebo podej žádost na webu Lido.
+Částka, {0}
+K dispozici jen {0}
+K dispozici {0}
+Za měsíc
+Za rok
+Jak to funguje
+Tvé ETH pomáhá potvrzovat bloky Etherea. Na oplátku dostáváš stETH, kterého každý den trochu přibude.
+Jiní si mince půjčují proti zástavě a platí úroky. Vybrat můžeš kdykoli, dokud jsou v poolu volné peníze.
+Zkontroluj vklad
+Zkontroluj výběr
+Zastaralá
+Nová
+Aktuální
+Stahuji: {0} %
+Instaluji. Skhovok se zavře, pak ho znovu otevři.
+Aktualizovat
+Poprvé telefon požádá o povolení instalací ze Skhovoku. Peněženky a nastavení zůstanou.
+Telefon nedovoluje Skhovoku zobrazovat oznámení.
+Příchozí peníze, platby a směny
+Když je celá částka pohromadě
+Když vyjde nová verze
+Ceny mincí
+Nic nesleduji
+Sleduji: {0}
+Aplikace kontroluje zhruba každých 15 minut. Když telefon šetří baterii, oznámení může přijít později.
+Otevři Skhovok a vytvoř peněženku
+K 
+Ukázat částku
+Skrýt částku
+Zůstatek zatím neznámý
+Částka je skrytá
+Zjišťuji zůstatek
+Klepni na oko pro zobrazení
+Síť {0}. Klepni pro změnu
+QR kód karty, síť {0}
+Klepni a nastav cíl
+Splněno!
+Našetřeno {0}
+Obnovit ceny
+Načítám ceny
+Limetka
+Máta
+Noc
+Třešeň
+Nebe
+Tvary
+Slunce
+Hladké
+Vlajka
+Telefon
+Počítač
+Cesta
+Domov
+Dárek
+Studium
+Sen
+Mech
+Mléko
+Růžová
+Sklo
+Úsvit
+Výkres
+Součet, denní změna a tlačítka
+QR kód, aby ti ostatní mohli poslat peníze
+Cíl
+Kolik už je našetřeno
+Tvé a uložené mince
+Součet peněženky, denní změna a tlačítka: poslat, přijmout, skenovat
+Kolik je našetřeno na nejbližší cíl
+slovo|slova|slov
+peněženka|peněženky|peněženek
+mince|mince|mincí
+adresa|adresy|adres
+síť|sítě|sítí
+bil.
+mld.
+mil.
+~{0} s
+~{0} h
+{0} s
+5 l.
+Skhovok nemá účty ani sledování. Uzly blockchainu a služby níže vidí tvou adresu a IP, když se aplikace ptá na zůstatek.
+Zásady ochrany soukromí
+Síťový poplatek několikanásobně vzrostl, proto nebylo nic podepsáno. Zkus to znovu.
+Tento token není na žádném ověřeném seznamu. Padělku lze dát jakýkoli známý název.
+Skhovok nedokázal ověřit, co tato operace udělá. Schval ji, jen když webu plně důvěřuješ.
+Co se změní
+Nic neodejde a nic nepřijde.
+Poté bude kontrakt {0} moci odebírat tvé {1}.
+Dáváš a nic za to nedostaneš. Pokud to nebyl záměr, odmítni.
+Směnit za {0}
+Směna za {0} v síti {1} ještě probíhá.
+Zobrazit
+Bez {1} nelze {0} v síti {2} poslat ani směnit. Dobíjet není třeba: stačí trochu toho, co už máš.
+Chybí mince na poplatek
+Mince na poplatky
+I když na poplatek nic není
+Zde nedostupné
+Zapni potřebnou síť v nastavení.
+{0} už je v peněžence
+Směna se nezdařila. Mince se vracejí na tvou adresu.
+Směna neproběhla a všechny mince ti zůstaly. Můžeš to zkusit znovu.
+Teď můžeš v síti {0} posílat i směňovat.
+Obvykle pár minut. Stránku můžeš zavřít, směna se dokončí sama.
+Obvykle do minuty. Když to nevyjde, mince ti zůstanou.
+Není co směnit za {0}
+TRON bere poplatky jen v TRX, takže si tokeny TRON samy nepomohou. Pomůže mince z jiné sítě nebo trochu TRX.
+Je potřeba jakákoli jiná směnitelná mince aspoň za pár dolarů.
+Koupit kartou
+{0} odejde ze sítě {1}, kde máš čím zaplatit poplatek. Když se směna nezdaří, mince se vrátí na tvou adresu.
+Tato směna {0} nepotřebuje: poplatek se strhne z {1}. Ostatních mincí se nedotkne.
+Co dát
+Cena je teď nevýhodná. Zkus jinou částku, jinou minci nebo o něco později.
+Tato mince teď vyžaduje aspoň {0} dolarů. Zvol větší částku nebo jinou minci.
+Na poplatek ti chybí {0}. Směň trochu toho, co máš, a vrátíš se k této platbě.
+Pro jinou peněženku nebo burzu
+Kód jen s adresou
+Tento kód otevře fotoaparát každého telefonu: rovnou ve Skhovok, nebo na stránce, kde se dá stáhnout.
+Ne
+Povolit webu kameru?
+{0} chce použít kameru. Obvykle je to potřeba k ověření totožnosti.
+Minimalizovat
+Kopírovat odkaz
+Otevřít v jiném prohlížeči
+Stránka se neotevřela
+Zkontroluj internet a zkus to znovu.
+Zpět na stránku
+Zavřít stránku
+Pokud na stránce není Google Pay, otevři ji v jiném prohlížeči: tlačítko je v nabídce se třemi tečkami.
+Namiř kameru na QR kód
+Galerie
+Svítilna
+Schránka je prázdná.
+Přehled
+Měsíc
+Celá doba
+Tato peněženka
+Všechny peněženky
+V této době nebyly žádné operace
+Zvol delší období.
+Zatím není co počítat
+Výdaje, poplatky a oblíbená mince se tu objeví po první operaci.
+Síťové poplatky
+Největší nákup
+Kartou nebo směnou
+Poplatky podle sítí
+Služba s cenami neodpověděla, některé částky mohou chybět.
+Operace bez známé ceny: {0}. V součtech nejsou.
+Historie ještě není načtená: {0}. Otevři tu peněženku na minutu a započítá se také.
+Částky používají ceny ze dne operace a dnešní kurz měn. Převody mezi vlastními peněženkami a směny nejsou výdaje. Nákupy kartou se ukládají od verze 1.21.
+Utraceno
+Převody {0}, poplatky {1}
+Výdaje v čase. Nejvíc: {0}
+Oblíbená mince
+Nejvíc bylo v peněžence
+Zůstatek toho dne
+Graf zůstatku
+Komu posíláš nejčastěji
+naposledy {0}
+Můj přehled
+Posledních 30 dní
+Posledních 12 měsíců
+Posláno stejnému člověku
+operace|operace|operací
+krát|krát|krát
+Trezor je otevřený
+{0} můžeš znovu utratit.
+{0} je v trezoru, proto se operace zastavila.
+Požádat o peníze
+Kód nebo odkaz s hotovou částkou
+Cíle a trezor
+V trezoru jsou peníze
+Uložit do trezoru
+Trezor
+V trezoru
+Otevře se {0}
+Co odložit?
+Vyber částku a dobu. Do té doby ji Skhovok nedovolí poslat, směnit ani dát webu.
+Otevřeno. Tyto peníze můžeš znovu utratit.
+Otevře se dříve: {0}
+Zbývá: {0}
+Odebrat ze seznamu
+Otevřít dříve
+Trezor funguje jen ve Skhovok na tomto telefonu. Kdo zná tajnou frázi, může peníze vzít přes jinou peněženku. Když Skhovok smažeš, trezor zmizí a peníze zůstanou pod frází.
+Peníze se uvolní za den: {0}. Je to čas rozmyslet si to nebo si všimnout, že tě popohánějí podvodníci.
+Otevřít za den
+Nechat zavřené
+Trochu {0} zůstává mimo trezor na poplatky.
+Na jak dlouho
+Den
+Týden
+Otevře se
+Dřív se k penězům nedostaneš.
+Budeš-li peníze potřebovat dřív, trezor se otevře den po žádosti.
+Zavřít trezor
+Dalších {0} v trezoru
+Žádají tě o
+Kdo žádá
+tak je žádost podepsaná
+Plať jen tehdy, když ses na penězích sám domluvil. V žádosti může být jakékoli jméno.
+Tato peněženka je jen k prohlížení. Vyber jinou a otevři žádost znovu.
+Tato peněženka nepracuje se sítí {0}. Vyber jinou a otevři žádost znovu.
+Síť {0} je v nastavení vypnutá.
+Otevřít „Sítě“
+Chybí {0} {1}. Volných máš {2}.
+O co požádat
+Pošli mi {0} (síť {1}) ve Skhovok. Vše je už vyplněné:
+QR kód s žádostí o {0}
+Kamarád naskenuje kód fotoaparátem nebo otevře odkaz. Ve Skhovok už je mince, částka i tvoje adresa, zbývá potvrdit. Bez Skhovok se otevře stránka ke stažení.
+Změnit částku
+Požádat o částku
+Kamarád má vše vyplněné
+O kolik požádat
+Kamarád pošle přesně tolik {0}. Hodnota se může trochu změnit.
+Ukázat kód
+den|dny|dní
+hodina|hodiny|hodin
+minuta|minuty|minut
+Aktualizuj Skhovok
+Nové verze a varování od vývojáře
+Novinky Skhovok
+Varování od vývojáře
+Novou žádost lze podat týden po předchozí.
+Schváleno
+Počítat tento telefon
+Kód zařízení
+Například: našel jsem chybu, pomohl s překladem, řekl o Skhovok ostatním
+Dočasně nedostupné
+Tentokrát ne
+Jednou denně: verze a jazyk. Bez adres, částek a kódu
+Odměna
+Odeslat žádost
+Odesláno na tvou adresu
+Díky, že Skhovok pomáháš.
+Vývojář sám rozhoduje, komu a kolik dá, takže odměna není zaručená. Uvidí tento text, kód zařízení {0} a tvou adresu v síti {1}, a z adresy je vidět zůstatek.
+Vývojář to pro tvůj telefon zavřel. Své peníze můžeš poslat kdykoli.
+Vývojář to dočasně vypnul, protože něco opravuje. Peníze jsou v bezpečí a posílání funguje.
+Vývojář ji čte osobně. Odpověď přijde sem a jako oznámení.
+Vývojář pošle peníze osobně, může to trvat pár dní.
+Žádost odeslána
+Dnes je hodně žádostí. Zkus to zítra.
+Tato verze je zastaralá. Aktualizuj Skhovok na {0} a vše bude fungovat. Posílání a příjem fungují i teď.
+Za co odměna
+Kam přijmout
+Potřebuješ peněženku s adresou Ethereum nebo Solana.
+Za odměnu nikdy nemusíš platit ani říkat frázi. Kdo to chce, je podvodník.
+Tvá poslední žádost ještě čeká na odpověď.
+Za pomoc Skhovok, rozhoduje vývojář
+Skhovok nemá účty. Vývojář vidí jen součty: kolik telefonů, jaké verze, jazyky a země. Když aplikace spadne, odešle se jen místo v kódu. Uzly blockchainů a služby níže vidí tvou adresu a IP, když se aplikace ptá na zůstatek.
+Z jiné peněženky nebo burzy
+Klepnutím otevřeš Skhovok
+Na tvou žádost přišla odpověď
+Odměna schválena
+Odměna odeslána
+Otázka od vývojáře
+Vývojář odpověděl
+Mince a NFT jsou teď tady: přejeď zleva doprava
+Díky za odpověď
+Tvoje odpověď
+Anketa už skončila.
+Napsat vývojáři
+Tohle vypadá jako fráze nebo klíč. Neukazuj je nikomu, ani vývojáři.
+Dnes už máš tři zprávy. Pokračujme zítra.
+Dnes už je zpráv hodně. Zkus to zítra.
+Zprávy se teď nepřijímají.
+Tvoje zpráva
+Vývojář uvidí text, kód zařízení {0}, verzi a jazyk Skhovok. Odpověď přijde sem a jako oznámení.
+Odpověď vývojáře
+Hlásit chyby
+Jen verze, Android a místo v kódu
+Je tu odpověď
+Otázka, nápad nebo chyba
+Služba, která bere poplatek v {0}, teď neodpovídá. Peníze jsou v bezpečí, zkus to o něco později.
+Předchozí operace je ještě na cestě. Počkej na ni a zkus to znovu.
+Poplatek sítě {0} je větší než tato částka. Pošli víc.
+Zprávy
+Zatím klid
+Tady se objeví zprávy od Skhovoku: aktualizace, tipy a varování.
+Poplatek ≈ {0} bere síť, ne my
+Dorazí ≈ {0}
+Na poplatek nemáš {0}, proto se vezme z tvých {1}. Síti {2} zaplatí služba Pimlico. Skhovok si nebere nic.
+První taková platba jednou nastaví tvou adresu v této síti. Klíč i peníze zůstávají u tebe.
+Tento poplatek bere síť {0}. Skhovok si nebere nic.
+Příjemce dostane
+Z částky
+Navíc
+Odejde z peněženky
+Smění se
+zbytek zůstane na poplatek
+Tohle NFT už někdo koupil nebo ho stáhli z prodeje. Vyber jiné.
+OpenSea na tuto adresu NFT neprodává. Peníze jsou v bezpečí.
+Skhovok nemohl tento nákup ověřit, a proto ho nepodepsal. Peníze jsou v bezpečí.
+NFT koupeno
+Najít kolekci
+Kolekce
+Takové kolekce teď nejsou.
+Ceny k {0}, {1}. Data OpenSea
+Data OpenSea
+od {0}
+Kolekce
+Nejnižší cena
+Prodáno za 24 h
+Vlastníci
+Teď v prodeji
+Teď se nic neprodává
+Podívej se sem později.
+Koupit NFT
+Tato peněženka je jen pro prohlížení a nemůže nakupovat.
+Potřebuješ asi {0} v síti {1} v jedné minci: {2}.
+Málo peněz
+Poplatek OpenSea je už v ceně
+Ukázat jiné
+Podrž pro nákup
+Cena se trochu změnila. Zkontroluj novou částku a podrž tlačítko znovu.
+Najít autora
+Obrázky se nenačetly
+Dražší
+Autoři
+Zkus jiný název.
+Otevřít na celou obrazovku
+Autor
+Obrázek byl schválen
+Tvůj obrázek si někdo koupil
+Obrázek nebyl přijat
+„{0}“ můžeš nabídnout k prodeji.
+NFT vytvořeno
+Nabídni vlastní obrázek
+Moje obrázky
+Schváleno, můžeš prodávat
+Urči cenu a peníze přijdou tobě
+Od lidí se Skhovokem
+Tohle je tvůj obrázek.
+Celá částka jde autorovi
+Kontroluje se
+Nepřijato
+Zbývá poslední krok
+V prodeji
+Prodáno
+Staženo z prodeje
+Dnes jsi poslal už hodně obrázků. Zkus to zítra.
+Dnes je obrázků už moc. Zkus to zítra.
+Cena musí být od 0,10 $ do 100 000 $.
+Tento obrázek se nehodí. Vyber jiný.
+Něco se změnilo. Obnov stránku a zkus to znovu.
+Síť tvůj obrázek ještě nevidí. Zkus to za minutu.
+Zkontroluj název a jméno: bez odkazů a dlouhých kódů.
+Nový obrázek
+Prodej vlastní obrázek
+Nakreslil nebo vyfotil jsi ho sám? Pošli ho, urči cenu a po kontrole si ho lidé budou moct koupit ve Skhovoku. Peníze přijdou rovnou do tvé peněženky.
+V telefonu není galerie.
+Poslat ke kontrole
+Odesláno. Odpověď přijde jako oznámení.
+Vybraný obrázek
+Vybrat obrázek
+Název
+Autor: jméno, které uvidí všichni
+Cena v dolarech
+Kupující zaplatí v USDT nebo USDC. Všechno je tvoje, Skhovok si nic nebere.
+Posílej jen to, co jsi vytvořil sám. Cizí díla, intimní obrázky a násilí neprojdou. Po schválení zůstane obrázek v síti navždy a nikdo ho nemůže smazat.
+Vývojář se dívá na každý obrázek sám. Až odpoví, přijde ti oznámení.
+Vývojář tento obrázek na trh nepustil.
+Peníze přišly do tvé peněženky. Podívej se do historie.
+Obrázek vidí na trhu všichni. Až ho někdo koupí, přijde ti do peněženky {0}.
+Stáhnout z prodeje
+Obrázek už je v síti. Zbývá ho nabídnout k prodeji.
+Schváleno! Teď se obrázek stane NFT v tvé peněžence a půjde koupit.
+Nabídnout k prodeji
+Otevři peněženku, ze které jsi obrázek vytvořil.
+K zápisu obrázku do sítě je potřeba trochu USDT, USDC nebo ETH v jedné ze sítí: Base, Arbitrum, Optimism nebo Ethereum.
+Krok 1 ze 3: zapisuji obrázek do sítě…
+Krok 2 ze 3: povoluji prodej…
+Krok 3 ze 3: dávám na trh…
+Podrž pro stažení
+Podrž pro prodej
+Obrázek je na trhu
+Síť bere poplatek dvakrát: za zápis obrázku a za povolení prodeje. Druhý je mnohem menší.
+Úspory
+Pracuje {0}
+Peníze pracují
+Až {0} ročně, sazba se mění
+Mince, které nesou úroky
+Odlož částku na čas
+Zamčeno: {0}
+Archiv
+Archiv je prázdný
+Sem se dostanou splněné cíle, otevřené trezory a vybrané vklady.
+Splněné cíle
+Otevřené trezory
+Otevřeno {0}
+Vybrané vklady
+Tolik už máš. Zadej vyšší částku
+{0} autorovi, {1} Skhovoku
+Kupující zaplatí v USDT nebo USDC. Skhovok si bere {0} z ceny.
+Dostaneš {0}. Zbytek, {1}, je poplatek Skhovoku.
+Skhovok je zdarma a bez reklam. Žije z {0} z výměn a {1} z obrázků prodaných tady. Jestli chceš, poděkuj libovolnou částkou.
+Trasy hledá LI.FI. Jeho poplatek i poplatek Skhovoku jsou už započtené v tom, co dostaneš.
+Poplatek Skhovoku, {0}
+PIN, záloha, weby
+Měna, kontakty, sítě
+Ikona, motiv, jazyk
+Peníze, cíle, ceny
+Napsat
+Otázka nebo chyba
+Za pomoc Skhovoku
+O Skhovoku, verze {0}
+Poděkovat
+Kopírovat adresu
+Moje poděkování
+Máš {0}
+Co je nového
+Oprávnění
+Oznámení, fotoaparát a další v nastavení telefonu
+Krok {0} z {1}
+Fotoaparát
+Řeknu ti, když přijdou peníze, dokončí se převod nebo vyjde aktualizace.
+Ke skenování QR kódů. Fotoaparát se nikdy nezapne sám.
+Aby se nové verze instalovaly přímo ze Skhovoku. Telefon otevře své nastavení: zapni tam přepínač a vrať se sem.
+Prázdné: {0}

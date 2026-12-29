@@ -1,0 +1,1188 @@
+{0} menunggu
+Buka Skhovok untuk melihat permintaan
+Pakai PIN
+Pembuat Skhovok
+Pembaruan tidak lolos pemeriksaan, jadi tidak dipasang.
+Unduhan gagal. Periksa internet dan coba lagi.
+Skhovok sudah diperbarui
+Sekarang versimu {0}. Ketuk untuk membuka.
+Versi {0} siap
+Versimu {0}. Ketuk untuk memasang.
+Ruang di ponsel tidak cukup.
+Ponsel tidak menerima pembaruan. Coba lagi.
+{0}: target tercapai
+Harga di atas {0}
+Harga di bawah {0}
+Diterima {0}
+Diterima {0} {1}
+Terkirim 
+Penukaran selesai
+Ke {0}. Struk siap
+Struk siap
+Transaksi gagal
+{0} tetap milikmu. Jaringan mungkin mengambil biaya.
+Target tercapai: {0}
+Selamat!
+Seluruh jumlah terkumpul: {0}
+Versi {0} sudah keluar
+Versimu {0}. Ketuk untuk memperbarui.
+Uang masuk dan keluar
+Pembaruan
+Target
+Harga
+Permintaan situs
+Disalin
+Tidak ada browser untuk membuka halaman
+~{0} mnt
+Hari ini
+Kemarin
+{0} kurang untuk biaya jaringan {1}. Isi {0} dan coba lagi.
+Saldo tidak cukup untuk jumlah dan biaya.
+Kontrak akan menolak ini
+Terlalu sedikit. Minimum jaringan ini {0}.
+Sisakan minimal {0} di akun atau kirim semuanya.
+Token ini tidak bisa dikirim ke alamat itu.
+Jaringan tidak menerima ini
+Belum ada rute untuk pasangan dan jumlah ini. Ubah jumlah atau token.
+Layanan sibuk. Coba sebentar lagi.
+Layanan membalas dengan galat {0}. Coba lagi.
+Jawaban layanan tidak lolos pemeriksaan keamanan, jadi dihentikan.
+Tidak ada koneksi. Periksa internet dan coba lagi.
+Ada yang salah. Coba lagi.
+Ethereum dan yang kompatibel
+Selesai: {0} {1} dikonfirmasi
+Transaksi {0} gagal
+Tutup
+Kembali
+Memuat
+Hapus
+Belum ada yang menukar USDC ke koin ini. Coba nanti.
+Beli 
+Beli USDC
+Beli ETH
+Tukar ke 
+Beli USDC lagi
+Mengambil harga…
+Seharga 
+Mencari rute…
+Biaya penukaran 
+kurang dari satu sen
+. Biaya kartu Mercuryo terpisah.
+Koin ini tidak bisa dibeli lewat USDC.
+Coba lagi
+USDC dengan kartu
+Kamu punya 
+Di Base, dibeli di Mercuryo
+Sedikit ETH untuk biaya
+Sudah ada
+Aplikasi mengambilnya dari USDC
+Tiba di 
+Penukaran ini rugi banyak. Coba jumlah lebih besar atau koin lain.
+Untuk mengirim atau menjual {0} nanti, kamu perlu sedikit {1} di {2}.
+Tukar {0} yang kamu punya
+Tanpa kartu, 
+Selesai
+Sekarang
+Nanti
+Dompetku
+Kartuku
+Kode QR saya
+Pengaturan kartu
+Bagikan
+Salin
+Satu alamat untuk jaringan: {0}. 
+Hanya untuk jaringan {0}. 
+Saldo disembunyikan: teman di Skhovok tidak akan melihatnya. Alamat saja tidak bisa mengambil apa pun.
+Yang memindai kartu melihat saldo alamat, tetapi tidak bisa mengambil apa pun.
+Kode QR {0}
+ dan lainnya
+Nama di kartu
+Terlihat oleh orang yang kamu tunjukkan kartunya
+Tampilkan saldo
+Yang memindai kartu di Skhovok tidak akan melihatnya. Di blockchain alamat bersifat publik, dan gambar yang sudah dikirim tidak berubah.
+Terlihat oleh siapa pun yang memindai kartu
+Warna
+Latar
+Alamat {0} terverifikasi
+WalletConnect tidak bisa memverifikasi alamat. Pastikan kamu sendiri yang membuka {0}.
+Permintaan bukan dari {0}, meski situs bilang begitu. Sepertinya palsu.
+Alamat tidak cocok
+Situs ini dilaporkan sebagai penipuan. Tolak permintaannya.
+Situs penipuan
+Menunggu situs…
+Tidak terhubung
+Kode kedaluwarsa atau sudah dipakai. Muat ulang situs dan pindai yang baru.
+Situs memakai WalletConnect versi 1 yang sudah tidak berfungsi.
+WalletConnect menolak koneksi. Periksa tanggal dan jam ponsel.
+Tidak terhubung ke WalletConnect atau situs. Periksa internet dan coba lagi.
+Mengerti
+Hubungkan dompet?
+Situs perlu jaringan yang tidak ada di Skhovok atau dimatikan. Lihat Pengaturan → Jaringan.
+Perlu dompet dengan alamat Ethereum yang bisa menandatangani.
+Dompet
+Jaringan: 
+Situs akan melihat alamat, saldo, dan riwayat. Tidak bisa memakai uang tanpa persetujuanmu.
+Tolak
+Yakin hubungkan
+Hubungkan meski berisiko
+Hubungkan
+Hubungkan situs
+Di situs tekan Connect wallet, pilih WalletConnect, lalu pindai kodenya.
+Pindai kode
+Atau tempel tautan wc:
+Ini bukan tautan WalletConnect.
+Tempel
+Tanda tangani pesan?
+Beri izin?
+Kirim?
+Setujui transaksi?
+Teks ini tidak terbaca. Tanda tangani hanya jika kamu percaya penuh pada situs.
+Tanda tangan ini bisa membuat situs mengambil tokenmu tanpa transaksi lain. Periksa siapa menerima berapa.
+tanpa batas
+Izin pemakaian
+Kepada siapa
+Kontrak bisa mengambil semua {0} milikmu kapan saja, termasuk yang akan datang. Setujui hanya di situs tepercaya.
+Kontrak {0} akan mengatur semua NFT-mu di koleksi ini. NFT sering dicuri dengan cara ini.
+Kamu mengirim
+Ke
+Dikirim bersama panggilan
+Kontrak
+Jaringan uji
+Jaringan
+Tahan
+Tanda tangani
+Lebih sedikit
+Tampilkan semua
+{0} dari {1} dimasukkan
+Sidik jari atau wajah
+Hapus
+Terlalu banyak percobaan. Tunggu 
+{0} mnt
+Biometrik ponsel berubah. Masukkan PIN lalu aktifkan lagi di pengaturan.
+PIN salah. 
+Sisa percobaan: {0}
+Selamat datang kembali
+Masukkan PIN untuk membuka dompet
+Pastikan ini kamu
+Skhovok
+Koin jatuh ke tempat simpanan
+Kriptomu.\nKuncimu.
+Kunci dibuat dan tetap hanya di ponsel ini. Tanpa pendaftaran.
+Buat dompet
+Aku sudah punya
+PIN baru
+Pilih PIN
+6 angka. Membuka aplikasi dan mengonfirmasi pembayaran.
+PIN ini mudah ditebak. Pilih yang lain.
+Ulangi PIN
+PIN berbeda. Mulai lagi.
+Buka dengan sidik jari atau wajah?
+Lebih cepat. PIN tetap berfungsi.
+Aktifkan
+Jangan sekarang
+Aktifkan biometrik
+Utama
+Dompet {0}
+Dompet baru
+Buat
+Nama
+Panjang frasa pemulihan
+12 kata
+24 kata
+Berikutnya kamu melihat kata yang membuka dompet ini di ponsel mana pun. Siapkan kertas dan pena.
+Satu dompet punya alamat Bitcoin, Ethereum dan jaringan kompatibel, Solana, serta TRON.
+File tidak bisa dibaca.
+“{0}” bukan kata BIP-39. Periksa ejaannya.
+Baru {0}. Frasa berisi 12, 15, 18, 21, atau 24.
+Checksum tidak cocok. Periksa urutan kata.
+Ini tidak seperti alamat {0}.
+Sudah ditambahkan: {0}.
+Dompet dipulihkan
+Dompet ditambahkan
+Memantau alamat
+Kata sandi tidak cocok dengan file ini.
+File tidak berisi dompet.
+Dipulihkan: {0}
+Ini bukan cadangan Skhovok.
+Kunci ini tidak berfungsi. Pastikan disalin seluruhnya.
+Tambah yang ada
+Pantau
+Tambah
+Pulihkan
+Frasa
+Kunci
+Alamat
+File
+Kata dipisah spasi
+Masukkan frasa hanya di sini. Tidak ada layanan bantuan yang akan memintanya.
+Kunci pribadi
+Format WIF, diawali K atau L
+String base58
+64 karakter heksadesimal
+Kamu melihat saldo dan riwayat, tetapi tidak bisa mengirim.
+Pilih file cadangan
+File dipilih
+Biasanya bernama skhovok-backup.json
+Tidak ada aplikasi file di ponsel ini.
+Kata sandi cadangan
+Tampilkan rahasia
+Frasa pemulihan
+Sudah ditulis, uji aku
+Nanti saja
+Siapa pun yang melihat ini bisa mengambil semua uang. Tulis di kertas, jangan difoto. Tanpa catatan tidak bisa dipulihkan.
+Frasa tersimpan. Dompetmu aman.
+Pemeriksaan cepat
+Selesai
+Kata nomor {0} yang mana?
+Benar
+Salah
+Kartumu
+Kartu
+Kirim
+“{0}” punya alamat lain di kontakmu. Periksa kartu siapa ini sebelum mengirim.
+Ini alamat dompet yang sedang kamu pakai.
+Ini dompetmu “{0}”.
+Dompet ini hanya untuk dilihat dan tidak bisa mengirim.
+Saldo tidak termuat.
+{0} tidak menjawab. Mungkin masih ada lagi di sana.
+Ubah kontak
+Disimpan sebagai “{0}”
+Simpan ke kontak
+Kartu tetap bersamamu
+Salin alamat
+Bagikan kartu
+Koin di kartu
+Kartu tanpa nama
+Pemilik menyembunyikan saldo
+Jaringan ini dimatikan di pengaturan
+Memuat saldo
+Saldo tidak diketahui
+Saldo
+Dapatkan ETH dengan 0,5 USDC
+Harganya sedang buruk. Coba sebentar lagi.
+Penukaran tidak terjadi dan semua USDC masih milikmu. Kamu bisa coba lagi.
+ETH untuk biaya
+Tahan untuk menukar
+Konfirmasi penukaran
+ETH sudah di dompetmu
+Sekarang kamu bisa mengirim dan menjual USDC.
+Menunggu ETH
+Biasanya kurang dari semenit. Jika gagal dalam setengah jam, USDC tetap padamu.
+Kamu beri
+Kamu dapat sekitar
+Minimal
+Biaya jaringan
+sudah termasuk
+Ditukar oleh
+Kamu sudah punya ETH di {0}, penukaran ini tidak perlu.
+Perlu minimal 0,5 USDC di {0}.
+Penukaran ini tidak perlu ETH. Izin hanya untuk 0,5 USDC ini, sisanya tidak disentuh.
+ dari 
+Buat target
+Tercapai
+Target baru
+Menabung untuk apa?
+Beri nama dan jumlah. Skhovok menghitung yang ada dan yang kurang.
+{0}% terkumpul
+Target tercapai. Selamat!
+Jumlah disembunyikan
+Menunggu kurs
+Sisa: 
+. Tenggatnya {0}
+. Sampai {0} perlu {1} per minggu
+Beberapa target bisa menghitung uang yang sama. 
+Uang tetap di dompet dan bisa dipakai kapan saja. Jumlahnya berubah mengikuti harga koin.
+Ubah target
+Untuk apa
+Berapa, {0}
+Masukkan jumlah dalam angka
+Yang dihitung
+Seluruh dompet
+Sampai kapan
+Tanpa tenggat
+Sebulan
+3 bulan
+6 bulan
+Setahun
+Simpan
+Hapus target
+Terkirim
+Diterima
+Tukar ke {0}
+Izin kontrak
+Staking
+Simpanan
+Penarikan
+NFT terkirim
+Pembatalan
+Aksi aplikasi
+Menunggu konfirmasi
+Jangan salin alamat ini
+Gagal
+Tertunda
+Dari 
+Ke 
+Mencari transfermu
+Pertama kali butuh hingga semenit. Nanti muncul sendiri di sini.
+Layanan riwayat tidak menjawab: {0}. Bukan berarti tidak ada transfer, dan saldo tidak terpengaruh.
+Riwayat tidak lengkap: {0}. Beberapa transfer tidak terbaca.
+Belum ada riwayat
+Uang masuk, pembayaran, dan penukaran muncul di sini.
+Semua riwayat
+Riwayat
+Semua
+Masuk
+Keluar
+Penukaran
+Pasar
+Tukar
+Ganti dompet
+Pindai QR
+Pengaturan
+Tampilkan jumlah
+Sembunyikan jumlah
+Jumlah disembunyikan. Ketuk untuk melihat
+ dalam 24 jam
+Memeriksa saldo…
+Saldo tidak diketahui: tidak ada koneksi
+Total semua aset akan ada di sini
+Isi saldo
+Terima
+Hasilkan
+Terakhir kali Skhovok tertutup karena galat. Uang aman. Laporan akan membantu memperbaikinya.
+Tampilkan laporan
+Selama frasa belum ditulis, kehilangan ponsel berarti kehilangan uang.
+Simpan frasamu
+Lakukan sekarang
+Untuk mengirim atau menukar {0} kamu perlu sedikit {1} di {2}.
+Tambah 
+Hanya lihat: kunci alamat ini tidak ada di sini.
+{0} tidak menjawab. Menampilkan jumlah terakhir yang diketahui.
+Segarkan
+Aset
+koin dan NFT
+Kelola daftar
+Koin
+Lainnya
+Komposisi: 
+Dompet
+Alamat dompet
+Ke daftar dompet
+ · hanya lihat
+Alamat {0}
+Alamatku
+Kelola
+Ketuk alamat untuk menyalinnya
+{0} dan {1} lagi
+Alamat Ethereum juga berlaku di: {0}.
+Peringatan harga
+Cari koin
+Harga tidak termuat
+Mengambil harga…
+Populer
+Koinku
+Milikku dan tersimpan
+Semua koin
+dalam seminggu
+dalam 24 jam
+Terbesar
+Naik
+Turun
+Tidak ditemukan
+Coba nama atau simbol lain.
+Mencari…
+Tidak ada koin besar yang naik sekarang.
+Tidak ada koin besar yang turun sekarang.
+Harga per {0}, {1}. Data CoinGecko
+Data CoinGecko
+Hapus {0} dari tersimpan
+Simpan {0}
+dalam 24 jam
+dalam sebulan
+dalam setahun
+dalam 5 tahun
+Grafik harga, perubahan {0}
+Tidak ada grafik untuk periode ini
+Hari
+Mgg
+Bln
+Thn
+Peringatan harga
+Beli
+Harga tidak termuat
+Kamu punya
+Peringatan
+Di atas 
+Di bawah 
+Koin ini hanya bisa dipantau di sini: Skhovok belum mendukung jaringannya.
+Terendah dan tertinggi 24 jam
+Tertinggi sepanjang masa
+Kapitalisasi pasar
+No. {0} di antara koin
+Volume 24 jam
+Peringatan harga {0}
+Sekarang {0}
+Harga, {0}
+Peringatan datang satu kali
+Saat harga naik ke tingkat ini
+Saat harga turun ke tingkat ini
+Harga diperiksa kira-kira tiap 15 menit
+Lainnya
+Salin alamat kontrak
+Sembunyikan dari daftar
+Ini jaringan uji. Koinnya tidak bernilai, cocok untuk latihan.
+Belum ada NFT
+Koleksi tampil di dompet dengan alamat Ethereum.
+Saat kamu menerimanya di Ethereum atau jaringan kompatibel, akan muncul di sini.
+ID token
+Kirim NFT
+Tahan untuk mengirim
+Alamat penerima
+Bukan alamat Ethereum.
+Pindai
+Pembayaran
+Pembayaran masuk
+Dikonfirmasi jaringan
+Belum dikonfirmasi
+≈ {0} saat itu
+Tanggal
+Dari
+ID transaksi
+Dibuat di Skhovok dari data jaringan {0}. Ini bukan dokumen bank.
+Struk
+Struk tersimpan
+File tidak bisa ditulis
+Tidak bisa dibagikan
+Simpan PDF
+Tidak ada aplikasi file di ponsel ini. Pakai “Bagikan”.
+Ini tautan situs, bukan alamat dompet.
+Kode ini tidak berisi alamat dompet.
+Tidak ada kode QR di gambar ini.
+Perlu akses kamera
+Atau pilih tangkapan layar berisi kode QR dari galeri.
+Izinkan kamera
+Pilih dari galeri
+Tidak ada galeri di ponsel ini. Arahkan kamera ke kode.
+Kirim apa
+Tidak ada koin untuk alamat ini
+Alamat ini hanya menerima koin {0}.
+Belum ada yang bisa dikirim
+Isi dompet dulu.
+Nama tidak ditemukan.
+Ini alamat {0}. {1} perlu alamat {2}.
+Alamat salah. Pastikan disalin seluruhnya.
+Penerima
+Lanjut
+Alamat atau nama .eth
+Alamat {0}
+Kontak
+Dompetku
+Terbaru
+Jumlah
+Ini lebih dari yang kamu punya
+Tersedia
+Waktu
+Lebih murah
+Normal
+Lebih cepat
+Periksa
+Konfirmasi pembayaran
+Alamat ini mirip yang kamu kenal, {0}, tetapi tengahnya beda. Begitulah penipu memalsukan alamat. Bandingkan seluruhnya.
+Mungkin palsu
+Ini alamatmu sendiri.
+Alamat ini kontrak. Jika bukan bursa atau aplikasi yang dikenal, koin bisa tersangkut di sana selamanya.
+Kamu belum pernah mengirim ke sini. Transfer tidak bisa dibatalkan, jadi periksa alamatnya.
+Biaya dibayar dengan ETH dan kamu belum punya. Tukar USDC setengah dolar lalu kembali ke sini.
+Batalkan transaksi
+Percepat
+Dikonfirmasi
+Menunggu jaringan
+Ini mirip spam. Jangan buka tautan di nama token dan jangan salin alamat ini.
+Lama? Naikkan biaya atau batalkan sebelum jaringan menerimanya.
+Percepat
+Batal
+Kapan
+Biaya
+Salin ID transaksi
+Tambah ke kontak
+Kirim lagi
+Terima apa
+Koin atau jaringan
+Terima {0}
+Kirim ke sini hanya {0} di {1}. Koin dari jaringan lain bisa hilang.
+ di Skhovok
+Perlindungan
+PIN dan biometrik
+Kunci otomatis, pemeriksaan pembayaran
+Cadangan
+Semua dompet dalam satu file terenkripsi
+Situs terhubung
+Uang
+Mata uang
+Jaringan
+Aplikasi
+Tampilan
+Ikon, tema, warna, gerak
+Widget
+Saldo, kartu, target, dan harga di layar utama
+Bahasa
+Seperti ponsel: 
+Notifikasi
+Uang, target, kabar, harga
+Sembunyikan spam
+Token tak dikenal dan transfer kosong di riwayat
+Sembunyikan saldo kecil
+Aset di bawah 1 $
+Tentang dan pembaruan
+Versi {0} sudah keluar, versimu {1}
+Versi {0}
+Tema
+Sistem
+Terang
+Gelap
+Warna
+Ek
+Prem
+Laut
+Rowan
+Tinta
+Dari wallpaper
+Gerak
+Getaran
+Ikon aplikasi
+Ikon berganti begitu kamu ke layar utama. Jika hilang dari sana, seret lagi dari daftar aplikasi.
+Langsung
+Setelah semenit
+Setelah 5 menit
+Setelah sejam
+Ganti PIN
+PIN saat ini
+Untuk membuka dan mengonfirmasi
+Tambahkan dulu sidik jari atau wajah di pengaturan ponsel
+Kunci otomatis
+Konfirmasi setiap pembayaran
+PIN atau biometrik sebelum mengirim
+Matikan konfirmasi
+Blokir tangkapan layar
+Frasa dan kunci selalu dilindungi
+Kunci sekarang
+Hapus semua dari ponsel ini
+Kapan meminta PIN setelah kamu keluar dari aplikasi
+Hapus semua dompet
+Hapus
+Simpan
+Hapus semua dompet?
+Kunci akan hilang dari ponsel ini. Hanya frasa atau file cadangan yang bisa mengembalikan uang.
+\n\nFrasa belum disimpan: 
+Cadangan tersimpan
+Simpan file
+Buat cadangan
+File berisi semua dompet dan kontak. Simpan di Google Drive atau komputer: tanpa kata sandi tidak membuka apa pun.
+Kata sandi
+Minimal 10 karakter
+Kata sandi lagi
+Kata sandi berbeda.
+Kata sandi yang lupa tidak bisa dipulihkan. Frasa di kertas tetap paling aman.
+Node sendiri
+Untuk latihan
+Jaringan uji Sepolia
+Koin gratis tanpa nilai
+Node sendiri
+Bawaan
+Node {0}
+Alamat RPC
+Node tidak menjawab. Perlu alamat https.
+Node ini milik jaringan lain.
+Pakai bawaan
+Tidak ada peringatan
+Buka koin di tab Pasar dan ketuk lonceng.
+Putuskan {0}
+Tidak ada koneksi
+Situs yang bisa melihat alamatmu ada di sini.
+Memutuskan akan menyembunyikan alamat, tetapi tidak mencabut izin token. Periksa di revoke.cash.
+Buka
+Tentang Skhovok
+Agar pembaruan terpasang sendiri, izinkan Skhovok memasangnya sekali.
+Izinkan
+Perbarui otomatis
+Versi baru dipasang saat aplikasi tertutup
+Periksa sekarang
+Versimu sudah terbaru
+Ada pembaruan
+Laporan galat
+Jika aplikasi tertutup sendiri
+Skhovok tidak punya akun dan tidak melacak. Untuk tahu versi baru, aplikasi membaca satu file dan tidak mengatakan apa pun tentangmu. Node dan layanan di bawah melihat alamat dan IP-mu saat aplikasi meminta saldo.
+Asal data
+Harga dan grafik
+Pasar dan logo
+Node blockchain
+Riwayat jaringan Ethereum
+Koneksi situs
+Simpanan
+Kode belum diaudit secara independen. Mulailah dengan jumlah kecil.
+Lisensi
+Hanya baris teknis: kapan dan di mana aplikasi tertutup. Tanpa alamat, jumlah, frasa, atau kunci. Hanya kamu yang bisa mengirim laporan lengkap.
+Frasa tersimpan
+Frasa belum disimpan
+Hanya lihat
+Buat baru
+Dengan frasa pemulihan sendiri
+Frasa, kunci, alamat, atau file cadangan
+Pakai dompet ini
+Tanda
+Tanda {0}
+Alamat
+Rahasia
+Tersimpan
+Tulis sekarang
+Alamat Solana
+Jalur {0}
+Hapus dari ponsel ini
+Tiap dompet menurunkan alamat Solana dengan cara berbeda. Jika saldo kosong setelah dipindah, pilih jalur lain.
+Phantom, Solflare, dan lainnya
+Hapus {0}
+Hapus
+Hapus {0}?
+Alamat hanya hilang dari daftar.
+Uang tetap di blockchain. Hanya frasa atau kunci yang bisa mengembalikan dompet.
+Frasa dompet ini belum disimpan. Jika dihapus, uangnya hilang selamanya.
+Daftar aset
+Tambah token
+Token atau jaringan
+Tambah token lain
+Bitcoin tidak punya token
+Pilih dompet dengan jaringan lain.
+Nama atau alamat kontrak
+Tempel alamat
+Cari nama atau tempel alamat kontrak dari situs resmi proyek. Yang palsu bisa bernama sama.
+Tidak ditemukan
+Periksa jaringan dan alamat.
+{0} ditambahkan
+ · belum terverifikasi
+Sudah ada di daftar
+Tambah kontak
+Belum ada kontak
+Simpan alamat dengan nama agar tidak perlu diperiksa tiap kali.
+Kontak baru
+Kontak
+Alamat salah.
+{0}: tersimpan
+Hapus kontak
+Dukung pembuatnya
+Skhovok gratis dan tanpa iklan
+Terima kasih sudah di sini
+Skhovok gratis, tanpa iklan dan biaya sendiri. Jika berguna, kamu bisa berterima kasih dengan jumlah berapa pun.
+Berapa
+Dengan apa
+Tidak ada koin senilai itu di dompet ini. Pilih lebih kecil atau salin alamat di bawah.
+Atau salin alamat
+{0} dan jaringan kompatibel
+Ini sukarela dan tidak mengubah apa pun di aplikasi. Transfer tidak bisa dibatalkan.
+Seperti ponsel
+Jumlah sedang disembunyikan di seluruh aplikasi
+Layar utama terlihat tanpa PIN
+Tahan tempat kosong di layar utama, pilih Widget, lalu cari Skhovok.
+Ponsel menolak. Tahan tempat kosong di layar utama lalu pilih Widget.
+Untuk mengubah ukuran widget, tahan lalu tarik tepinya.
+Jual
+Alamat disalin untukmu. Di situs cukup tempel.
+Belum ada yang bisa dijual
+Koin dari dompetmu akan muncul di sini.
+Tidak ada yang bisa dibeli di sini
+Tidak ada yang dijual untuk jaringan dompet ini.
+Untuk mengirim {0} nanti kamu perlu sedikit {1} di {2}. Lebih baik beli itu dulu.
+Pilih 
+Di UE {0} biasanya tidak dijual dengan kartu. Jika tidak ada di situs, beli USDC lalu tukar.
+Mengirim USDC untuk dijual perlu sedikit ETH. Ambil dulu di sini, lalu jual sisanya.
+Uang masuk ke kartu $ atau €. Pertama kali Mercuryo memintamu memverifikasi identitas.
+Bayar dengan kartu $ atau €, atau Google Pay. Kartu hryvnia mungkin ditolak bank Ukraina.
+Simpan frasamu dulu
+Jika ponsel hilang, hanya kata-kata ini yang mengembalikan uang. Menulisnya semenit.
+Tetap isi
+Di situs, ketuk “Jual”
+Ganti koin di situs
+ganti ke
+ bertanda {0}
+Mercuryo terbuka di pembelian. Pindah ke “Jual” di atas.
+Pindah ke “Jual” di atas. Lalu ketuk BTC dan pilih {0}.
+Mercuryo selalu terbuka dengan BTC. Ketuk BTC dan pilih {0}. Alamat tidak cocok untuk koin lain.
+Untuk menjual semua, tempel jumlah {0}. Sudah disalin untukmu.
+Kamu belum punya {0} di {1}. Tanpa itu {2} tidak bisa dikirim.
+Mengerti, buka
+Lagi 
+Koin lainnya
+Perlu yang lain? Cari di Pasar, di sana juga ada “Beli”.
+Ke Pasar
+Beli koin lain
+Sudah di dompetmu
+Menunggu {0}
+Begitu Mercuryo mengirim koin, akan muncul di sini.
+Salin alamat lagi
+Buka Mercuryo lagi
+Mercuryo memberi alamat?
+Salin di situs lalu kirim dari sini persis jumlah yang ditampilkan.
+Salin seluruh jumlah
+Di sana: “Jual”, koin 
+Jaringan di situs harus {0}, kalau tidak koin hilang.
+Penukaran tidak tersedia di sini
+Dompet ini hanya untuk dilihat.
+Penukaran berjalan di Ethereum dan jaringan kompatibel. Pilih dompet dengan alamat itu.
+Kamu punya 
+Jumlah {0}
+Kamu dapat
+Balik
+Kurs
+Rute
+Selisih yang diizinkan
+Ubah
+Hilang karena kurs dan biaya
+Masukkan jumlah
+{0} tidak cukup
+Tinjau penukaran
+LI.FI mencari rute. Biayanya sudah termasuk, Skhovok tidak menambah apa pun.
+Jika harga bergerak lebih jauh, penukaran gagal dan biaya jaringan terpakai.
+Pilih token
+Nama, simbol, atau alamat kontrak
+Token tidak ditemukan
+Periksa jaringan atau tempel alamat kontrak.
+semua
+Kamu dapat minimal
+Kamu akan kehilangan sekitar {0} nilainya. Coba jumlah lebih kecil atau pasangan lain.
+Pertama kontrak diizinkan memakai tepat jumlah ini, lalu aksi dijalankan. Biaya jaringan dibayar dua kali.
+Langkah 1 dari 2: menunggu izin…
+Langkah 2 dari 2: mengirim…
+Tahan untuk konfirmasi
+harga memburuk, segarkan penukaran
+Perlu alamat Ethereum
+Simpanan berjalan di Ethereum dan jaringan kompatibel.
+Bunga tidak termuat. Periksa internet dan buka lagi halamannya.
+Sedang bekerja
+Staking
+Simpanan koin dolar
+Bunga berubah dan tidak dijamin. Uang ada di kontrak Lido dan Aave: jika diretas, bisa hilang.
+per tahun
+Staking ETH
+Simpanan {0}
+Buka Lido
+Tarik
+per tahun dengan bunga saat ini
+Sudah bekerja: {0} {1}
+Menarik stETH butuh satu sampai beberapa hari. Paling mudah tukar stETH ke ETH di tab Tukar, langsung. Atau ajukan di situs Lido.
+Jumlah, {0}
+Hanya {0} tersedia
+{0} tersedia
+Dalam sebulan
+Dalam setahun
+Cara kerjanya
+ETH-mu membantu mengonfirmasi blok Ethereum. Sebagai gantinya kamu dapat stETH yang bertambah sedikit tiap hari.
+Orang lain meminjam koin dengan jaminan dan membayar bunga. Kamu bisa menarik kapan saja selama ada dana bebas.
+Periksa simpanan
+Periksa penarikan
+Usang
+Baru
+Saat ini
+Mengunduh: {0}%
+Memasang. Skhovok akan tertutup, lalu buka lagi.
+Perbarui
+Pertama kali ponsel meminta izin memasang dari Skhovok. Dompet dan pengaturan tetap ada.
+Ponsel tidak mengizinkan Skhovok menampilkan notifikasi.
+Uang masuk, pembayaran, dan penukaran
+Saat seluruh jumlah terkumpul
+Saat versi baru keluar
+Harga koin
+Tidak ada yang dipantau
+Dipantau: {0}
+Aplikasi memeriksa kira-kira tiap 15 menit. Jika ponsel menghemat baterai, notifikasi bisa terlambat.
+Buka Skhovok dan buat dompet
+Pukul 
+Tampilkan jumlah
+Sembunyikan jumlah
+Saldo belum diketahui
+Jumlah disembunyikan
+Memeriksa saldo
+Ketuk mata untuk melihat
+Jaringan {0}. Ketuk untuk ganti
+Kode QR kartu, jaringan {0}
+Ketuk untuk membuat target
+Tercapai!
+{0} terkumpul
+Segarkan harga
+Mengambil harga
+Limau
+Mint
+Malam
+Ceri
+Langit
+Bentuk
+Matahari
+Polos
+Bendera
+Ponsel
+Komputer
+Perjalanan
+Rumah
+Hadiah
+Belajar
+Mimpi
+Lumut
+Susu
+Merah muda
+Kaca
+Fajar
+Cetak biru
+Total, perubahan harian, dan tombol
+Kode QR agar orang bisa mengirimimu uang
+Target
+Berapa yang sudah terkumpul
+Koinmu dan yang tersimpan
+Total dompet, perubahan harian, dan tombol kirim, terima, pindai
+Berapa yang terkumpul untuk target terdekat
+kata
+dompet
+koin
+alamat
+jaringan
+T
+M
+jt
+~{0} dtk
+~{0} jam
+{0} dtk
+5 thn
+Skhovok tidak punya akun dan tidak melacak. Node dan layanan di bawah melihat alamat dan IP-mu saat aplikasi meminta saldo.
+Kebijakan privasi
+Biaya jaringan melonjak beberapa kali lipat, jadi tidak ada yang ditandatangani. Coba lagi.
+Token ini tidak ada di daftar mana pun yang sudah diperiksa. Token palsu bisa diberi nama apa saja yang dikenal.
+Skhovok tidak dapat memeriksa apa yang dilakukan transaksi ini. Setujui hanya jika kamu sepenuhnya memercayai situsnya.
+Yang akan berubah
+Tidak ada yang keluar dan tidak ada yang masuk.
+Setelah ini, kontrak {0} akan dapat mengambil {1} milikmu.
+Kamu memberi dan tidak mendapat apa pun. Jika itu bukan maksudmu, tolak.
+Tukar ke {0}
+Penukaran ke {0} di {1} masih berlangsung.
+Tampilkan
+Tanpa {1} kamu tidak bisa mengirim atau menukar {0} di {2}. Tidak perlu isi ulang: sedikit dari yang sudah kamu punya cukup.
+Tidak ada koin untuk biaya
+Koin untuk biaya
+Meski tak ada apa pun untuk membayar biaya
+Tidak tersedia di sini
+Aktifkan jaringan yang kamu perlukan di pengaturan.
+{0} sudah di dompetmu
+Penukaran gagal. Koin sedang kembali ke alamatmu.
+Penukaran tidak terjadi dan semua koin masih milikmu. Kamu bisa mencoba lagi.
+Sekarang kamu bisa mengirim dan menukar di {0}.
+Biasanya beberapa menit. Halaman ini boleh ditutup, penukaran selesai sendiri.
+Biasanya kurang dari semenit. Jika gagal, koin tetap milikmu.
+Tidak ada yang bisa ditukar ke {0}
+TRON hanya menerima biaya dalam TRX, jadi token TRON tidak bisa menolong dirinya sendiri. Koin dari jaringan lain atau sedikit TRX sudah cukup.
+Perlu koin lain yang bisa ditukar dan bernilai setidaknya beberapa dolar.
+Beli dengan kartu
+{0} dikirim dari {1}, tempat kamu bisa membayar biaya. Jika penukaran gagal, koin kembali ke alamatmu.
+Penukaran ini tidak perlu {0}: biaya dipotong dari {1}. Koin lainnya tidak disentuh.
+Yang diberikan
+Harganya sedang buruk. Coba jumlah lain, koin lain, atau sedikit nanti.
+Koin ini sekarang perlu minimal {0} dolar. Pilih jumlah lebih besar atau koin lain.
+{0} kurang untuk biaya. Tukar sedikit dari yang kamu punya, lalu kamu kembali ke pembayaran ini.
+Untuk dompet lain atau bursa
+Kode berisi alamat saja
+Kamera ponsel mana pun membuka kode ini: langsung di Skhovok atau di halaman untuk mengunduhnya.
+Tidak
+Izinkan situs memakai kamera?
+{0} ingin memakai kamera. Biasanya ini diperlukan untuk memastikan identitasmu.
+Kecilkan
+Salin tautan
+Buka di browser lain
+Halaman tidak terbuka
+Periksa internet lalu coba lagi.
+Kembali ke halaman
+Tutup halaman
+Jika di halaman tidak ada Google Pay, buka di browser lain: tombolnya ada di menu tiga titik.
+Arahkan kamera ke kode QR
+Galeri
+Senter
+Papan klip kosong.
+Analisis
+Bulan
+Semua
+Dompet ini
+Semua dompet
+Tidak ada transaksi pada masa ini
+Pilih periode yang lebih panjang.
+Belum ada yang bisa dihitung
+Pengeluaran, biaya, dan koin favoritmu akan muncul di sini setelah transaksi pertama.
+Biaya jaringan
+Pembelian terbesar
+Dengan kartu atau tukar
+Biaya per jaringan
+Layanan harga tidak menjawab, jadi beberapa jumlah mungkin kurang.
+Transaksi tanpa harga yang diketahui: {0}. Tidak masuk ke total.
+Riwayat belum dibaca: {0}. Buka dompet itu selama satu menit, dan ia juga akan dihitung.
+Jumlah dihitung dengan harga pada hari transaksi dan kurs mata uang hari ini. Transfer antar dompetmu sendiri dan penukaran bukan pengeluaran. Pembelian dengan kartu dicatat sejak versi 1.21.
+Dibelanjakan
+Transfer {0}, biaya {1}
+Pengeluaran dari waktu ke waktu. Terbanyak: {0}
+Koin favorit
+Paling banyak yang pernah ada
+Saldo hari itu
+Grafik saldo
+Yang paling sering kamu kirimi
+terakhir {0}
+Analisisku
+30 hari terakhir
+12 bulan terakhir
+Dikirim ke orang yang sama
+transaksi
+kali
+Brankas terbuka
+{0} bisa dipakai lagi.
+{0} ada di brankas, jadi ini dihentikan.
+Minta uang
+Kode atau tautan dengan jumlah siap
+Target dan brankas
+Ada uang di brankas
+Simpan di brankas
+Brankas
+Di brankas
+Terbuka {0}
+Apa yang mau disisihkan?
+Pilih jumlah dan waktu. Sampai saat itu Skhovok tidak mengizinkannya dikirim, ditukar, atau diambil situs.
+Terbuka. Uang ini bisa dipakai lagi.
+Terbuka lebih awal: {0}
+Sisa: {0}
+Hapus dari daftar
+Buka lebih awal
+Brankas hanya berlaku di Skhovok di ponsel ini. Siapa pun yang tahu frasa rahasia bisa mengambil uang lewat dompet lain. Jika Skhovok dihapus, brankas hilang dan uang tetap ada pada frasa.
+Uang bebas dalam sehari: {0}. Ini waktu untuk berubah pikiran atau menyadari penipu sedang mendesakmu.
+Buka dalam sehari
+Biarkan tertutup
+Sedikit {0} tetap di luar brankas untuk biaya.
+Berapa lama
+Sehari
+Seminggu
+Terbuka
+Uang tidak bisa diambil sebelum itu.
+Jika uang dibutuhkan lebih cepat, brankas terbuka sehari setelah diminta.
+Kunci brankas
+{0} lagi di brankas
+Kamu diminta
+Siapa yang meminta
+menurut permintaan
+Bayar hanya jika kamu sendiri sudah sepakat soal uang ini. Permintaan bisa memakai nama apa pun.
+Dompet ini hanya untuk dilihat. Pilih yang lain dan buka lagi permintaannya.
+Dompet ini tidak bekerja dengan {0}. Pilih yang lain dan buka lagi permintaannya.
+{0} dimatikan di pengaturan.
+Buka Jaringan
+Kurang {0} {1}. Yang bebas {2}.
+Mau minta apa
+Kirimi aku {0} (jaringan {1}) lewat Skhovok. Semua sudah terisi:
+Kode QR yang meminta {0}
+Temanmu memindai kode dengan kamera atau membuka tautan. Di Skhovok koin, jumlah, dan alamatmu sudah ada, tinggal menyetujui. Tanpa Skhovok terbuka halaman untuk mengunduhnya.
+Ubah jumlah
+Minta sejumlah
+Semua sudah terisi untuk temanmu
+Mau minta berapa
+Temanmu mengirim tepat sebanyak ini {0}. Nilainya bisa sedikit berubah.
+Tampilkan kode
+hari
+jam
+menit
+Perbarui Skhovok
+Versi baru dan peringatan dari pengembang
+Kabar Skhovok
+Peringatan dari pengembang
+Permintaan baru bisa dibuat seminggu setelah yang terakhir.
+Disetujui
+Hitung ponsel ini
+Kode perangkat
+Misalnya: menemukan bug, membantu terjemahan, merekomendasikan Skhovok
+Belum tersedia saat ini
+Belum kali ini
+Sekali sehari: versi dan bahasa. Tanpa alamat, jumlah, atau kode
+Hadiah
+Kirim permintaan
+Dikirim ke alamatmu
+Terima kasih sudah membantu Skhovok.
+Pengembang menentukan siapa yang dapat dan berapa, jadi hadiah tidak dijamin. Ia akan melihat teks ini, kode perangkat {0}, dan alamat {1} milikmu, dan alamat menunjukkan saldonya.
+Pengembang menutup ini untuk ponselmu. Kamu bisa mengirim uangmu kapan saja.
+Pengembang mematikan ini sementara karena sedang memperbaiki sesuatu. Uang aman dan pengiriman berfungsi.
+Pengembang membacanya sendiri. Jawaban datang di sini dan lewat notifikasi.
+Pengembang mengirim uangnya sendiri, bisa makan beberapa hari.
+Permintaan terkirim
+Hari ini banyak permintaan. Coba besok.
+Versi ini sudah usang. Perbarui Skhovok ke {0} dan semuanya akan berfungsi. Kirim dan terima tetap berfungsi sekarang.
+Hadiah untuk apa
+Terima di mana
+Perlu dompet dengan alamat Ethereum atau Solana.
+Hadiah tidak pernah menuntutmu membayar atau menyebut frasa. Yang memintanya adalah penipu.
+Permintaan terakhirmu masih menunggu jawaban.
+Untuk bantuan bagi Skhovok, pengembang yang memutuskan
+Skhovok tidak punya akun. Pengembang hanya melihat total: berapa ponsel, versi, bahasa, dan negara apa. Saat aplikasi gagal, hanya tempat dalam kode yang dikirim. Node dan layanan di bawah melihat alamat dan IP-mu saat aplikasi menanyakan saldo.
+Dari dompet lain atau bursa
+Ketuk untuk membuka Skhovok
+Permintaanmu sudah dijawab
+Hadiahmu disetujui
+Hadiahmu dikirim
+Pertanyaan dari pengembang
+Pengembang sudah menjawab
+Koin dan NFT kini di sini: geser dari kiri ke kanan
+Terima kasih atas jawabannya
+Jawabanmu
+Jajak pendapat sudah berakhir.
+Tulis ke pengembang
+Ini mirip frasa atau kunci. Jangan tunjukkan kepada siapa pun, bahkan pengembang.
+Kamu sudah menulis tiga kali hari ini. Kita lanjut besok.
+Hari ini sudah banyak pesan. Coba besok.
+Saat ini pesan tidak diterima.
+Pesanmu
+Pengembang akan melihat teks, kode perangkat {0}, serta versi dan bahasa Skhovok. Jawabannya datang di sini dan sebagai notifikasi.
+Jawaban pengembang
+Laporkan kesalahan
+Hanya versi, Android, dan tempat dalam kode
+Ada jawaban
+Pertanyaan, ide, atau bug
+Layanan yang mengambil biaya dalam {0} sedang tidak menjawab. Uangmu aman, coba sebentar lagi.
+Transaksi sebelumnya masih dalam perjalanan. Tunggu dulu, lalu coba lagi.
+Biaya jaringan {0} lebih besar dari jumlah ini. Kirim lebih banyak.
+Pesan
+Masih sepi
+Pesan dari Skhovok akan muncul di sini: pembaruan, tips, dan peringatan.
+Biaya ≈ {0} diambil jaringan, bukan kami
+Sampai ≈ {0}
+Tidak ada {0} untuk biaya, jadi diambil dari {1} milikmu. Layanan Pimlico membayar jaringan {2}. Skhovok tidak mengambil apa pun.
+Pembayaran pertama seperti ini mengatur alamatmu di jaringan ini satu kali. Kunci dan uang tetap padamu.
+Biaya ini untuk jaringan {0}. Skhovok tidak mengambil apa pun.
+Yang diterima penerima
+Dari jumlah
+Di luar jumlah
+Keluar dari dompet
+Akan ditukar
+sisanya untuk biaya
+NFT ini sudah dibeli atau ditarik dari penjualan. Pilih yang lain.
+OpenSea tidak menjual NFT ke alamat ini. Uangmu aman.
+Skhovok tidak dapat memeriksa pembelian ini, jadi tidak ditandatangani. Uangmu aman.
+NFT dibeli
+Cari koleksi
+Koleksi
+Saat ini tidak ada koleksi seperti itu.
+Harga per {0}, {1}. Data dari OpenSea
+Data dari OpenSea
+mulai {0}
+Koleksi
+Harga terendah
+Terjual dalam 24 jam
+Pemilik
+Dijual sekarang
+Tidak ada yang dijual sekarang
+Cek lagi nanti.
+Beli NFT
+Dompet ini hanya untuk dilihat dan tidak bisa membeli.
+Kamu perlu sekitar {0} di jaringan {1} dalam satu koin: {2}.
+Uang tidak cukup
+Biaya OpenSea sudah termasuk dalam harga
+Tampilkan yang lain
+Tahan untuk membeli
+Harga sedikit berubah. Periksa jumlah baru dan tahan tombolnya lagi.
+Cari kreator
+Gambar tidak dimuat
+Lebih mahal
+Kreator
+Coba nama lain.
+Buka layar penuh
+Kreator
+Gambarmu diterima
+Gambarmu sudah dibeli
+Gambarmu tidak diterima
+“{0}” bisa dijual sekarang.
+NFT dibuat
+Pasang gambarmu sendiri
+Gambar saya
+Diterima, siap dijual
+Tentukan harga, uangnya untukmu
+Dari pengguna Skhovok
+Ini gambarmu.
+Semuanya untuk kreator
+Sedang diperiksa
+Tidak diterima
+Tinggal satu langkah
+Dijual
+Terjual
+Ditarik dari penjualan
+Kamu sudah mengirim banyak gambar hari ini. Coba besok.
+Hari ini gambarnya sudah terlalu banyak. Coba besok.
+Harga harus dari $0,10 sampai $100.000.
+Gambar ini tidak cocok. Pilih yang lain.
+Ada yang berubah. Muat ulang halaman dan coba lagi.
+Jaringan belum melihat gambarmu. Coba semenit lagi.
+Periksa judul dan nama: tanpa tautan atau kode panjang.
+Gambar baru
+Jual gambar buatanmu
+Kamu sendiri yang menggambar atau memotretnya? Kirim, tentukan harga, dan setelah diperiksa orang bisa membelinya di Skhovok. Uangnya langsung masuk ke dompetmu.
+Tidak ada galeri di ponsel ini.
+Kirim untuk diperiksa
+Terkirim. Jawabannya datang lewat notifikasi.
+Gambar yang dipilih
+Pilih gambar
+Judul
+Kreator: nama yang dilihat semua orang
+Harga dalam dolar
+Pembeli membayar dengan USDT atau USDC. Semuanya milikmu, Skhovok tidak mengambil apa pun.
+Kirim hanya yang kamu buat sendiri. Karya orang lain, gambar intim, dan kekerasan tidak akan diterima. Setelah diterima, gambar tetap ada di jaringan selamanya dan tidak ada yang bisa menghapusnya.
+Pengembang melihat setiap gambar sendiri. Kamu akan mendapat notifikasi saat ia menjawab.
+Pengembang tidak mengizinkan gambar ini masuk pasar.
+Uangnya sudah masuk ke dompetmu. Lihat riwayat.
+Semua orang bisa melihat gambar ini di pasar. Saat dibeli, {0} masuk ke dompetmu.
+Tarik dari penjualan
+Gambar sudah ada di jaringan. Tinggal dijual saja.
+Diterima! Sekarang gambar menjadi NFT di dompetmu dan bisa dibeli.
+Jual
+Buka dompet yang kamu pakai untuk membuat gambar ini.
+Untuk menulis gambar ke jaringan perlu sedikit USDT, USDC, atau ETH di salah satu jaringan ini: Base, Arbitrum, Optimism, atau Ethereum.
+Langkah 1 dari 3: menulis gambar ke jaringan…
+Langkah 2 dari 3: mengizinkan penjualan…
+Langkah 3 dari 3: memasang di pasar…
+Tahan untuk menarik
+Tahan untuk menjual
+Gambar sudah di pasar
+Jaringan memungut biaya dua kali: untuk menulis gambar dan mengizinkan penjualan. Yang kedua jauh lebih kecil.
+Tabungan
+Bekerja: {0}
+Uangmu sedang bekerja
+Hingga {0} per tahun, bunga berubah
+Koin yang memberi bunga
+Sisihkan sejumlah uang untuk sementara
+Terkunci: {0}
+Arsip
+Arsip kosong
+Target yang tercapai, brankas yang terbuka, dan simpanan yang ditarik akan masuk ke sini.
+Target tercapai
+Brankas terbuka
+Dibuka {0}
+Simpanan yang ditarik
+Kamu sudah punya sebanyak itu. Masukkan jumlah lebih besar
+{0} untuk pembuat, {1} untuk Skhovok
+Pembeli membayar dengan USDT atau USDC. Skhovok mengambil {0} dari harga.
+Kamu menerima {0}. Sisanya, {1}, adalah biaya Skhovok.
+Skhovok gratis dan tanpa iklan. Skhovok hidup dari {0} pertukaran dan {1} gambar yang terjual di sini. Kalau mau, ucapkan terima kasih dengan jumlah berapa pun.
+LI.FI mencari rutenya. Biayanya dan biaya Skhovok sudah dihitung dalam jumlah yang kamu terima.
+Biaya Skhovok, {0}
+PIN, cadangan, situs
+Mata uang, kontak, jaringan
+Ikon, tema, bahasa
+Uang, target, harga
+Tulis
+Pertanyaan atau bug
+Karena membantu Skhovok
+Tentang Skhovok, versi {0}
+Ucapkan terima kasih
+Salin alamat
+Terima kasihku
+Kamu punya {0}
+Yang baru
+Izin
+Notifikasi, kamera, dan lainnya di setelan ponsel
+Langkah {0} dari {1}
+Kamera
+Aku beri tahu saat uang masuk, transfer selesai, atau ada pembaruan.
+Untuk memindai kode QR. Kamera tidak pernah menyala sendiri.
+Agar versi baru terpasang langsung dari Skhovok. Ponsel akan membuka setelannya: nyalakan tombol di sana lalu kembali ke sini.
+Kosong: {0}

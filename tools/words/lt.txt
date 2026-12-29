@@ -1,0 +1,1212 @@
+## 0
+{0} laukia
+Atidaryk Skhovok ir peržiūrėk prašymą
+Naudoti PIN
+Skhovok kūrėjas
+Atnaujinimas nepraėjo patikros, todėl nebuvo įdiegtas.
+Nepavyko atsisiųsti. Patikrink internetą ir bandyk dar kartą.
+Skhovok atnaujintas
+Dabar turi versiją {0}. Paliesk, kad atidarytum.
+Versija {0} paruošta
+Turi {0}. Paliesk, kad įdiegtum.
+Telefone trūksta vietos.
+Telefonas nepriėmė atnaujinimo. Bandyk dar kartą.
+{0}: riba pasiekta
+Kaina didesnė nei {0}
+Kaina mažesnė nei {0}
+Gauta {0}
+Gauta {0} {1}
+Išsiųsta
+Keitimas atliktas
+Į {0}. Kvitas paruoštas
+Kvitas paruoštas
+Operacija nepavyko
+{0} liko tau. Tinklas galėjo nuskaičiuoti mokestį.
+Tikslas pasiektas: {0}
+Sveikinu!
+Visa suma surinkta: {0}
+Išėjo versija {0}
+Turi {0}. Paliesk, kad atnaujintum.
+Gauti ir išsiųsti pinigai
+Atnaujinimai
+Tikslai
+Kainos
+Svetainių prašymai
+Nukopijuota
+Nėra naršyklės puslapiui atidaryti
+~{0} min.
+Šiandien
+Vakar
+Trūksta {0} tinklo {1} mokesčiui. Papildyk {0} ir bandyk dar kartą.
+Likučio nepakanka sumai ir mokesčiui.
+Sutartis tai atmestų
+Per mažai. Šio tinklo minimumas – {0}.
+Palik sąskaitoje bent {0} arba siųsk viską.
+Šio žetono negalima siųsti tuo adresu.
+Tinklas to nepriėmė
+Šiai porai ir sumai dabar nėra maršruto. Keisk sumą arba žetoną.
+Paslauga užimta. Bandyk po minutės.
+Paslauga atsakė klaida {0}. Bandyk dar kartą.
+Paslaugos atsakymas nepraėjo saugumo patikros, todėl veiksmas sustabdytas.
+Nėra ryšio. Patikrink internetą ir bandyk dar kartą.
+## 50
+Kažkas nepavyko. Bandyk dar kartą.
+Ethereum ir suderinami
+Atlikta: {0} {1} patvirtinta
+Operacija {0} nepavyko
+Uždaryti
+Atgal
+Įkeliama
+Išvalyti
+Dabar niekas nekeičia USDC į šią monetą. Bandyk vėliau.
+Pirkti
+Pirkti USDC
+Pirkti ETH
+Keisti į
+Pirkti daugiau USDC
+Sužinau kainą…
+Už
+Ieškau kelio…
+Keitimas kainuoja
+mažiau nei centas
+. „Mercuryo“ kortelės mokestis atskirai.
+Šios monetos per USDC nusipirkti negalima.
+Bandyti dar
+USDC kortele
+Turi
+Tinkle Base, perkama „Mercuryo“
+Šiek tiek ETH mokesčiui
+Jau yra
+Programa paims iš USDC
+Ateis tinkle
+Šiame keitime daug prarandama. Bandyk didesnę sumą ar kitą monetą.
+Kad vėliau galėtum siųsti ar parduoti {0}, reikės šiek tiek {1} tinkle {2}.
+Keisti turimus {0}
+Be kortelės,
+Atlikta
+Dabar
+Vėliau
+Mano piniginė
+Mano kortelė
+Mano QR kodas
+Kortelės nustatymai
+Dalytis
+Kopijuoti
+Vienas adresas šiems tinklams: {0}.
+Tik tinklui {0}.
+Likutis paslėptas: draugas Skhovok jo nematys. Turint adresą nieko paimti negalima.
+Kas nuskaitys kortelę, matys adreso likutį, bet nieko paimti negalės.
+{0} QR kodas
+ir kiti
+Vardas kortelėje
+Mato tie, kam rodai kortelę
+## 100
+Rodyti likutį
+Nuskaitę kortelę Skhovok, jo nematys. Blokų grandinėje adresas viešas, o anksčiau išsiųsti paveikslėliai nesikeis.
+Mato visi, kas nuskaito kortelę
+Spalva
+Fonas
+Adresas {0} patvirtintas
+WalletConnect negalėjo patvirtinti adreso. Įsitikink, kad pats atidarei būtent {0}.
+Prašymas atėjo ne iš {0}, nors svetainė taip teigia. Panašu į klastotę.
+Adresas nesutampa
+Apie šią svetainę pranešta kaip apie sukčių. Atmesk prašymą.
+Sukčių svetainė
+Laukiu svetainės…
+Neprisijungta
+Kodas pasenęs arba jau panaudotas. Atnaujink svetainę ir nuskaityk naują.
+Svetainė naudoja WalletConnect 1 versiją, kuri nebeveikia.
+WalletConnect atmetė ryšį. Patikrink telefono datą ir laiką.
+Nėra ryšio su WalletConnect ar svetaine. Patikrink internetą ir bandyk dar kartą.
+Supratau
+Prijungti piniginę?
+Svetainei reikia tinklo, kurio Skhovok neturi arba jis išjungtas. Žr. Nustatymai → Tinklai.
+Reikia piniginės su Ethereum adresu, galinčios pasirašyti.
+Piniginė
+Tinklai:
+Svetainė matys adresą, likutį ir istoriją. Be tavo patvirtinimo išleisti negalės.
+Atmesti
+Tikrai prijungti
+Prijungti nepaisant rizikos
+Prijungti
+Prijungti svetainę
+Svetainėje spausk Connect wallet, pasirink WalletConnect ir nuskaityk kodą.
+Nuskaityti kodą
+Arba įklijuok wc: nuorodą
+Tai ne WalletConnect nuoroda.
+Įklijuoti
+Pasirašyti žinutę?
+Duoti leidimą?
+Siųsti?
+Patvirtinti operaciją?
+Šio teksto neįmanoma perskaityti. Pasirašyk tik jei visiškai pasitiki svetaine.
+Šis parašas gali leisti svetainei paimti tavo žetonus be kitos operacijos. Patikrink, kas ir kiek gauna.
+neribotai
+Leidimas išleisti
+Kam
+Sutartis bet kada galės paimti visus tavo {0}, net būsimus. Sutik tik patikimose svetainėse.
+Sutartis {0} valdys visus tavo šios kolekcijos NFT. Taip dažnai vagiami NFT.
+Siunti
+Kam
+Siunčiama kartu
+Sutartis
+Bandomasis tinklas
+## 150
+Tinklas
+Laikyk
+Pasirašyti
+Rodyti mažiau
+Rodyti viską
+Įvesta {0} iš {1}
+Piršto atspaudas ar veidas
+Trinti
+Per daug bandymų. Palauk
+{0} min.
+Telefono biometrija pasikeitė. Įvesk PIN ir vėl įjunk ją nustatymuose.
+Neteisingas PIN.
+Liko bandymų: {0}
+Sveikas sugrįžęs
+Įvesk PIN, kad atidarytum piniginę
+Patvirtink, kad tai tu
+Skhovok
+Monetos krinta į slėptuvę
+Tavo kripto.\nTavo raktai.
+Raktai sukuriami ir lieka tik šiame telefone. Be registracijos.
+Kurti piniginę
+Jau turiu
+Naujas PIN
+Sugalvok PIN
+6 skaitmenys. Atidaro programą ir patvirtina mokėjimus.
+Tokį PIN lengva atspėti. Rinkis kitą.
+Pakartok PIN
+PIN nesutampa. Pradėk iš naujo.
+Atidaryti piršto atspaudu ar veidu?
+Taip greičiau. PIN veiks ir toliau.
+Įjungti
+Ne dabar
+Įjungti biometriją
+Pagrindinė
+Piniginė {0}
+Nauja piniginė
+Kurti
+Pavadinimas
+Atkūrimo frazės ilgis
+12 žodžių
+24 žodžiai
+Toliau matysi žodžius, kurie atidaro šią piniginę bet kuriame telefone. Pasiruošk popieriaus ir rašiklį.
+Vienoje piniginėje yra Bitcoin, Ethereum ir suderinamų tinklų, Solana ir TRON adresai.
+Nepavyko perskaityti failo.
+„{0}“ nėra BIP-39 žodis. Patikrink rašybą.
+Dabar {0}. Frazę sudaro 12, 15, 18, 21 arba 24.
+Kontrolinė suma nesutampa. Patikrink žodžių tvarką.
+Tai nepanašu į {0} adresą.
+Jau pridėta: {0}.
+Piniginė atkurta
+## 200
+Piniginė pridėta
+Adresas stebimas
+Slaptažodis šiam failui netinka.
+Faile nėra piniginių.
+Atkurta: {0}
+Tai ne Skhovok kopija.
+Šis raktas neveikia. Patikrink, ar nukopijavai jį visą.
+Pridėti esamą
+Stebėti
+Pridėti
+Atkurti
+Frazė
+Raktas
+Adresas
+Failas
+Žodžiai, atskirti tarpais
+Frazę vesk tik čia. Jokia pagalba jos niekada neprašys.
+Privatus raktas
+WIF formatas, prasideda K arba L
+Base58 eilutė
+64 šešioliktainiai simboliai
+Matai likutį ir istoriją, bet siųsti negali.
+Pasirink kopijos failą
+Failas pasirinktas
+Paprastai vadinasi skhovok-backup.json
+Telefone nėra failų programos.
+Kopijos slaptažodis
+Rodyti paslaptį
+Atkūrimo frazė
+Užsirašiau, patikrink
+Vėliau
+Kas tai mato, gali paimti visus pinigus. Užrašyk ant popieriaus, nefotografuok. Be užrašo atkurti neįmanoma.
+Frazė išsaugota. Tavo piniginė saugi.
+Greita patikra
+Baigti
+Koks žodis yra {0}-as?
+Teisingai
+Neteisingai
+Tavo kortelė
+Kortelė
+Siųsti
+„{0}“ tavo kontaktuose turi kitą adresą. Prieš siųsdamas patikrink, kieno tai kortelė.
+Tai dabar naudojamos piniginės adresas.
+Tai tavo piniginė „{0}“.
+Dabartinė piniginė skirta tik peržiūrai, iš jos siųsti negalima.
+Nepavyko įkelti likučio.
+{0} neatsako. Ten gali būti daugiau.
+Keisti kontaktą
+Išsaugota kaip „{0}“
+Išsaugoti kontaktuose
+## 250
+Kortelė liks tau
+Kopijuoti adresą
+Dalytis kortele
+Monetos kortelėje
+Kortelė be vardo
+Savininkas paslėpė likutį
+Šis tinklas nustatymuose išjungtas
+Įkeliamas likutis
+Likutis nežinomas
+Likutis
+Gauti ETH už 0,5 USDC
+Kaina dabar prasta. Bandyk šiek tiek vėliau.
+Keitimas neįvyko, visi USDC liko tau. Gali bandyti dar kartą.
+ETH mokesčiams
+Laikyk, kad pakeistum
+Patvirtinti keitimą
+ETH jau piniginėje
+Dabar gali siųsti ir parduoti USDC.
+Laukiu ETH
+Paprastai iki minutės. Jei per pusvalandį nepavyks, USDC liks tau.
+Atiduodi
+Gausi apie
+Bent
+Tinklo mokestis
+jau įskaičiuotas
+Keičia
+Tinkle {0} jau turi ETH, šio keitimo nereikia.
+Reikia bent 0,5 USDC tinkle {0}.
+Šiam keitimui ETH nereikia. Leidimas galioja tik šiems 0,5 USDC, kita neliečiama.
+iš
+Nustatyti tikslą
+Pasiekta
+Naujas tikslas
+Kam taupai?
+Įrašyk pavadinimą ir sumą. Skhovok skaičiuos, kiek yra ir kiek trūksta.
+Sukaupta {0}%
+Tikslas pasiektas. Sveikinu!
+Sumos paslėptos
+Laukiu kurso
+Liko:
+. Terminas buvo {0}
+. Iki {0} reikia {1} per savaitę
+Keli tikslai gali skaičiuoti tuos pačius pinigus.
+Pinigai lieka piniginėje, juos galima išleisti bet kada. Suma kinta kartu su monetų kainomis.
+Keisti tikslą
+Kam
+Kiek, {0}
+Įvesk sumą skaičiais
+Ką skaičiuoti
+Visą piniginę
+## 300
+Iki kada
+Be termino
+Mėnuo
+3 mėnesiai
+6 mėnesiai
+Metai
+Išsaugoti
+Trinti tikslą
+Išsiųsta
+Gauta
+Keitimas į {0}
+Sutarties leidimas
+Steikingas
+Indėlis
+Išėmimas
+NFT išsiųstas
+Atšaukimas
+Programos veiksmas
+Laukia patvirtinimo
+Nekopijuok šio adreso
+Nepavyko
+Laukiama
+Nuo
+Kam
+Ieškau tavo pervedimų
+Pirmą kartą trunka iki minutės. Jie čia atsiras patys.
+Istorijos paslauga neatsakė: {0}. Tai nereiškia, kad pervedimų nebuvo, ir likučiui įtakos neturi.
+Istorija nepilna: {0}. Dalies pervedimų nepavyko perskaityti.
+Istorijos dar nėra
+Čia matysi gautus pinigus, mokėjimus ir keitimus.
+Visa istorija
+Istorija
+Visi
+Gauta
+Išleista
+Keitimai
+Rinka
+Keitimas
+Keisti piniginę
+Skaityti QR
+Nustatymai
+Rodyti sumas
+Slėpti sumas
+Sumos paslėptos. Paliesk, kad rodytų
+per 24 val.
+Tikrinu likutį…
+Likutis nežinomas: nėra ryšio
+Čia bus viso turto suma
+Papildyti
+Gauti
+## 350
+Uždirbti
+Praėjusį kartą Skhovok užsidarė dėl klaidos. Pinigai saugūs. Ataskaita padės ją ištaisyti.
+Rodyti ataskaitą
+Kol frazė neužrašyta, prarastas telefonas reiškia prarastus pinigus.
+Išsaugok frazę
+Daryti dabar
+Kad siųstum ar keistum {0}, reikia šiek tiek {1} tinkle {2}.
+Pridėti
+Tik peržiūra: čia nėra šio adreso rakto.
+{0} neatsako. Rodomos paskutinės žinomos sumos.
+Atnaujinti
+Turtas
+monetos ir NFT
+Tvarkyti sąrašą
+Monetos
+Kita
+Sudėtis:
+Piniginės
+Piniginės adresai
+Į pinigines
+· tik peržiūra
+{0} adresai
+Mano adresai
+Tvarkyti
+Paliesk adresą, kad nukopijuotum
+{0} ir dar {1}
+Ethereum adresas veikia ir čia: {0}.
+Kainų pranešimai
+Rasti monetą
+Kainos neįkeltos
+Gaunu kainas…
+Populiarios
+Mano monetos
+Mano ir įsimintos
+Visos monetos
+per savaitę
+per 24 val.
+Didžiausios
+Kyla
+Krenta
+Nieko nerasta
+Bandyk kitą pavadinimą ar simbolį.
+Ieškau…
+Dabar nė viena didelė moneta nekyla.
+Dabar nė viena didelė moneta nekrenta.
+Kainos {0}, {1}. CoinGecko duomenys
+CoinGecko duomenys
+Pašalinti {0} iš įsimintų
+Įsiminti {0}
+per 24 valandas
+## 400
+per mėnesį
+per metus
+per 5 metus
+Kainos grafikas, pokytis {0}
+Šiam laikotarpiui grafiko nėra
+Diena
+Sav.
+Mėn.
+Metai
+Kainos pranešimas
+Pirkti
+Kaina neįkelta
+Turi
+Pranešimai
+Virš
+Žemiau
+Šią monetą čia galima tik stebėti: Skhovok jos tinklo dar nepalaiko.
+24 val. žemiausia ir aukščiausia
+Rekordinė kaina
+Rinkos vertė
+Nr. {0} tarp monetų
+24 val. apyvarta
+{0} kainos pranešimas
+Dabar {0}
+Kaina, {0}
+Pranešimas ateis vieną kartą
+Kai kaina pakils iki šio lygio
+Kai kaina nukris iki šio lygio
+Kaina tikrinama maždaug kas 15 minučių
+Daugiau
+Kopijuoti sutarties adresą
+Slėpti iš sąrašo
+Tai bandomasis tinklas. Jo monetos nieko vertos, tinka pratyboms.
+NFT dar nėra
+Kolekcijos matomos piniginėse su Ethereum adresu.
+Kai gausi NFT Ethereum ar suderinamame tinkle, jis atsiras čia.
+Žetono numeris
+Siųsti NFT
+Laikyk, kad išsiųstum
+Gavėjo adresas
+Tai ne Ethereum adresas.
+Skaityti
+Mokėjimas
+Gautas mokėjimas
+Patvirtino tinklas
+Dar nepatvirtinta
+≈ {0} tuo metu
+Data
+Nuo ko
+Operacijos numeris
+## 450
+Sukurta Skhovok pagal tinklo {0} duomenis. Tai ne banko dokumentas.
+Kvitas
+Kvitas išsaugotas
+Nepavyko įrašyti failo
+Nepavyko pasidalyti
+Išsaugoti PDF
+Telefone nėra failų programos. Naudok „Dalytis“.
+Tai svetainės nuoroda, o ne piniginės adresas.
+Šiame kode nėra piniginės adreso.
+Šiame paveikslėlyje nėra QR kodo.
+Reikia prieigos prie kameros
+Arba pasirink iš galerijos ekrano nuotrauką su QR kodu.
+Leisti kamerą
+Rinktis iš galerijos
+Telefone nėra galerijos. Nukreipk kamerą į kodą.
+Ką siųsti
+Šiam adresui monetų nėra
+Jis priima tik {0} monetas.
+Kol kas nėra ką siųsti
+Pirma papildyk piniginę.
+Vardas nerastas.
+Tai {0} adresas. {1} reikia {2} adreso.
+Adresas neteisingas. Patikrink, ar nukopijavai jį visą.
+Gavėjas
+Toliau
+Adresas arba .eth vardas
+{0} adresas
+Kontaktai
+Mano piniginės
+Naujausi
+Suma
+Tai daugiau, nei turi
+Galima
+Laikas
+Pigiau
+Įprastai
+Greičiau
+Patikrink
+Patvirtinti mokėjimą
+Šis adresas panašus į pažįstamą, {0}, bet vidurys kitas. Taip sukčiai klastoja adresus. Palygink jį visą.
+Galima klastotė
+Tai tavo paties adresas.
+Šis adresas yra sutartis. Jei tai ne birža ar žinoma programa, monetos ten gali užstrigti visam laikui.
+Čia dar nesiuntei. Pervedimo atšaukti negalima, todėl patikrink adresą.
+Mokestis mokamas ETH, o jo dar neturi. Pakeisk pusę dolerio USDC ir grįžk čia.
+Atšaukti operaciją
+Paspartinti
+Patvirtinta
+Laukiu tinklo
+Panašu į šlamštą. Neatidaryk nuorodų iš žetono pavadinimo ir nekopijuok šio adreso.
+## 500
+Ilgai trunka? Padidink mokestį arba atšauk, kol tinklas nepriėmė.
+Paspartinti
+Atšaukti
+Kada
+Mokestis
+Kopijuoti operacijos numerį
+Pridėti prie kontaktų
+Siųsti dar kartą
+Ką gauti
+Moneta ar tinklas
+Gauti {0}
+Čia siųsk tik {0} tinkle {1}. Kito tinklo monetos gali dingti.
+Skhovok programoje
+Apsauga
+PIN ir biometrija
+Automatinis užraktas, mokėjimų patikra
+Atsarginė kopija
+Visos piniginės viename užšifruotame faile
+Prijungtos svetainės
+Pinigai
+Valiuta
+Tinklai
+Programa
+Išvaizda
+Piktograma, tema, spalvos, judesys
+Valdikliai
+Likutis, kortelė, tikslas ir kainos pradžios ekrane
+Kalba
+Kaip telefone:
+Pranešimai
+Pinigai, tikslai, naujienos, kainos
+Slėpti šlamštą
+Nežinomi žetonai ir tušti pervedimai istorijoje
+Slėpti mažus likučius
+Turtas, vertas mažiau nei 1 $
+Apie ir atnaujinimai
+Išėjo versija {0}, turi {1}
+Versija {0}
+Tema
+Sistemos
+Šviesi
+Tamsi
+Spalvos
+Ąžuolas
+Slyva
+Jūra
+Šermukšnis
+Rašalas
+Iš fono
+Judesys
+## 550
+Vibracija
+Programos piktograma
+Ji pasikeis, kai tik grįši į pradžios ekraną. Jei piktograma iš ten dings, nutempk ją vėl iš programų sąrašo.
+Iškart
+Po minutės
+Po 5 minučių
+Po valandos
+Keisti PIN
+Dabartinis PIN
+Atidaryti ir patvirtinti
+Pirma pridėk piršto atspaudą ar veidą telefono nustatymuose
+Automatinis užraktas
+Patvirtinti kiekvieną mokėjimą
+PIN ar biometrija prieš siunčiant
+Išjungti patvirtinimą
+Drausti ekrano nuotraukas
+Frazės ir raktai visada apsaugoti
+Užrakinti dabar
+Ištrinti viską šiame telefone
+Kada prašyti PIN išėjus iš programos
+Ištrinti visas pinigines
+Ištrinti
+Palikti
+Ištrinti visas pinigines?
+Raktai dings iš šio telefono. Pinigus grąžins tik frazė ar kopijos failas.
+\n\nFrazė neišsaugota:
+Kopija išsaugota
+Išsaugoti failą
+Kurti kopiją
+Faile yra visos piniginės ir kontaktai. Laikyk jį „Google“ diske ar kompiuteryje: be slaptažodžio jis nieko neatvers.
+Slaptažodis
+Bent 10 simbolių
+Slaptažodis dar kartą
+Slaptažodžiai nesutampa.
+Pamiršto slaptažodžio atkurti negalima. Frazė ant popieriaus vis tiek patikimiausia.
+Savas mazgas
+Pratyboms
+Bandomasis tinklas Sepolia
+Nemokamos monetos be vertės
+Savi mazgai
+Numatytasis
+{0} mazgas
+RPC adresas
+Mazgas neatsakė. Reikia https adreso.
+Šis mazgas yra kito tinklo.
+Naudoti numatytąjį
+Pranešimų nėra
+Atidaryk monetą skirtuke „Rinka“ ir paliesk varpelį.
+Atjungti {0}
+Prijungimų nėra
+## 600
+Čia bus svetainės, matančios tavo adresą.
+Atjungus adresas paslepiamas, bet žetonų leidimai lieka. Juos patikrink revoke.cash.
+Atidaryti
+Apie Skhovok
+Kad atnaujinimai diegtųsi patys, vieną kartą leisk Skhovok juos įdiegti.
+Leisti
+Atnaujinti automatiškai
+Nauja versija įsidiegia, kai programa uždaryta
+Tikrinti dabar
+Turi naujausią versiją
+Išėjo atnaujinimas
+Klaidų ataskaita
+Jei programa užsidarė pati
+Skhovok neturi paskyrų ir neseka. Apie naują versiją programa sužino iš vieno failo ir nieko apie tave nepasako. Žemiau esantys mazgai ir paslaugos mato tavo adresą ir IP, kai programa klausia likučio.
+Iš kur duomenys
+Kainos ir grafikai
+Rinka ir logotipai
+Blokų grandinių mazgai
+Ethereum tinklų istorija
+Ryšys su svetainėmis
+Indėliai
+Kodas dar neturėjo nepriklausomo audito. Pradėk nuo mažų sumų.
+Licencijos
+Tik techninės eilutės: kada ir kur programa užsidarė. Be adresų, sumų, frazių ir raktų. Visą ataskaitą gali išsiųsti tik tu.
+Frazė išsaugota
+Frazė dar neišsaugota
+Tik peržiūra
+Kurti naują
+Su sava atkūrimo fraze
+Frazė, raktas, adresas ar kopijos failas
+Naudoti šią piniginę
+Ženklas
+Ženklas {0}
+Adresai
+Paslaptys
+Išsaugota
+Užsirašyk dabar
+Solana adresas
+Kelias {0}
+Pašalinti iš šio telefono
+Piniginės skirtingai sudaro Solana adresą. Jei perkėlus likutis tuščias, rinkis kitą kelią.
+Phantom, Solflare ir kitos
+Pašalinti {0}
+Pašalinti
+Pašalinti {0}?
+Adresas tik dings iš sąrašo.
+Pinigai lieka blokų grandinėje. Piniginę grąžins tik frazė ar raktas.
+Šios piniginės frazė neišsaugota. Pašalinus pinigai dings visam laikui.
+Turto sąrašas
+Pridėti žetoną
+## 650
+Žetonas ar tinklas
+Pridėti kitą žetoną
+Bitcoin žetonų neturi
+Pasirink piniginę su kitu tinklu.
+Pavadinimas ar sutarties adresas
+Įklijuoti adresą
+Ieškok pagal pavadinimą arba įklijuok sutarties adresą iš oficialios projekto svetainės. Klastotės gali vadintis taip pat.
+Nerasta
+Patikrink tinklą ir adresą.
+{0} pridėtas
+· nepatikrintas
+Jau sąraše
+Pridėti kontaktą
+Kontaktų dar nėra
+Išsaugok adresą su vardu, kad nereikėtų kaskart tikrinti.
+Naujas kontaktas
+Kontaktas
+Adresas neteisingas.
+{0}: išsaugota
+Trinti kontaktą
+Paremti kūrėją
+Skhovok nemokamas ir be reklamų
+Ačiū, kad esi čia
+Skhovok nemokamas, be reklamų ir savų mokesčių. Jei pravertė, gali padėkoti bet kokia suma.
+Kiek
+Kuo
+Šioje piniginėje nėra tiek vertos monetos. Rinkis mažiau arba nukopijuok adresą žemiau.
+Arba nukopijuok adresą
+{0} ir suderinami tinklai
+Tai savanoriška ir programoje nieko nekeičia. Pervedimo atšaukti negalima.
+Kaip telefone
+Sumos dabar paslėptos visoje programoje
+Pradžios ekranas matomas be PIN
+Laikyk tuščią vietą pradžios ekrane, pasirink „Valdikliai“ ir rask Skhovok.
+Telefonas atsisakė. Laikyk tuščią vietą pradžios ekrane ir pasirink „Valdikliai“.
+Kad pakeistum valdiklio dydį, laikyk jį ir temk kraštą.
+Parduoti
+Adresas nukopijuojamas pats. Svetainėje tik įklijuok.
+Kol kas nėra ką parduoti
+Čia atsiras monetos iš tavo piniginės.
+Čia nėra ką pirkti
+Šios piniginės tinklams nieko neparduodama.
+Kad vėliau siųstum {0}, reikia šiek tiek {1} tinkle {2}. Geriau pirk jį pirma.
+Pasirink
+ES {0} kortele paprastai neparduodama. Jei svetainėje jos nėra, pirk USDC ir pakeisk.
+Siunčiant USDC parduoti reikia šiek tiek ETH mokesčiui. Pirma gauk jo čia, tada parduok likusią dalį.
+Pinigai ateis į $ arba € kortelę. Pirmą kartą „Mercuryo“ paprašys patvirtinti tapatybę.
+Mokėk $ arba € kortele, arba „Google Pay“. Grivinų kortelę Ukrainos bankas greičiausiai atmes.
+Pirma išsaugok frazę
+Jei telefonas dings, pinigus grąžins tik šie žodžiai. Užrašyti užtrunka minutę.
+## 700
+Vis tiek papildyti
+Svetainėje paliesk „Parduoti“
+Svetainėje pakeisk monetą
+pakeisti į
+su žyma {0}
+„Mercuryo“ atsidaro ties pirkimu. Viršuje perjunk į „Parduoti“.
+Viršuje perjunk į „Parduoti“. Tada paliesk BTC ir pasirink {0}.
+„Mercuryo“ visada atsidaro su BTC. Paliesk BTC ir pasirink {0}. Kitai monetai adresas netinka.
+Kad parduotum viską, įklijuok sumą {0}. Ji nukopijuojama pati.
+Dar neturi {0} tinkle {1}. Be jo {2} išsiųsti nepavyks.
+Supratau, atidaryti
+Dar
+Daugiau monetų
+Reikia kitos? Rask ją Rinkoje, ten irgi yra „Pirkti“.
+Į Rinką
+Pirkti kitą monetą
+Jau piniginėje
+Laukiu {0}
+Kai tik „Mercuryo“ išsiųs monetas, jos atsiras čia.
+Kopijuoti adresą dar kartą
+Vėl atidaryti „Mercuryo“
+Ar „Mercuryo“ davė adresą?
+Nukopijuok jį svetainėje ir siųsk iš čia tiksliai rodomą sumą.
+Kopijuoti visą sumą
+Ten: „Parduoti“, moneta
+Tinklas svetainėje turi būti {0}, kitaip monetos dings.
+Keitimas čia negalimas
+Ši piniginė skirta tik peržiūrai.
+Keitimas veikia Ethereum ir suderinamuose tinkluose. Pasirink piniginę su tokiu adresu.
+Turi
+Suma {0}
+Gauni
+Apkeisti
+Kursas
+Maršrutas
+Leistinas nuokrypis
+Keisti
+Netektis dėl kurso ir mokesčių
+Įvesk sumą
+Trūksta {0}
+Peržiūrėti keitimą
+Maršrutus randa LI.FI. Jo mokestis jau įskaičiuotas, Skhovok nieko neprideda.
+Jei kaina pakis labiau, keitimas nepavyks, o tinklo mokestis bus išleistas.
+Pasirink žetoną
+Pavadinimas, simbolis ar sutarties adresas
+Žetonas nerastas
+Patikrink tinklą arba įklijuok sutarties adresą.
+viskas
+Gausi bent
+Prarasi apie {0} vertės. Bandyk mažesnę sumą ar kitą porą.
+## 750
+Pirma sutarčiai leidžiama naudoti tiksliai šią sumą, tada atliekamas veiksmas. Tinklo mokestis mokamas du kartus.
+1 žingsnis iš 2: laukiu leidimo…
+2 žingsnis iš 2: siunčiu…
+Laikyk, kad patvirtintum
+kaina pablogėjo, atnaujink keitimą
+Reikia Ethereum adreso
+Indėliai veikia Ethereum ir suderinamuose tinkluose.
+Palūkanos neįkeltos. Patikrink internetą ir vėl atidaryk puslapį.
+Dirba dabar
+Steikingas
+Indėliai dolerinėmis monetomis
+Palūkanos kinta ir negarantuojamos. Pinigai yra Lido ir Aave sutartyse: jei jas nulauš, juos galima prarasti.
+per metus
+ETH steikingas
+{0} indėlis
+Atidaryti Lido
+Išimti
+per metus pagal dabartines palūkanas
+Jau dirba: {0} {1}
+stETH išėmimas trunka nuo vienos iki kelių dienų. Paprasčiausia iškart pakeisti stETH į ETH skirtuke „Keitimas“. Arba pateik prašymą Lido svetainėje.
+Suma, {0}
+Galima tik {0}
+Galima {0}
+Per mėnesį
+Per metus
+Kaip tai veikia
+Tavo ETH padeda tvirtinti Ethereum blokus. Mainais gauni stETH, kurio kasdien šiek tiek daugėja.
+Kiti skolinasi monetas už užstatą ir moka palūkanas. Išimti gali bet kada, kol yra laisvų lėšų.
+Patikrink indėlį
+Patikrink išėmimą
+Pasenusi
+Nauja
+Dabartinė
+Siunčiama: {0}%
+Diegiama. Skhovok užsidarys, tada vėl jį atidaryk.
+Atnaujinti
+Pirmą kartą telefonas paprašys leisti diegti iš Skhovok. Piniginės ir nustatymai liks.
+Telefonas neleidžia Skhovok rodyti pranešimų.
+Gauti pinigai, mokėjimai ir keitimai
+Kai surinkta visa suma
+Kai išeina nauja versija
+Monetų kainos
+Nieko nestebiu
+Stebiu: {0}
+Programa tikrina maždaug kas 15 minučių. Jei telefonas taupo bateriją, pranešimas gali vėluoti.
+Atidaryk Skhovok ir sukurk piniginę
+Laikas:
+Rodyti sumą
+Slėpti sumą
+Likutis dar nežinomas
+## 800
+Suma paslėpta
+Tikrinu likutį
+Paliesk akį, kad rodytų
+Tinklas {0}. Paliesk, kad keistum
+Kortelės QR kodas, tinklas {0}
+Paliesk ir nustatyk tikslą
+Pasiekta!
+Sukaupta {0}
+Atnaujinti kainas
+Gaunu kainas
+Žalioji citrina
+Mėta
+Naktis
+Vyšnia
+Dangus
+Figūros
+Saulė
+Lygus
+Vėliava
+Telefonas
+Kompiuteris
+Kelionė
+Namai
+Dovana
+Mokslai
+Svajonė
+Samanos
+Pienas
+Rožinė
+Stiklas
+Aušra
+Brėžinys
+Suma, dienos pokytis ir mygtukai
+QR kodas, kad kiti atsiųstų tau pinigų
+Tikslas
+Kiek jau sukaupta
+Tavo ir įsimintos monetos
+Piniginės suma, dienos pokytis ir mygtukai: siųsti, gauti, skaityti
+Kiek sukaupta artimiausiam tikslui
+žodis|žodžiai|žodžių
+piniginė|piniginės|piniginių
+moneta|monetos|monetų
+adresas|adresai|adresų
+tinklas|tinklai|tinklų
+trln.
+mlrd.
+mln.
+~{0} s
+~{0} val.
+{0} s
+## 850
+5 m.
+Skhovok neturi paskyrų ir neseka. Žemiau esantys mazgai ir paslaugos mato tavo adresą ir IP, kai programa klausia likučio.
+Privatumo politika
+Tinklo mokestis išaugo kelis kartus, todėl niekas nepasirašyta. Bandyk dar kartą.
+Šio žetono nėra jokiame patikrintame sąraše. Klastotei galima duoti bet kokį pažįstamą pavadinimą.
+Skhovok negalėjo patikrinti, ką darys ši operacija. Patvirtink tik jei visiškai pasitiki svetaine.
+Kas pasikeis
+Niekas neišeis ir niekas neateis.
+Po to kontraktas {0} galės paimti tavo {1}.
+Atiduodi, o mainais nieko negauni. Jei to nenorėjai, atmesk.
+Keisti į {0}
+Keitimas į {0} tinkle {1} dar vyksta.
+Rodyti
+Be {1} negalima nei siųsti, nei keisti {0} tinkle {2}. Papildyti nereikia: užteks truputį to, ką jau turi.
+Nėra monetos mokesčiui
+Moneta mokesčiams
+Net kai mokesčiui nieko nėra
+Čia nepasiekiama
+Įjunk reikiamą tinklą nustatymuose.
+{0} jau piniginėje
+Keitimas nepavyko. Monetos grįžta į tavo adresą.
+Keitimas neįvyko, visos monetos liko tau. Gali bandyti dar kartą.
+Dabar tinkle {0} gali siųsti ir keisti.
+Paprastai kelios minutės. Puslapį gali uždaryti, keitimas baigsis pats.
+Paprastai iki minutės. Jei nepavyks, monetos liks tau.
+Nėra ko keisti į {0}
+TRON mokesčius ima tik TRX, todėl TRON žetonai patys sau nepadės. Tiks moneta iš kito tinklo arba truputis TRX.
+Reikia bet kurios kitos keičiamos monetos bent už kelis dolerius.
+Pirkti kortele
+{0} išeis iš tinklo {1}, kur turi kuo sumokėti mokestį. Jei keitimas nepavyks, monetos grįš į tavo adresą.
+Šiam keitimui {0} nereikia: mokestis bus išskaitytas iš {1}. Kitos tavo monetos neliečiamos.
+Ką atiduoti
+Dabar kaina nepalanki. Bandyk kitą sumą, kitą monetą arba kiek vėliau.
+Šiai monetai dabar reikia bent {0} dolerių. Rinkis didesnę sumą arba kitą monetą.
+Mokesčiui trūksta {0}. Iškeisk truputį to, ką turi, ir grįši prie šio pavedimo.
+Kitai piniginei ar biržai
+Kodas tik su adresu
+Šį kodą atidaro bet kurio telefono kamera: iškart Skhovok arba puslapyje, iš kurio jį galima atsisiųsti.
+Ne
+Leisti svetainei naudoti kamerą?
+{0} nori naudoti kamerą. Paprastai to reikia tapatybei patvirtinti.
+Suskleisti
+Kopijuoti nuorodą
+Atidaryti kitoje naršyklėje
+Puslapis neatsidarė
+Patikrink internetą ir bandyk dar kartą.
+Grįžti į puslapį
+Uždaryti puslapį
+Jei puslapyje nėra Google Pay, atidaryk jį kitoje naršyklėje: mygtukas yra trijų taškų meniu.
+Nukreipk kamerą į QR kodą
+## 900
+Galerija
+Žibintas
+Iškarpinė tuščia.
+Statistika
+Mėnuo
+Visas laikas
+Ši piniginė
+Visos piniginės
+Per šį laiką operacijų nebuvo
+Pasirink ilgesnį laikotarpį.
+Kol kas nėra ko skaičiuoti
+Išlaidos, mokesčiai ir mėgstamiausia moneta atsiras čia po pirmos operacijos.
+Tinklo mokesčiai
+Didžiausias pirkinys
+Kortele arba keitimu
+Mokesčiai pagal tinklus
+Kainų paslauga neatsakė, todėl kai kurių sumų gali trūkti.
+Operacijos be žinomos kainos: {0}. Į sumas jos neįeina.
+Istorija dar neperskaityta: {0}. Atidaryk tą piniginę minutei, ir ji taip pat bus įskaičiuota.
+Sumos skaičiuojamos operacijos dienos kainomis ir šiandienos valiutų kursu. Pervedimai tarp savų piniginių ir keitimai nėra išlaidos. Pirkimai kortele įsimenami nuo 1.21 versijos.
+Išleista
+Pervedimai {0}, mokesčiai {1}
+Išlaidos per laiką. Daugiausia: {0}
+Mėgstamiausia moneta
+Daugiausia yra buvę
+Likutis tą dieną
+Likučio grafikas
+Kam siunti dažniausiai
+paskutinį kartą {0}
+Mano statistika
+Paskutinės 30 dienų
+Paskutiniai 12 mėnesių
+Išsiųsta tam pačiam žmogui
+operacija|operacijos|operacijų
+kartas|kartai|kartų
+Seifas atidarytas
+{0} vėl galima išleisti.
+{0} yra seife, todėl operacija sustabdyta.
+Paprašyti pinigų
+Kodas arba nuoroda su paruošta suma
+Tikslai ir seifas
+Seife yra pinigų
+Įdėti į seifą
+Seifas
+Seife
+Atsidarys {0}
+Ką atidėti?
+Pasirink sumą ir laiką. Iki tol Skhovok neleis jos išsiųsti, iškeisti ar atiduoti svetainei.
+Atidarytas. Šiuos pinigus vėl galima išleisti.
+Atsidarys anksčiau: {0}
+## 950
+Liko: {0}
+Pašalinti iš sąrašo
+Atidaryti anksčiau
+Seifas veikia tik Skhovok programėlėje šiame telefone. Kas žino slaptą frazę, gali paimti pinigus per kitą piniginę. Ištrynus Skhovok seifas dings, o pinigai liks prie frazės.
+Pinigai atsilaisvins po paros: {0}. Tai laikas apsigalvoti arba pastebėti, kad tave skubina sukčiai.
+Atidaryti po paros
+Palikti uždarytą
+Šiek tiek {0} lieka už seifo mokesčiams.
+Kuriam laikui
+Para
+Savaitė
+Atsidarys
+Anksčiau pinigų nepaimsi.
+Jei pinigų prireiks anksčiau, seifas atsidarys praėjus parai po prašymo.
+Uždaryti seifą
+Dar {0} seife
+Tavęs prašo
+Kas prašo
+taip pasirašytas prašymas
+Mokėk tik jei pats tarėsi dėl šių pinigų. Prašyme gali būti bet koks vardas.
+Ši piniginė skirta tik peržiūrai. Pasirink kitą ir atidaryk prašymą iš naujo.
+Ši piniginė neveikia su {0}. Pasirink kitą ir atidaryk prašymą iš naujo.
+Tinklas {0} išjungtas nustatymuose.
+Atidaryti „Tinklai“
+Trūksta {0} {1}. Laisva turi {2}.
+Ko paprašyti
+Atsiųsk man {0} (tinklas {1}) per Skhovok. Viskas jau užpildyta:
+QR kodas, prašantis {0}
+Draugas nuskaito kodą kamera arba atidaro nuorodą. Jo Skhovok jau įrašyta moneta, suma ir tavo adresas, belieka patvirtinti. Be Skhovok atsidarys puslapis, kur jį galima atsisiųsti.
+Keisti sumą
+Paprašyti sumos
+Draugui viskas bus užpildyta
+Kiek paprašyti
+Draugas atsiųs tiksliai tiek {0}. Vertė gali šiek tiek pasikeisti.
+Rodyti kodą
+diena|dienos|dienų
+valanda|valandos|valandų
+minutė|minutės|minučių
+Atnaujink Skhovok
+Naujos versijos ir kūrėjo įspėjimai
+Skhovok naujienos
+Kūrėjo įspėjimai
+Naują prašymą galima pateikti praėjus savaitei po ankstesnio.
+Patvirtinta
+Skaičiuoti šį telefoną
+Įrenginio kodas
+Pavyzdžiui: radau klaidą, padėjau versti, papasakojau apie Skhovok
+Laikinai neprieinama
+Šį kartą ne
+Kartą per dieną: versija ir kalba. Be adresų, sumų ir kodo
+## 1000
+Atlygis
+Siųsti prašymą
+Išsiųsta tavo adresu
+Ačiū, kad padedi Skhovok.
+Kūrėjas pats sprendžia, kam ir kiek duoti, todėl atlygis negarantuotas. Jis matys šį tekstą, įrenginio kodą {0} ir tavo {1} adresą, o pagal adresą matyti likutis.
+Kūrėjas tai uždarė tavo telefonui. Savo pinigus gali išsiųsti bet kada.
+Kūrėjas tai laikinai išjungė, nes kažką taiso. Pinigai saugūs, siuntimas veikia.
+Kūrėjas jį skaito pats. Atsakymas ateis čia ir pranešimu.
+Kūrėjas pinigus siunčia pats, tai gali užtrukti kelias dienas.
+Prašymas išsiųstas
+Šiandien daug prašymų. Bandyk rytoj.
+Ši versija pasenusi. Atnaujink Skhovok iki {0} ir viskas veiks. Siųsti ir gauti galima ir dabar.
+Už ką atlygis
+Kur gauti
+Reikia piniginės su Ethereum arba Solana adresu.
+Už atlygį niekada nereikia mokėti ar sakyti frazės. Kas to prašo, tas sukčius.
+Ankstesnis prašymas dar laukia atsakymo.
+Už pagalbą Skhovok, sprendžia kūrėjas
+Skhovok neturi paskyrų. Kūrėjas mato tik bendrus skaičius: kiek telefonų, kokios versijos, kalbos ir šalys. Kai programa užlūžta, siunčiama tik vieta kode. Žemiau esantys mazgai ir paslaugos mato tavo adresą ir IP, kai programėlė klausia likučio.
+Iš kitos piniginės ar biržos
+Paliesk, kad atidarytum Skhovok
+Yra atsakymas į tavo prašymą
+Atlygis patvirtintas
+Atlygis išsiųstas
+Kūrėjo klausimas
+Kūrėjas atsakė
+Monetos ir NFT dabar čia: brauk iš kairės į dešinę
+Ačiū už atsakymą
+Tavo atsakymas
+Apklausa jau baigėsi.
+Parašyti kūrėjui
+Tai panašu į frazę arba raktą. Nerodyk jų niekam, net kūrėjui.
+Šiandien jau rašei tris kartus. Tęskime rytoj.
+Šiandien jau daug laiškų. Pabandyk rytoj.
+Šiuo metu laiškai nepriimami.
+Tavo laiškas
+Kūrėjas matys tekstą, įrenginio kodą {0}, Skhovok versiją ir kalbą. Atsakymas ateis čia ir kaip pranešimas.
+Kūrėjo atsakymas
+Pranešti apie klaidas
+Tik versija, Android ir vieta kode
+Yra atsakymas
+Klausimas, idėja ar klaida
+Paslauga, kuri ima mokestį {0}, dabar neatsako. Tavo pinigai saugūs, pabandyk kiek vėliau.
+Ankstesnė operacija dar kelyje. Palauk jos ir bandyk vėl.
+Tinklo {0} mokestis didesnis už šią sumą. Siųsk daugiau.
+Pranešimai
+Kol kas tylu
+Čia atsiras Skhovok žinutės: atnaujinimai, patarimai ir įspėjimai.
+Mokestį ≈ {0} ima tinklas, ne mes
+Pasieks ≈ {0}
+## 1050
+Mokesčiui nėra {0}, todėl jis bus paimtas iš tavo {1}. Tinklui {2} sumokės paslauga „Pimlico“. Skhovok neima nieko.
+Pirmas toks mokėjimas vieną kartą nustatys tavo adresą šiame tinkle. Raktas ir pinigai lieka pas tave.
+Šį mokestį ima tinklas {0}. Skhovok neima nieko.
+Gavėjas gaus
+Iš sumos
+Virš sumos
+Iš viso bus nurašyta
+Bus iškeista
+likutis lieka mokesčiui
+Šį NFT jau nupirko arba pašalino iš prekybos. Pasirink kitą.
+OpenSea neparduoda NFT šiam adresui. Tavo pinigai saugūs.
+Skhovok negalėjo patikrinti šio pirkimo, todėl jo nepasirašė. Tavo pinigai saugūs.
+NFT nupirktas
+Rasti kolekciją
+Kolekcijos
+Tokių kolekcijų dabar nėra.
+Kainos: {0}, {1}. OpenSea duomenys
+OpenSea duomenys
+nuo {0}
+Kolekcija
+Mažiausia kaina
+Parduota per 24 val.
+Savininkai
+Dabar parduodama
+Dabar niekas neparduodama
+Užsuk vėliau.
+Pirkti NFT
+Ši piniginė skirta tik peržiūrai ir negali pirkti.
+Reikia apie {0} tinkle {1} viena moneta: {2}.
+Nepakanka pinigų
+OpenSea mokestis jau įskaičiuotas į kainą
+Rodyti kitus
+Laikyk, kad pirktum
+Kaina šiek tiek pasikeitė. Patikrink naują sumą ir dar kartą palaikyk mygtuką.
+Rasti autorių
+Paveikslėliai neįsikėlė
+Brangesni
+Autoriai
+Pabandyk kitą pavadinimą.
+Atidaryti per visą ekraną
+Autorius
+Paveikslėlis patvirtintas
+Tavo paveikslėlį nupirko
+Paveikslėlis nepriimtas
+„{0}“ galima parduoti.
+NFT sukurtas
+Įkelk savo paveikslėlį
+Mano paveikslėliai
+Patvirtinta, galima parduoti
+Nustatyk kainą, o pinigai ateis tau
+## 1100
+Iš žmonių su Skhovok
+Tai tavo paveikslėlis.
+Visa suma tenka autoriui
+Tikrinama
+Nepriimta
+Liko vienas žingsnis
+Parduodama
+Parduota
+Nuimta iš prekybos
+Šiandien jau išsiuntei daug paveikslėlių. Pabandyk rytoj.
+Šiandien paveikslėlių jau per daug. Pabandyk rytoj.
+Kaina turi būti nuo 0,10 $ iki 100 000 $.
+Šis paveikslėlis netinka. Pasirink kitą.
+Kažkas pasikeitė. Atnaujink puslapį ir bandyk dar kartą.
+Tinklas dar nemato tavo paveikslėlio. Pabandyk po minutės.
+Patikrink pavadinimą ir vardą: be nuorodų ir ilgų kodų.
+Naujas paveikslėlis
+Parduok savo paveikslėlį
+Pats nupiešei ar nufotografavai? Atsiųsk, nustatyk kainą, ir po patikros jį bus galima nupirkti Skhovok. Pinigai ateis tiesiai į tavo piniginę.
+Šiame telefone nėra galerijos.
+Siųsti patikrai
+Išsiųsta. Atsakymas ateis pranešimu.
+Pasirinktas paveikslėlis
+Pasirinkti paveikslėlį
+Pavadinimas
+Autorius: vardas, kurį matys visi
+Kaina doleriais
+Pirkėjas moka USDT arba USDC. Viskas tavo, Skhovok nieko neima.
+Siųsk tik tai, ką sukūrei pats. Svetimi darbai, intymūs vaizdai ir smurtas nebus priimti. Patvirtintas paveikslėlis liks tinkle visam laikui ir niekas negalės jo ištrinti.
+Kūrėjas pats peržiūri kiekvieną paveikslėlį. Kai jis atsakys, gausi pranešimą.
+Kūrėjas neįleido šio paveikslėlio į rinką.
+Pinigai atėjo į tavo piniginę. Pažiūrėk istorijoje.
+Paveikslėlį rinkoje mato visi. Kai jį nupirks, {0} ateis į tavo piniginę.
+Nuimti iš prekybos
+Paveikslėlis jau tinkle. Liko pateikti jį pardavimui.
+Patvirtinta! Dabar paveikslėlis taps NFT tavo piniginėje ir jį bus galima nupirkti.
+Pateikti pardavimui
+Atidaryk piniginę, kuria sukūrei šį paveikslėlį.
+Kad paveikslėlis būtų įrašytas į tinklą, reikia šiek tiek USDT, USDC arba ETH viename iš tinklų: Base, Arbitrum, Optimism arba Ethereum.
+1 žingsnis iš 3: įrašau paveikslėlį į tinklą…
+2 žingsnis iš 3: leidžiu pardavimą…
+3 žingsnis iš 3: dedu į rinką…
+Laikyk, kad nuimtum
+Laikyk, kad pateiktum
+Paveikslėlis rinkoje
+Tinklas mokestį ima du kartus: už paveikslėlio įrašymą ir už leidimą parduoti. Antrasis daug mažesnis.
+Santaupos
+Dirba {0}
+Tavo pinigai dirba
+Iki {0} per metus, palūkanos kinta
+## 1150
+Monetos, kurios neša palūkanas
+Atidėk sumą tam tikram laikui
+Užrakinta: {0}
+Archyvas
+Archyvas tuščias
+Čia pateks pasiekti tikslai, atsidarę seifai ir atsiimti indėliai.
+Pasiekti tikslai
+Atsidarę seifai
+Atsidarė {0}
+Atsiimti indėliai
+Tiek jau turi. Įvesk didesnę sumą
+{0} autoriui, {1} „Skhovok“
+Pirkėjas moka USDT arba USDC. „Skhovok“ pasiima {0} kainos.
+Gausi {0}. Likusi dalis, {1}, yra „Skhovok“ mokestis.
+„Skhovok“ nemokamas ir be reklamų. Jis gyvena iš {0} keitimų ir {1} čia parduotų paveikslėlių. Jei nori, padėkok bet kokia suma.
+Maršrutus randa LI.FI. Jo ir „Skhovok“ mokesčiai jau įskaičiuoti į tai, ką gausi.
+„Skhovok“ mokestis, {0}
+PIN, kopija, svetainės
+Valiuta, kontaktai, tinklai
+Piktograma, tema, kalba
+Pinigai, tikslai, kainos
+Rašyti
+Klausimas ar klaida
+Už pagalbą Skhovok
+Apie Skhovok, versija {0}
+Padėkoti
+Kopijuoti adresą
+Mano padėka
+Turi {0}
+Kas naujo
+Leidimai
+Pranešimai, kamera ir kita telefono nustatymuose
+{0} žingsnis iš {1}
+Kamera
+Pranešiu, kai ateis pinigų, baigsis pervedimas ar pasirodys naujinimas.
+QR kodams nuskaityti. Kamera niekada neįsijungia pati.
+Kad naujos versijos būtų diegiamos tiesiai iš Skhovok. Telefonas atvers savo nustatymus: įjunk ten jungiklį ir grįžk čia.
+Tuščios: {0}

@@ -1,0 +1,1188 @@
+{0} está à espera
+Abre o Skhovok para ver o pedido
+Usar PIN
+Criador do Skhovok
+A atualização não passou na verificação e não foi instalada.
+Falha ao baixar. Verifica a internet e tenta de novo.
+Skhovok atualizado
+Agora tens a versão {0}. Toca para abrir.
+A versão {0} está pronta
+Tens a {0}. Toca para instalar.
+Não há espaço suficiente no telefone.
+O telefone não aceitou a atualização. Tenta de novo.
+{0}: valor atingido
+O preço está acima de {0}
+O preço está abaixo de {0}
+Recebido {0}
+Recebido {0} {1}
+Enviado 
+Troca concluída
+Para {0}. O recibo está pronto
+O recibo está pronto
+A transação falhou
+{0} continua contigo. A rede pode ter cobrado a taxa.
+Meta atingida: {0}
+Parabéns!
+A soma toda está lá: {0}
+Saiu a versão {0}
+Tens a {0}. Toca para atualizar.
+Entradas e saídas de dinheiro
+Atualizações
+Metas
+Preços
+Pedidos de sites
+Copiado
+Não há navegador para abrir a página
+~{0} min
+Hoje
+Ontem
+Não há {0} suficiente para a taxa da rede {1}. Carrega {0} e tenta de novo.
+O saldo não cobre o valor e a taxa.
+O contrato rejeitaria esta operação
+Muito pouco. O mínimo desta rede é {0}.
+Deixa pelo menos {0} na conta ou envia tudo.
+Este token não pode ser enviado para esse endereço.
+A rede não aceitou
+Não há rota para este par e valor agora. Tenta outro valor ou token.
+O serviço está ocupado. Tenta daqui a um minuto.
+O serviço respondeu com o erro {0}. Tenta de novo.
+A resposta do serviço falhou na verificação de segurança e a operação foi parada.
+Sem ligação. Verifica a internet e tenta de novo.
+Algo correu mal. Tenta de novo.
+Ethereum e compatíveis
+Pronto: {0} {1} confirmado
+A transação {0} falhou
+Fechar
+Voltar
+A carregar
+Limpar
+Ninguém troca USDC por esta moeda agora. Tenta mais tarde.
+Comprar 
+Comprar USDC
+Comprar ETH
+Trocar por 
+Comprar mais USDC
+A obter o preço…
+Por 
+À procura de um caminho…
+A troca custa 
+menos de um cêntimo
+. A taxa de cartão da Mercuryo é à parte.
+Esta moeda não pode ser comprada através de USDC.
+Tentar de novo
+USDC com cartão
+Tens 
+Na Base, compra na Mercuryo
+Um pouco de ETH para a taxa
+Já lá está
+A app tira-o do USDC
+Chega na rede 
+Esta troca perde muito. Tenta um valor maior ou outra moeda.
+Para enviar ou vender {0} depois, vais precisar de um pouco de {1} na {2}.
+Trocar o {0} que tens
+Sem cartão, 
+Feito
+Agora
+Depois
+A minha carteira
+O meu cartão
+Meu código QR
+Definições do cartão
+Partilhar
+Copiar
+Um endereço para estas redes: {0}. 
+Só para a rede {0}. 
+O saldo está oculto: um amigo no Skhovok não o verá. Com um endereço ninguém pode tirar nada.
+Quem ler o cartão vê o saldo do endereço, mas não pode tirar nada.
+Código QR de {0}
+ e mais
+Nome no cartão
+Visto por quem recebe o teu cartão
+Mostrar o saldo
+Quem ler o cartão no Skhovok não o verá. Na blockchain um endereço é público e as imagens já enviadas não mudam.
+Visto por todos os que leem o cartão
+Cor
+Fundo
+O endereço {0} está verificado
+A WalletConnect não conseguiu verificar o endereço. Confirma que abriste tu mesmo {0}.
+O pedido não veio de {0}, embora o site o diga. Parece falso.
+O endereço não coincide
+Este site foi denunciado como burla. Rejeita o pedido.
+Site fraudulento
+À espera do site…
+Não ligado
+O código expirou ou já foi usado. Recarrega o site e lê um novo.
+O site usa a WalletConnect versão 1, que já não funciona.
+A WalletConnect recusou a ligação. Verifica a data e a hora do telefone.
+Sem ligação à WalletConnect ou ao site. Verifica a internet e tenta de novo.
+Percebi
+Ligar a carteira?
+O site precisa de uma rede que o Skhovok não tem ou está desligada. Vê Definições → Redes.
+Precisas de uma carteira com endereço Ethereum que possa assinar.
+Carteira
+Redes: 
+O site verá o endereço, o saldo e o histórico. Não pode gastar sem a tua aprovação.
+Rejeitar
+Ligar mesmo
+Ligar apesar do risco
+Ligar
+Ligar um site
+No site carrega em Connect wallet, escolhe WalletConnect e lê o código.
+Ler o código
+Ou cola um link wc:
+Isto não é um link WalletConnect.
+Colar
+Assinar a mensagem?
+Dar permissão?
+Enviar?
+Aprovar a transação?
+Este texto não é legível. Assina só se confias totalmente no site.
+Esta assinatura pode deixar o site levar os teus tokens sem outra transação. Verifica quem recebe e quanto.
+sem limite
+Permissão para gastar
+Destinatário
+O contrato poderá levar todos os teus {0} a qualquer momento, até os futuros. Aceita só em sites de confiança.
+O contrato {0} vai controlar todos os teus NFT desta coleção. É assim que muitas vezes se roubam NFT.
+Envias
+Para
+Enviado com a chamada
+Contrato
+Rede de teste
+Rede
+Segura
+Assinar
+Mostrar menos
+Mostrar tudo
+{0} de {1} introduzidos
+Impressão digital ou rosto
+Apagar
+Demasiadas tentativas. Espera 
+{0} min
+A biometria do telefone mudou. Introduz o PIN e volta a ligá-la nas definições.
+PIN errado. 
+Tentativas restantes: {0}
+Bem-vindo de volta
+Introduz o PIN para abrir a carteira
+Confirma que és tu
+Skhovok
+Moedas a cair no esconderijo
+A tua cripto.\nAs tuas chaves.
+As chaves são criadas e ficam só neste telefone. Sem registo.
+Criar uma carteira
+Já tenho uma
+Novo PIN
+Escolhe um PIN
+6 dígitos. Abre a app e confirma pagamentos.
+Esse PIN é fácil de adivinhar. Escolhe outro.
+Repete o PIN
+Os PIN são diferentes. Começa de novo.
+Abrir com impressão digital ou rosto?
+É mais rápido. O PIN continua a funcionar.
+Ligar
+Agora não
+Ligar biometria
+Principal
+Carteira {0}
+Nova carteira
+Criar
+Nome
+Tamanho da frase de recuperação
+12 palavras
+24 palavras
+A seguir verás as palavras que abrem esta carteira em qualquer telefone. Prepara papel e caneta.
+Uma carteira tem endereços de Bitcoin, Ethereum e redes compatíveis, Solana e TRON.
+Não foi possível ler o ficheiro.
+“{0}” não é uma palavra BIP-39. Verifica a ortografia.
+Para já {0}. Uma frase tem 12, 15, 18, 21 ou 24.
+A soma de verificação não bate certo. Verifica a ordem das palavras.
+Isto não parece um endereço {0}.
+Já adicionado: {0}.
+Carteira recuperada
+Carteira adicionada
+A seguir o endereço
+A palavra-passe não serve para este ficheiro.
+O ficheiro não tem carteiras.
+Recuperado: {0}
+Isto não é uma cópia do Skhovok.
+Esta chave não funciona. Confirma que a copiaste toda.
+Adicionar existente
+Seguir
+Adicionar
+Recuperar
+Frase
+Chave
+Endereço
+Ficheiro
+Palavras separadas por espaços
+Escreve a tua frase só aqui. Nenhum apoio a vai pedir.
+Chave privada
+Formato WIF, começa por K ou L
+Texto base58
+64 caracteres hexadecimais
+Vês o saldo e o histórico, mas não podes enviar.
+Escolhe um ficheiro de cópia
+Ficheiro escolhido
+Costuma chamar-se skhovok-backup.json
+Não há app de ficheiros neste telefone.
+Palavra-passe da cópia
+Mostrar o segredo
+Frase de recuperação
+Anotada, testa-me
+Fazer depois
+Quem vir isto pode levar o dinheiro todo. Escreve em papel, não tires fotos. Sem a tua nota não há recuperação.
+Frase guardada. A tua carteira está segura.
+Teste rápido
+Terminar
+Que palavra é a número {0}?
+Certo
+Errado
+O teu cartão
+Cartão
+Enviar
+“{0}” tem outro endereço nos teus contactos. Confirma de quem é o cartão antes de enviar.
+Este é o endereço da carteira que estás a usar.
+Esta é a tua carteira “{0}”.
+A carteira atual é só de leitura e não pode enviar.
+Não foi possível carregar o saldo.
+Sem resposta de {0}. Pode haver mais lá.
+Editar contacto
+Guardado como “{0}”
+Guardar nos contactos
+O cartão fica contigo
+Copiar endereço
+Partilhar o cartão
+Moedas no cartão
+Cartão sem nome
+O dono ocultou o saldo
+Esta rede está desligada nas definições
+A carregar o saldo
+Saldo desconhecido
+Saldo
+Obter ETH por 0,5 USDC
+O preço está mau agora. Tenta um pouco mais tarde.
+A troca não aconteceu e todo o teu USDC continua teu. Podes tentar de novo.
+ETH para taxas
+Segura para trocar
+Confirmar a troca
+O ETH está na tua carteira
+Agora podes enviar e vender USDC.
+À espera de ETH
+Normalmente menos de um minuto. Se falhar em meia hora, o USDC fica contigo.
+Dás
+Recebes cerca de
+Pelo menos
+Taxa de rede
+já incluída
+Trocado por
+Já tens ETH na {0}, esta troca não é precisa.
+Precisas de pelo menos 0,5 USDC na {0}.
+Esta troca não precisa de ETH. A permissão cobre só estes 0,5 USDC, o resto não é tocado.
+ de 
+Definir uma meta
+Atingida
+Nova meta
+Para que estás a poupar?
+Dá um nome e um valor. O Skhovok conta o que há e o que falta.
+{0}% poupado
+Meta atingida. Parabéns!
+Os valores estão ocultos
+À espera da taxa
+Falta: 
+. A data era {0}
+. Até {0} são precisos {1} por semana
+Várias metas podem contar o mesmo dinheiro. 
+O dinheiro fica na carteira e pode ser gasto a qualquer momento. O valor varia com os preços.
+Editar a meta
+Para quê
+Quanto, {0}
+Escreve o valor em números
+O que contar
+A carteira toda
+Até quando
+Sem data
+Um mês
+3 meses
+6 meses
+Um ano
+Guardar
+Eliminar a meta
+Enviado
+Recebido
+Troca por {0}
+Permissão ao contrato
+Staking
+Depósito
+Levantamento
+NFT enviado
+Cancelamento
+Ação da app
+À espera de confirmação
+Não copies este endereço
+Falhou
+Pendente
+De 
+Para 
+À procura das tuas transferências
+A primeira vez demora até um minuto. Aparecem aqui sozinhas.
+O serviço de histórico não respondeu: {0}. Não quer dizer que não houve transferências, e o saldo não é afetado.
+O histórico está incompleto: {0}. Algumas transferências não puderam ser lidas.
+Ainda sem histórico
+Entradas, pagamentos e trocas vão aparecer aqui.
+Todo o histórico
+Histórico
+Tudo
+Entradas
+Saídas
+Trocas
+Mercado
+Troca
+Mudar de carteira
+Ler QR
+Definições
+Mostrar valores
+Ocultar valores
+Valores ocultos. Toca para mostrar
+ em 24 h
+A verificar o saldo…
+Saldo desconhecido: sem ligação
+O total de todos os ativos estará aqui
+Carregar
+Receber
+Render
+Da última vez o Skhovok fechou por causa de um erro. O dinheiro está seguro. Um relatório ajuda a corrigi-lo.
+Mostrar o relatório
+Enquanto a frase não estiver anotada, perder o telefone é perder o dinheiro.
+Guarda a tua frase
+Fazer agora
+Para enviar ou trocar {0} precisas de um pouco de {1} na {2}.
+Adicionar 
+Só leitura: não há aqui chave para este endereço.
+Sem resposta de {0}. A mostrar os últimos valores conhecidos.
+Atualizar
+Ativos
+moedas e NFT
+Gerir lista
+Moedas
+Outros
+Composição: 
+Carteiras
+Endereços da carteira
+Às carteiras
+ · só leitura
+Endereços de {0}
+Os meus endereços
+Gerir
+Toca num endereço para o copiar
+{0} e mais {1}
+O endereço Ethereum também funciona em: {0}.
+Alertas de preço
+Procurar uma moeda
+Os preços não carregaram
+A obter os preços…
+Populares
+As minhas moedas
+Minhas e guardadas
+Todas as moedas
+numa semana
+em 24 h
+Maiores
+A subir
+A descer
+Nada encontrado
+Tenta outro nome ou símbolo.
+A procurar…
+Nenhuma das grandes moedas está a subir agora.
+Nenhuma das grandes moedas está a descer agora.
+Preços de {0}, {1}. Dados da CoinGecko
+Dados da CoinGecko
+Remover {0} das guardadas
+Guardar {0}
+em 24 horas
+num mês
+num ano
+em 5 anos
+Gráfico do preço, variação {0}
+Sem gráfico para este período
+Dia
+Sem.
+Mês
+Ano
+Alerta de preço
+Comprar
+O preço não carregou
+Tens
+Alertas
+Acima de 
+Abaixo de 
+Aqui só podes seguir esta moeda: o Skhovok ainda não suporta a rede dela.
+Mínimo e máximo 24 h
+Máximo histórico
+Capitalização
+N.º {0} entre as moedas
+Volume 24 h
+Alerta de preço de {0}
+Agora {0}
+Preço, {0}
+O alerta dispara uma vez
+Quando o preço subir a este nível
+Quando o preço descer a este nível
+O preço é verificado a cada 15 minutos, mais ou menos
+Mais
+Copiar endereço do contrato
+Ocultar da lista
+É uma rede de teste. As moedas não têm valor, boas para praticar.
+Ainda sem NFT
+As coleções aparecem em carteiras com endereço Ethereum.
+Quando receberes um na Ethereum ou rede compatível, aparece aqui.
+ID do token
+Enviar NFT
+Segura para enviar
+Endereço do destinatário
+Não é um endereço Ethereum.
+Ler
+Pagamento
+Entrada
+Confirmado pela rede
+Ainda não confirmado
+≈ {0} na altura
+Data
+De
+ID da transação
+Feito no Skhovok com dados da rede {0}. Não é um documento bancário.
+Recibo
+Recibo guardado
+Não foi possível gravar o ficheiro
+Não foi possível partilhar
+Guardar PDF
+Não há app de ficheiros neste telefone. Usa “Partilhar”.
+Isto é um link para um site, não um endereço.
+Este código não tem um endereço de carteira.
+Não há código QR nesta imagem.
+É preciso acesso à câmara
+Ou escolhe da galeria uma captura com um código QR.
+Permitir câmara
+Escolher da galeria
+Não há galeria neste telefone. Aponta a câmara ao código.
+O que enviar
+Sem moedas para este endereço
+Só aceita moedas {0}.
+Ainda nada para enviar
+Primeiro carrega a carteira.
+Nome não encontrado.
+Este é um endereço {0}. {1} precisa de um endereço {2}.
+O endereço está errado. Confirma que o copiaste todo.
+Destinatário
+Seguinte
+Endereço ou nome .eth
+Endereço {0}
+Contactos
+As minhas carteiras
+Recentes
+Valor
+É mais do que tens
+Disponível
+Tempo
+Mais barato
+Normal
+Mais rápido
+Rever
+Confirmar o pagamento
+Este endereço parece um que conheces, {0}, mas o meio é diferente. É assim que os burlões falsificam endereços. Compara-o todo.
+Possível falsificação
+Este é o teu próprio endereço.
+Este endereço é um contrato. Se não for uma bolsa ou app conhecida, as moedas podem ficar lá presas para sempre.
+Nunca enviaste para aqui. As transferências não se desfazem, por isso confirma o endereço.
+A taxa paga-se em ETH e ainda não tens. Troca meio dólar de USDC e volta aqui.
+Cancelar a operação
+Acelerá-la
+Confirmado
+À espera da rede
+Parece spam. Não sigas links no nome do token nem copies este endereço.
+Demora muito? Aumenta a taxa ou cancela antes de a rede aceitar.
+Acelerar
+Cancelar
+Quando
+Taxa
+Copiar ID da transação
+Adicionar aos contactos
+Enviar de novo
+O que receber
+Moeda ou rede
+Receber {0}
+Envia para aqui só {0} na {1}. Moedas de outra rede podem perder-se.
+ no Skhovok
+Proteção
+PIN e biometria
+Bloqueio automático, controlo de pagamentos
+Cópia de segurança
+Todas as carteiras num ficheiro cifrado
+Sites ligados
+Dinheiro
+Moeda
+Redes
+App
+Aspeto
+Ícone, tema, cores, movimento
+Widgets
+Saldo, cartão, meta e preços no ecrã inicial
+Idioma
+Como o telefone: 
+Notificações
+Dinheiro, metas, novidades, preços
+Ocultar spam
+Tokens desconhecidos e transferências vazias no histórico
+Ocultar saldos pequenos
+Ativos abaixo de 1 $
+Sobre e atualizações
+Saiu a versão {0}, tens a {1}
+Versão {0}
+Tema
+Sistema
+Claro
+Escuro
+Cores
+Carvalho
+Ameixa
+Mar
+Sorveira
+Tinta
+Fundo
+Movimento
+Vibração
+Ícone da app
+Muda assim que fores ao ecrã inicial. Se o ícone desaparecer de lá, arrasta-o de novo da lista de apps.
+De imediato
+Após um minuto
+Após 5 minutos
+Após uma hora
+Mudar PIN
+PIN atual
+Para abrir e confirmar
+Primeiro adiciona uma impressão digital ou rosto nas definições do telefone
+Bloqueio automático
+Confirmar cada pagamento
+PIN ou biometria antes de enviar
+Desligar a confirmação
+Bloquear capturas de ecrã
+Frases e chaves estão sempre protegidas
+Bloquear agora
+Apagar tudo neste telefone
+Quando pedir o PIN depois de saíres da app
+Apagar todas as carteiras
+Apagar
+Manter
+Apagar todas as carteiras?
+As chaves desaparecem deste telefone. Só uma frase ou um ficheiro de cópia pode devolver o dinheiro.
+\n\nFrase não guardada: 
+Cópia guardada
+Guardar ficheiro
+Criar uma cópia
+O ficheiro tem todas as carteiras e contactos. Guarda-o no Google Drive ou num computador: sem a palavra-passe não abre nada.
+Palavra-passe
+Pelo menos 10 caracteres
+Repete a palavra-passe
+As palavras-passe são diferentes.
+Uma palavra-passe esquecida não se recupera. A frase em papel continua a ser o mais seguro.
+Nó próprio
+Para praticar
+Rede de teste Sepolia
+Moedas grátis sem valor
+Nós próprios
+Predefinido
+Nó {0}
+Endereço RPC
+O nó não respondeu. É preciso um endereço https.
+Este nó pertence a outra rede.
+Usar o predefinido
+Sem alertas
+Abre uma moeda no separador Mercado e toca no sino.
+Desligar {0}
+Sem ligações
+Os sites que veem o teu endereço aparecem aqui.
+Desligar oculta o teu endereço, mas não retira permissões de tokens. Vê-as em revoke.cash.
+Abrir
+Sobre o Skhovok
+Para se instalarem sozinhas, permite uma vez que o Skhovok instale atualizações.
+Permitir
+Atualizar automaticamente
+A nova versão instala-se com a app fechada
+Verificar agora
+Tens a versão mais recente
+Saiu uma atualização
+Relatório de erros
+Se a app fechou sozinha
+O Skhovok não tem contas nem rastreio. Para saber de uma versão nova, a app lê um ficheiro e nada diz sobre ti. Os nós e serviços abaixo veem o teu endereço e IP quando a app pede o saldo.
+De onde vêm os dados
+Preços e gráficos
+Mercado e logótipos
+Nós de blockchain
+Histórico das redes Ethereum
+Ligação a sites
+Depósitos
+O código ainda não teve uma auditoria independente. Começa com valores pequenos.
+Licenças
+Só linhas técnicas: quando e onde a app fechou. Sem endereços, valores, frases ou chaves. Só você pode enviar o relatório completo.
+Frase guardada
+Frase ainda por guardar
+Só leitura
+Criar nova
+Com a sua própria frase de recuperação
+Frase, chave, endereço ou ficheiro de cópia
+Usar esta carteira
+Símbolo
+Símbolo {0}
+Endereços
+Segredos
+Guardado
+Anota-a agora
+Endereço Solana
+Caminho {0}
+Remover deste telefone
+As carteiras calculam o endereço Solana de formas diferentes. Se o saldo parecer vazio após a mudança, escolhe o outro caminho.
+Phantom, Solflare e outras
+Remover {0}
+Remover
+Remover {0}?
+O endereço só sai da lista.
+O dinheiro fica na blockchain. Só a frase ou a chave podem recuperar a carteira.
+A frase desta carteira não está guardada. Se a removeres, o dinheiro perde-se para sempre.
+Lista de ativos
+Adicionar token
+Token ou rede
+Adicionar outro token
+Bitcoin não tem tokens
+Escolhe uma carteira com outra rede.
+Nome ou endereço do contrato
+Colar endereço
+Procura pelo nome ou cola o endereço do contrato do site oficial do projeto. As falsificações podem ter o mesmo nome.
+Não encontrado
+Verifica a rede e o endereço.
+{0} adicionado
+ · não verificado
+Já está na lista
+Adicionar contacto
+Ainda sem contactos
+Guarda um endereço com um nome para não o verificares sempre.
+Novo contacto
+Contacto
+O endereço está errado.
+{0}: guardado
+Eliminar contacto
+Apoiar o criador
+O Skhovok é grátis e sem anúncios
+Obrigado por estares aqui
+O Skhovok é grátis, sem anúncios nem taxas próprias. Se te foi útil, podes agradecer com qualquer valor.
+Quanto
+Com quê
+Nenhuma moeda desta carteira vale tanto. Escolhe menos ou copia um endereço abaixo.
+Ou copia um endereço
+{0} e redes compatíveis
+É voluntário e não muda nada na app. Uma transferência não se desfaz.
+Como o telefone
+Os valores estão agora ocultos em toda a app
+O ecrã inicial vê-se sem o PIN
+Segura um espaço vazio do ecrã inicial, escolhe Widgets e procura Skhovok.
+O telefone recusou. Segura um espaço vazio do ecrã inicial e escolhe Widgets.
+Para redimensionar um widget, segura-o e arrasta a borda.
+Vender
+O endereço é copiado por ti. No site, é só colar.
+Ainda nada para vender
+As moedas da tua carteira vão aparecer aqui.
+Nada para comprar aqui
+Não há nada à venda para as redes desta carteira.
+Para enviar {0} depois precisas de um pouco de {1} na {2}. É melhor comprá-lo primeiro.
+Escolher 
+Na UE, {0} normalmente não se vende com cartão. Se o site não tiver, compra USDC e troca.
+Enviar USDC para venda exige um pouco de ETH para a taxa. Obtém-no primeiro aqui, depois vende o resto.
+O dinheiro vai para um cartão em $ ou €. Na primeira vez a Mercuryo pede para confirmares a identidade.
+Paga com um cartão em $ ou €, ou com Google Pay. Um banco ucraniano provavelmente recusará um cartão em hryvnias.
+Primeiro guarda a tua frase
+Se o telefone se perder, só estas palavras devolvem o dinheiro. Anotá-las leva um minuto.
+Carregar mesmo assim
+No site, toca em “Vender”
+Muda a moeda no site
+mudar para
+ com a marca {0}
+A Mercuryo abre na compra. Muda para “Vender” em cima.
+Muda para “Vender” em cima. Depois toca em BTC e escolhe {0}.
+A Mercuryo abre sempre com BTC. Toca em BTC e escolhe {0}. O endereço não serve para outra moeda.
+Para vender tudo, cola o valor {0}. É copiado por ti.
+Ainda não tens {0} na {1}. Sem isso não é possível enviar {2}.
+Percebi, abrir
+Mais 
+Mais moedas
+Precisas de outra? Procura no Mercado, lá também há “Comprar”.
+Ao Mercado
+Comprar outra moeda
+Já na tua carteira
+À espera de {0}
+Assim que a Mercuryo enviar as moedas, aparecem aqui.
+Copiar o endereço de novo
+Abrir a Mercuryo de novo
+A Mercuryo deu um endereço?
+Copia-o no site e envia daqui exatamente o valor que mostra.
+Copiar o valor total
+Lá: “Vender”, moeda 
+A rede no site tem de ser {0}, ou as moedas perdem-se.
+As trocas não estão disponíveis aqui
+Esta carteira é só de leitura.
+As trocas funcionam na Ethereum e redes compatíveis. Escolhe uma carteira com esse endereço.
+Tens 
+Valor em {0}
+Recebes
+Inverter
+Taxa de câmbio
+Rota
+Desvio permitido
+Alterar
+Perdido em câmbio e taxas
+Introduz um valor
+Não há {0} suficiente
+Rever troca
+A LI.FI encontra as rotas. A taxa já está no valor, o Skhovok não acrescenta nada.
+Se o preço mudar mais do que isto, a troca falha e a taxa de rede é gasta.
+Escolher um token
+Nome, símbolo ou endereço do contrato
+Token não encontrado
+Verifica a rede ou cola o endereço do contrato.
+tudo
+Recebes pelo menos
+Vais perder cerca de {0} do valor. Tenta um valor menor ou outro par.
+Primeiro o contrato é autorizado a usar exatamente este valor, depois a ação é feita. A taxa de rede paga-se duas vezes.
+Passo 1 de 2: à espera da permissão…
+Passo 2 de 2: a enviar…
+Segura para confirmar
+o preço piorou, atualiza a troca
+É preciso um endereço Ethereum
+Os depósitos funcionam na Ethereum e redes compatíveis.
+As taxas não carregaram. Verifica a internet e reabre esta página.
+A trabalhar agora
+Staking
+Depósitos em moedas de dólar
+As taxas variam e não são garantidas. O dinheiro está em contratos da Lido e da Aave: se forem atacados, pode perder-se.
+por ano
+Staking de ETH
+Depósito de {0}
+Abrir Lido
+Levantar
+por ano à taxa atual
+Já a trabalhar: {0} {1}
+Levantar stETH demora de um a vários dias. O mais fácil é trocar stETH por ETH no separador Troca, é imediato. Ou faz o pedido no site da Lido.
+Valor, {0}
+Só {0} disponível
+{0} disponível
+Num mês
+Num ano
+Como funciona
+O teu ETH ajuda a confirmar blocos da Ethereum. Em troca recebes stETH, cuja quantidade cresce um pouco todos os dias.
+Outras pessoas pedem as moedas emprestadas com garantia e pagam juros. Podes levantar a qualquer momento enquanto houver fundos livres.
+Rever depósito
+Rever levantamento
+Desatualizada
+Nova
+Atual
+A baixar: {0}%
+A instalar. O Skhovok vai fechar, abre-o de novo depois.
+Atualizar
+Na primeira vez o telefone pede para permitir instalações do Skhovok. Carteiras e definições ficam como estão.
+O telefone não deixa o Skhovok mostrar notificações.
+Entradas, pagamentos e trocas
+Quando a soma toda estiver lá
+Quando sair uma versão nova
+Preços das moedas
+Nenhuma seguida
+A seguir: {0}
+A app verifica a cada 15 minutos, mais ou menos. Se o telefone poupa bateria, o aviso pode chegar mais tarde.
+Abre o Skhovok e cria uma carteira
+Em 
+Mostrar o valor
+Ocultar o valor
+Saldo ainda desconhecido
+O valor está oculto
+A verificar o saldo
+Toca no olho para mostrar
+Rede {0}. Toca para mudar
+Código QR do cartão, rede {0}
+Toca para definir uma meta
+Atingida!
+{0} poupado
+Atualizar os preços
+A obter os preços
+Lima
+Menta
+Noite
+Cereja
+Céu
+Formas
+Sol
+Liso
+Bandeira
+Telefone
+Computador
+Viagem
+Casa
+Presente
+Estudos
+Sonho
+Musgo
+Leite
+Rosa
+Vidro
+Aurora
+Projeto
+Total, variação do dia e botões
+Um código QR para te enviarem dinheiro
+Meta
+Quanto já foi poupado
+As tuas moedas e as guardadas
+Total da carteira, variação do dia e botões para enviar, receber e ler
+Quanto foi poupado para a meta mais próxima
+palavra|palavras
+carteira|carteiras
+moeda|moedas
+endereço|endereços
+rede|redes
+T
+mM
+M
+~{0} s
+~{0} h
+{0} s
+5 a.
+O Skhovok não tem contas nem rastreio. Os nós e serviços abaixo veem o teu endereço e IP quando a app pede o saldo.
+Política de privacidade
+A taxa da rede multiplicou-se, por isso nada foi assinado. Tenta novamente.
+Este token não está em nenhuma lista verificada. Uma falsificação pode ter qualquer nome conhecido.
+O Skhovok não conseguiu verificar o que esta operação faz. Aprova-a só se confias totalmente no site.
+O que vai mudar
+Nada sai e nada entra.
+Depois disto, o contrato {0} poderá levar os teus {1}.
+Dás e não recebes nada em troca. Se não era essa a intenção, recusa.
+Trocar por {0}
+A troca por {0} em {1} ainda está a decorrer.
+Mostrar
+Sem {1} não dá para enviar nem trocar {0} em {2}. Não precisas de carregar: basta um pouco do que já tens.
+Sem moeda para a taxa
+Moeda para taxas
+Mesmo sem nada para pagar a taxa
+Indisponível aqui
+Ativa a rede necessária nas definições.
+{0} já está na tua carteira
+A troca falhou. As moedas estão a voltar para o teu endereço.
+A troca não aconteceu e todas as moedas continuam tuas. Podes tentar novamente.
+Agora podes enviar e trocar em {0}.
+Normalmente alguns minutos. Podes fechar esta página; a troca termina sozinha.
+Normalmente menos de um minuto. Se falhar, as moedas ficam contigo.
+Nada para trocar por {0}
+A TRON só cobra taxas em TRX, por isso os tokens TRON não se conseguem ajudar sozinhos. Serve uma moeda de outra rede ou um pouco de TRX.
+É preciso qualquer outra moeda que possa ser trocada e valha pelo menos alguns dólares.
+Comprar com cartão
+{0} sai de {1}, onde podes pagar a taxa. Se a troca falhar, as moedas voltam para o teu endereço.
+Esta troca não precisa de {0}: a taxa é descontada de {1}. O resto das tuas moedas não é tocado.
+O que entregar
+O preço está mau agora. Tenta outro valor, outra moeda ou um pouco mais tarde.
+Esta moeda exige agora pelo menos {0} dólares. Escolhe um valor maior ou outra moeda.
+Falta {0} para a taxa. Troca um pouco do que tens e voltas a este pagamento.
+Para outra carteira ou uma corretora
+Um código só com o endereço
+A câmara de qualquer telemóvel abre este código: diretamente no Skhovok ou numa página onde o podes descarregar.
+Não
+Deixar o site usar a câmara?
+{0} quer usar a câmara. Normalmente é para confirmar a tua identidade.
+Minimizar
+Copiar a ligação
+Abrir noutro navegador
+A página não abriu
+Verifica a internet e tenta novamente.
+Voltar à página
+Fechar a página
+Se a página não tiver Google Pay, abre-a noutro navegador: o botão está no menu de três pontos.
+Aponta a câmara para um código QR
+Galeria
+Lanterna
+A área de transferência está vazia.
+Estatísticas
+Mês
+Desde sempre
+Esta carteira
+Todas as carteiras
+Não houve operações neste período
+Escolhe um período mais longo.
+Ainda não há nada para contar
+Os gastos, as taxas e a tua moeda favorita aparecem aqui depois da primeira operação.
+Taxas de rede
+Maior compra
+Com cartão ou troca
+Taxas por rede
+O serviço de preços não respondeu, por isso podem faltar alguns valores.
+Operações sem preço conhecido: {0}. Não entram nos totais.
+O histórico ainda não foi lido: {0}. Abre essa carteira durante um minuto e ela também será contada.
+Os valores usam os preços do dia de cada operação e o câmbio de hoje. Transferências entre as tuas carteiras e trocas não são gastos. As compras com cartão são registadas desde a versão 1.21.
+Gasto
+Transferências {0}, taxas {1}
+Gastos ao longo do tempo. O máximo: {0}
+Moeda favorita
+O máximo que já tiveste
+Saldo nesse dia
+Gráfico do saldo
+A quem envias mais
+última vez {0}
+As minhas estatísticas
+Últimos 30 dias
+Últimos 12 meses
+Enviado à mesma pessoa
+operação|operações
+vez|vezes
+O cofre está aberto
+{0} pode ser gasto de novo.
+{0} está no cofre, por isso a operação foi parada.
+Pedir dinheiro
+Um código ou link com o valor
+Metas e cofre
+Há dinheiro no cofre
+Guardar no cofre
+Cofre
+No cofre
+Abre {0}
+O que guardar?
+Escolha um valor e um prazo. Até lá, o Skhovok não deixa enviar, trocar nem entregar a um site.
+Aberto. Este dinheiro pode ser gasto de novo.
+Abre mais cedo: {0}
+Falta: {0}
+Remover da lista
+Abrir mais cedo
+O cofre só funciona no Skhovok neste telefone. Quem souber a frase secreta pode levar o dinheiro com outra carteira. Se apagar o Skhovok, o cofre some e o dinheiro continua ligado à frase.
+O dinheiro fica livre em um dia: {0}. É tempo para mudar de ideia ou notar que golpistas estão apressando você.
+Abrir em um dia
+Deixar fechado
+Um pouco de {0} fica fora do cofre para taxas.
+Por quanto tempo
+Um dia
+Uma semana
+Abre
+Antes disso não dá para tirar o dinheiro.
+Se precisar do dinheiro antes, o cofre abre um dia depois do pedido.
+Fechar o cofre
+Mais {0} no cofre
+Pedem a você
+Quem pede
+segundo o pedido
+Pague só se você mesmo combinou este dinheiro. Um pedido pode levar qualquer nome.
+Esta carteira é só para ver. Escolha outra e abra o pedido de novo.
+Esta carteira não funciona com {0}. Escolha outra e abra o pedido de novo.
+{0} está desligada nas configurações.
+Abrir “Redes”
+Faltam {0} {1}. Você tem {2} livres.
+O que pedir
+Envie-me {0} (rede {1}) pelo Skhovok. Já está tudo preenchido:
+Código QR pedindo {0}
+Seu amigo lê o código com a câmera ou abre o link. No Skhovok a moeda, o valor e o seu endereço já estão lá, só falta confirmar. Sem o Skhovok abre uma página para baixá-lo.
+Mudar o valor
+Pedir um valor
+Seu amigo recebe tudo preenchido
+Quanto pedir
+Seu amigo envia exatamente esta quantidade de {0}. O valor pode mudar um pouco.
+Mostrar o código
+dia|dias
+hora|horas
+minuto|minutos
+Atualize o Skhovok
+Novas versões e avisos do desenvolvedor
+Novidades do Skhovok
+Avisos do desenvolvedor
+Um novo pedido pode ser feito uma semana depois do último.
+Aprovado
+Contar este telefone
+Código do aparelho
+Por exemplo: achei um erro, ajudei na tradução, indiquei o Skhovok
+Indisponível por enquanto
+Desta vez não
+Uma vez por dia: a versão e o idioma. Sem endereços, valores ou código
+Recompensa
+Enviar o pedido
+Enviado ao seu endereço
+Obrigado por ajudar o Skhovok.
+O desenvolvedor decide quem recebe e quanto, então a recompensa não é garantida. Ele verá este texto, o código {0} e o seu endereço em {1}, e um endereço mostra o saldo.
+O desenvolvedor fechou isto para o seu telefone. Você pode enviar seu dinheiro a qualquer momento.
+O desenvolvedor desligou isto por enquanto, pois está consertando algo. O dinheiro está seguro e os envios funcionam.
+O desenvolvedor lê pessoalmente. A resposta chega aqui e como notificação.
+O desenvolvedor envia o dinheiro pessoalmente, pode levar alguns dias.
+Pedido enviado
+Há muitos pedidos hoje. Tente amanhã.
+Esta versão está desatualizada. Atualize o Skhovok para {0} e tudo vai funcionar. Enviar e receber funcionam mesmo agora.
+Por que a recompensa
+Onde receber
+É preciso uma carteira com endereço Ethereum ou Solana.
+Para uma recompensa nunca é preciso pagar nem dizer a frase. Quem pede isso é golpista.
+Seu último pedido ainda espera resposta.
+Por ajudar o Skhovok, o desenvolvedor decide
+O Skhovok não tem contas. O desenvolvedor vê só totais: quantos telefones, quais versões, idiomas e países. Quando o app falha, só o lugar no código é enviado. Os nós e serviços abaixo veem seu endereço e IP quando o app consulta o saldo.
+De outra carteira ou corretora
+Toque para abrir o Skhovok
+Seu pedido tem resposta
+Sua recompensa foi aprovada
+Sua recompensa foi enviada
+Uma pergunta do desenvolvedor
+O desenvolvedor respondeu
+As moedas e os NFTs agora ficam aqui: deslize da esquerda para a direita
+Obrigado pela resposta
+Sua resposta
+A enquete já terminou.
+Escrever ao desenvolvedor
+Isto parece uma frase ou uma chave. Nunca as mostre a ninguém, nem ao desenvolvedor.
+Hoje você já escreveu três vezes. Continuamos amanhã.
+Hoje já há muitas mensagens. Tente amanhã.
+No momento não aceitamos mensagens.
+Sua mensagem
+O desenvolvedor verá o texto, o código do aparelho {0} e a versão e o idioma do Skhovok. A resposta chega aqui e como notificação.
+Resposta do desenvolvedor
+Informar erros
+Só a versão, o Android e o lugar no código
+Há uma resposta
+Uma pergunta, uma ideia ou um erro
+O serviço que cobra a taxa em {0} não responde agora. Seu dinheiro está seguro, tente um pouco mais tarde.
+A operação anterior ainda está a caminho. Espere por ela e tente de novo.
+A taxa da rede {0} é maior que esta quantia. Envie mais.
+Avisos
+Tudo calmo
+As mensagens do Skhovok vão aparecer aqui: atualizações, dicas e alertas.
+A taxa ≈ {0} é da rede, não nossa
+Chega ≈ {0}
+Não há {0} para a taxa, então ela sai dos seus {1}. O serviço Pimlico paga a rede {2}. O Skhovok não cobra nada.
+O primeiro pagamento assim configura seu endereço nesta rede uma única vez. A chave e o dinheiro ficam com você.
+Esta taxa vai para a rede {0}. O Skhovok não cobra nada.
+O destinatário recebe
+Da quantia
+Por fora
+Sai da carteira
+Será trocado
+o resto fica para a taxa
+Este NFT já foi comprado ou saiu da venda. Escolha outro.
+A OpenSea não vende NFTs para este endereço. Seu dinheiro está seguro.
+O Skhovok não conseguiu verificar esta compra e por isso não a assinou. Seu dinheiro está seguro.
+NFT comprado
+Encontrar coleção
+Coleções
+Não há coleções assim agora.
+Preços de {0}, {1}. Dados da OpenSea
+Dados da OpenSea
+de {0}
+Coleção
+Menor preço
+Vendidos em 24 h
+Donos
+À venda agora
+Nada à venda agora
+Volte mais tarde.
+Comprar NFT
+Esta carteira é só para consulta e não pode comprar.
+Você precisa de cerca de {0} na rede {1} em uma só moeda: {2}.
+Dinheiro insuficiente
+A taxa da OpenSea já está no preço
+Mostrar outros
+Segure para comprar
+O preço mudou um pouco. Confira o novo valor e segure o botão de novo.
+Encontrar autor
+As imagens não carregaram
+Mais caros
+Autores
+Tente outro nome.
+Abrir em tela cheia
+Autor
+Sua imagem foi aceita
+Compraram sua imagem
+Sua imagem não foi aceita
+“{0}” já pode ser posta à venda.
+NFT criado
+Publique sua própria imagem
+Minhas imagens
+Aceita, pronta para vender
+Defina um preço e o dinheiro é seu
+De quem usa o Skhovok
+Esta imagem é sua.
+Tudo vai para o autor
+Em análise
+Não aceita
+Falta um passo
+À venda
+Vendida
+Fora de venda
+Você já enviou muitas imagens hoje. Tente amanhã.
+Hoje já há imagens demais. Tente amanhã.
+O preço deve ser de 0,10 $ a 100.000 $.
+Esta imagem não serve. Escolha outra.
+Algo mudou. Atualize a página e tente de novo.
+A rede ainda não vê sua imagem. Tente em um minuto.
+Confira o título e o nome: sem links nem códigos longos.
+Nova imagem
+Venda uma imagem sua
+Foi você que desenhou ou fotografou? Envie, defina um preço e, depois da análise, ela poderá ser comprada no Skhovok. O dinheiro cai direto na sua carteira.
+Não há galeria neste telefone.
+Enviar para análise
+Enviada. A resposta virá como notificação.
+A imagem escolhida
+Escolher imagem
+Título
+Autor: o nome que todos verão
+Preço em dólares
+O comprador paga em USDT ou USDC. Tudo é seu, o Skhovok não fica com nada.
+Envie só o que você mesmo fez. Obras de outros, imagens íntimas e violência não serão aceitas. Depois de aceita, a imagem fica na rede para sempre e ninguém pode apagá-la.
+O desenvolvedor olha cada imagem pessoalmente. Você receberá uma notificação quando ele responder.
+O desenvolvedor não liberou esta imagem para o mercado.
+O dinheiro chegou à sua carteira. Veja no histórico.
+Todos veem a imagem no mercado. Quando for comprada, {0} vão para a sua carteira.
+Tirar de venda
+A imagem já está na rede. Só falta colocá-la à venda.
+Aceita! Agora a imagem vira um NFT na sua carteira e poderá ser comprada.
+Pôr à venda
+Abra a carteira com que você criou esta imagem.
+Gravar a imagem na rede exige um pouco de USDT, USDC ou ETH em uma destas: Base, Arbitrum, Optimism ou Ethereum.
+Passo 1 de 3: gravando a imagem na rede…
+Passo 2 de 3: autorizando a venda…
+Passo 3 de 3: colocando no mercado…
+Segure para retirar
+Segure para pôr à venda
+A imagem está no mercado
+A rede cobra a taxa duas vezes: por gravar a imagem e por autorizar a venda. A segunda é bem menor.
+Poupança
+A render: {0}
+O teu dinheiro está a render
+Até {0} por ano, taxa variável
+Moedas que rendem juros
+Guarda uma quantia por um tempo
+Guardado: {0}
+Arquivo
+O arquivo está vazio
+Aqui ficarão as metas atingidas, os cofres abertos e os depósitos levantados.
+Metas atingidas
+Cofres abertos
+Abriu {0}
+Depósitos levantados
+Já tens essa quantia. Indica um valor maior
+{0} para o autor, {1} para o Skhovok
+O comprador paga em USDT ou USDC. O Skhovok fica com {0} do preço.
+Recebes {0}. O resto, {1}, é a comissão do Skhovok.
+O Skhovok é grátis e sem anúncios. Vive de {0} das trocas e de {1} das imagens vendidas aqui. Se quiseres, agradece com qualquer quantia.
+A LI.FI encontra as rotas. A comissão dela e a do Skhovok já estão descontadas no que recebes.
+Comissão do Skhovok, {0}
+PIN, cópia, sites
+Moeda, contactos, redes
+Ícone, tema, idioma
+Dinheiro, metas, preços
+Escrever
+Uma pergunta ou um erro
+Por ajudar o Skhovok
+Sobre o Skhovok, versão {0}
+Agradecer
+Copiar um endereço
+O meu obrigado
+Tens a {0}
+Novidades
+Permissões
+Notificações, câmara e mais nas definições do telefone
+Passo {0} de {1}
+Câmara
+Aviso-te quando chegar dinheiro, terminar uma transferência ou sair uma atualização.
+Para ler códigos QR. A câmara nunca se liga sozinha.
+Para as novas versões se instalarem a partir do Skhovok. O telefone abrirá as definições: liga lá o interruptor e volta aqui.
+Vazias: {0}
