@@ -14,7 +14,7 @@ import ua.skhovok.wallet.BuildConfig
     val release: Release? = null, /** The release in the last notice, and the one shown in a sheet. */ val told: Int = 0, val offered: Int = 0, /** The last silent attempt, as release and hour. */ val tried: String = "",
 ) {
     /** A newer version than this one, if there is any. */
-    fun newer(code: Int = BuildConfig.VERSION_CODE) = release?.takeIf { !BuildConfig.PLAY && it.code > code }
+    fun newer(code: Int = BuildConfig.VERSION_CODE) = release?.takeIf { BuildConfig.SELF && it.code > code }
 }
 
 /** Asks for the same public file as everyone: the newest version and the author's word. It tells nothing about the phone or its wallets; whether this phone is limited it finds out by itself. */

@@ -39,11 +39,11 @@ enum class Permit(val icon: Int, val tint: Tint) {
     NOTICES(R.drawable.h_bell, Tint.AMBER), CAMERA(R.drawable.h_camera, Tint.MINT), UPDATES(R.drawable.h_arrow_down_tray, Tint.VIOLET);
     companion object {
         private fun lacks(ctx: Context, p: String) = ContextCompat.checkSelfPermission(ctx, p) != PackageManager.PERMISSION_GRANTED
-        /** Those that this phone knows of and has not given yet. Google Play installs updates by itself. */
+        /** Those that this phone knows of and has not given yet. App stores install updates by themselves. */
         fun missing(ctx: Context): List<Permit> = buildList {
             if (Build.VERSION.SDK_INT >= 33 && lacks(ctx, Manifest.permission.POST_NOTIFICATIONS)) add(NOTICES)
             if (ctx.packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY) && lacks(ctx, Manifest.permission.CAMERA)) add(CAMERA)
-            if (!BuildConfig.PLAY && runCatching { !ctx.packageManager.canRequestPackageInstalls() }.getOrDefault(false)) add(UPDATES)
+            if (BuildConfig.SELF && runCatching { !ctx.packageManager.canRequestPackageInstalls() }.getOrDefault(false)) add(UPDATES)
         }
     }
 }

@@ -58,15 +58,19 @@ https://raw.githubusercontent.com/wayy-digital/skhovok/fdroid/repo?fingerprint=9
 ./gradlew :app:testSiteDebugUnitTest        # тесты
 ```
 
-Для подключения к сайтам нужен свой бесплатный project ID с [dashboard.walletconnect.com](https://dashboard.walletconnect.com). Впиши его в `gradle.properties`.
+Для сборки, которую будешь публиковать сам, возьми свой бесплатный project ID на [dashboard.walletconnect.com](https://dashboard.walletconnect.com) и впиши его в `gradle.properties`.
 
-Сборок две: `site` обновляется сама, `play` оставляет обновления Google Play. Кода сайта здесь нет.
+Сборок три: `site` обновляется сама, `play` и `fdroid` оставляют обновления своим магазинам. В `fdroid` ежедневный счёт телефонов и отчёты о сбоях выключены, пока ты их не включишь. Кода сайта здесь нет.
 
 ```
 core/   криптография без Android: ключи, адреса, транзакции
 data/   хранилище, сети, цены, обмен, депозиты
 ui/     экраны, тема, компоненты
 ```
+
+## Лицензия
+
+Код открыт под [GPL-3.0](LICENSE). Иконка и название «Сховок» остаются за проектом: своей сборке дай свои.
 
 ## Что использовано
 

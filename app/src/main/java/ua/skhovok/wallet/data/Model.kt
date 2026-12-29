@@ -86,7 +86,7 @@ data class Settings(
     val autoLockSeconds: Int = 60, val biometrics: Boolean = false, val confirmEverySend: Boolean = true, val hideBalances: Boolean = false,
     val hideSpam: Boolean = true, val hideSmall: Boolean = false, val haptics: Boolean = true,
     val testnets: Boolean = false, val disabledNets: Set<Net> = emptySet(), val customRpc: Map<Net, String> = emptyMap(), val blockScreenshots: Boolean = false,
-    /** Notices: money in and out, goals, and word from the app itself. */ val tellMoney: Boolean = true, val tellGoals: Boolean = true, val tellNews: Boolean = true, val autoUpdate: Boolean = true, /** Whether this phone may be counted. */ val count: Boolean = true, /** Whether it may say where the app has fallen. */ val tellCrash: Boolean = true,
+    /** Notices: money in and out, goals, and word from the app itself. */ val tellMoney: Boolean = true, val tellGoals: Boolean = true, val tellNews: Boolean = true, val autoUpdate: Boolean = true, /** Whether this phone may be counted. */ val count: Boolean = !ua.skhovok.wallet.BuildConfig.ASKS, /** Whether it may say where the app has fallen. */ val tellCrash: Boolean = !ua.skhovok.wallet.BuildConfig.ASKS,
     /** The home screen is seen without a PIN, so its widgets can keep the sums to themselves. */ val hideOnTiles: Boolean = false,
     /** The page of assets has been opened with a swipe, so the hint about it is not needed. */ val swiped: Boolean = false,
 )

@@ -1,0 +1,14 @@
+A crypto wallet for Android that keeps the keys on your phone. No sign-up, no ads.
+
+* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon and Avalanche
+* Send, receive and request money by QR code or link
+* Swaps inside the app, between networks too
+* Deposits through Lido and Aave, a safe that holds a sum until a date, goals
+* Prices, charts, price alerts and NFTs
+* Widgets and 25 languages
+
+The wallet takes 0.5% of a swap and 3% of the price of a picture sold in the app. Networks and exchanges charge their own fees on top.
+
+There has been no independent security audit. Start with small sums, and keep your recovery phrase on paper: nobody can restore it for you.
+
+What the app talks to: blockchain nodes and price services see your address and IP when it asks for a balance. Card purchases open Mercuryo, swaps go through LI.FI. Skhovok's own server brings warnings from the developer. Counting of phones and error reports are off until you switch them on in "About Skhovok".

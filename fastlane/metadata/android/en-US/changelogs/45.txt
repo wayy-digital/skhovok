@@ -1,0 +1,4 @@
+* Assets as tiles: total, shares and coins on one screen
+* New settings page and update window
+* On first launch Skhovok explains every permission
+* First version for the F-Droid catalogue: updates come from F-Droid, counting and error reports are off until you switch them on

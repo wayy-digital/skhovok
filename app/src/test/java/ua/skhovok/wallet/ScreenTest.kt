@@ -309,11 +309,11 @@ class ScreenTest {
     @Test @Config(qualifiers = "w360dp-h2400dp-xhdpi") fun langAbout() = everywhere("74-about", AboutPage, 1500)
     /** Google Play's build offers no installing of its own, no plate for the author, and links to the privacy page. */
     @Test @Config(qualifiers = "w390dp-h2400dp-xhdpi") fun store() {
-        Assume.assumeTrue(out != null && want("75-store")); setup(); repo.store.update { it.copy(link = Link(Release(999, "9.9.9"))) }; show(AboutPage); run(1500); Assert.assertTrue(has("Політика приватності")); Assert.assertEquals(!BuildConfig.PLAY, has("Оновлювати автоматично")); Assert.assertEquals(!BuildConfig.PLAY, has("Вийшло оновлення")); shot("75-store-about-${BuildConfig.FLAVOR}")
+        Assume.assumeTrue(out != null && want("75-store")); setup(); repo.store.update { it.copy(link = Link(Release(999, "9.9.9"))) }; show(AboutPage); run(1500); Assert.assertTrue(has("Політика приватності")); Assert.assertEquals(BuildConfig.SELF, has("Оновлювати автоматично")); Assert.assertEquals(BuildConfig.SELF, has("Вийшло оновлення")); val st = repo.store.now.settings; Assert.assertEquals(!BuildConfig.ASKS, st.count); Assert.assertEquals(!BuildConfig.ASKS, st.tellCrash); shot("75-store-about-${BuildConfig.FLAVOR}")
     }
     @Test @Config(qualifiers = "w390dp-h2400dp-xhdpi") fun storeSettings() {
         Assume.assumeTrue(out != null && want("75-store")); setup(); show(SettingsPage); run(1500); Assert.assertEquals(!BuildConfig.PLAY, has("Підтримати розробника")); shot("75-store-settings-${BuildConfig.FLAVOR}")
-        val asks = rule.activity.packageManager.getPackageInfo(rule.activity.packageName, android.content.pm.PackageManager.GET_PERMISSIONS).requestedPermissions.orEmpty(); Assert.assertEquals(!BuildConfig.PLAY, asks.any { "INSTALL_PACKAGES" in it || "UPDATE_PACKAGES" in it })
+        val asks = rule.activity.packageManager.getPackageInfo(rule.activity.packageName, android.content.pm.PackageManager.GET_PERMISSIONS).requestedPermissions.orEmpty(); Assert.assertEquals(BuildConfig.SELF, asks.any { "INSTALL_PACKAGES" in it || "UPDATE_PACKAGES" in it })
     }
     /** The app speaks the phone's language until the owner picks another one. */
     @Test @Config(qualifiers = "ru-w390dp-h1500dp-xhdpi") fun phoneLang() {

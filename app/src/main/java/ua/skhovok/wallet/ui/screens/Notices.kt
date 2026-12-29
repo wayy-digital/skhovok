@@ -24,7 +24,7 @@ fun NoticesScreen() {
         item { Group {
             switch(tr("Гроші", "Money"), tr("Надходження, перекази та обміни", "Incoming funds, payments and swaps"), R.drawable.h_banknotes, st.tellMoney) { on -> repo.store.settings { it.copy(tellMoney = on) } }
             switch(tr("Цілі", "Goals"), tr("Коли назбиралась уся сума", "When the whole sum is there"), R.drawable.h_flag, st.tellGoals) { on -> repo.store.settings { it.copy(tellGoals = on) } }
-            switch(tr("Новини Сховку", "Skhovok news"), if (BuildConfig.PLAY) tr("Попередження від розробника", "Warnings from the developer") else tr("Нові версії й попередження від розробника", "New versions and warnings from the developer"), R.drawable.h_arrow_down_tray, st.tellNews) { on -> repo.store.settings { it.copy(tellNews = on) } }
+            switch(tr("Новини Сховку", "Skhovok news"), if (!BuildConfig.SELF) tr("Попередження від розробника", "Warnings from the developer") else tr("Нові версії й попередження від розробника", "New versions and warnings from the developer"), R.drawable.h_arrow_down_tray, st.tellNews) { on -> repo.store.settings { it.copy(tellNews = on) } }
             row(tr("Ціни монет", "Coin prices"), s.alerts.size.let { if (it == 0) tr("Не стежу за жодною", "Watching none") else tr("Стежу: {0}", "Watching: {0}", it) }, R.drawable.h_bell_alert) { nav.go(AlertsPage) }
         } }
         item { Text(tr("Перевірка йде приблизно раз на 15 хвилин. Якщо телефон економить батарею, сповіщення може прийти пізніше.", "The app checks about every 15 minutes. If the phone is saving battery, a notice may come later."), Modifier.padding(horizontal = 4.dp), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }

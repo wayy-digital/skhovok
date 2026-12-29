@@ -58,15 +58,19 @@ You need JDK 17 or newer and the Android SDK.
 ./gradlew :app:testSiteDebugUnitTest        # tests
 ```
 
-Connecting to websites needs your own free project ID from [dashboard.walletconnect.com](https://dashboard.walletconnect.com). Put it into `gradle.properties`.
+For a build you publish yourself, take your own free project ID at [dashboard.walletconnect.com](https://dashboard.walletconnect.com) and put it into `gradle.properties`.
 
-There are two builds. `site` updates itself, `play` leaves updates to Google Play. The code of the website is not here.
+There are three builds. `site` updates itself, `play` and `fdroid` leave updates to their stores. In `fdroid` the daily count of phones and error reports stay off until you switch them on. The code of the website is not here.
 
 ```
 core/   cryptography without Android: keys, addresses, transactions
 data/   storage, networks, prices, swaps, deposits
 ui/     screens, theme, components
 ```
+
+## Licence
+
+The code is under the [GPL-3.0](LICENSE). Icon and name of Skhovok stay with the project: give your own build its own.
 
 ## Used here
 

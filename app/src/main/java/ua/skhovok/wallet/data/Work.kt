@@ -55,7 +55,7 @@ class WatchWorker(ctx: Context, p: WorkerParameters) : CoroutineWorker(ctx, p) {
         }
         if (Tiles.has(ctx, TileKind.PRICES)) part { if (repo.store.now.fx.size < 2) repo.refreshPrices(emptyList()); repo.market.update(watched(repo.store.now)) }
         repo.store.save(); part { Tiles.redraw(ctx) }
-        if (!BuildConfig.PLAY) part { Herald.update(ctx, repo) }
+        if (BuildConfig.SELF) part { Herald.update(ctx, repo) }
         repo.store.save()
         return Result.success()
     }

@@ -12,8 +12,8 @@ android {
         applicationId = "ua.skhovok.wallet"
         minSdk = 26
         targetSdk = 36
-        versionCode = 44
-        versionName = "1.32.0"
+        versionCode = 45
+        versionName = "1.32.1"
         // Where the newest APK lies.
         buildConfigField("String", "SITE", "\"https://skhovok-app.vercel.app\"")
         // Public identifier from dashboard.walletconnect.com, not a secret.
@@ -30,18 +30,25 @@ android {
             }
         }
     }
-    // "site" is the APK from the app's own page and updates itself; "play" goes to Google Play, which allows no other way of updating than its own.
+    // "site" is the APK from the app's own page and updates itself. "play" goes to Google Play and "fdroid" to the F-Droid catalogue; both bring new versions themselves.
+    // PLAY: Google Play's own rules about money. SELF: the build installs its updates. ASKS: nothing is counted or reported until the person switches it on.
     flavorDimensions += "store"
     productFlavors {
-        create("site") { dimension = "store"; isDefault = true; buildConfigField("boolean", "PLAY", "false") }
-        create("play") { dimension = "store"; buildConfigField("boolean", "PLAY", "true") }
+        create("site") { dimension = "store"; isDefault = true; buildConfigField("boolean", "PLAY", "false"); buildConfigField("boolean", "SELF", "true"); buildConfigField("boolean", "ASKS", "false") }
+        create("play") { dimension = "store"; buildConfigField("boolean", "PLAY", "true"); buildConfigField("boolean", "SELF", "false"); buildConfigField("boolean", "ASKS", "false") }
+        create("fdroid") { dimension = "store"; buildConfigField("boolean", "PLAY", "false"); buildConfigField("boolean", "SELF", "false"); buildConfigField("boolean", "ASKS", "true") }
     }
+    listOf("play", "fdroid").forEach { sourceSets.getByName(it).kotlin.directories.add("src/still/java") }
+    // Without these the same code always gives the same file, and anyone can check the published APK against it.
+    dependenciesInfo { includeInApk = false; includeInBundle = false }
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            signingConfig = signingConfigs.getByName("release")
+            // Without the key, as on other people's machines, the APK comes out unsigned.
+            signingConfig = signingConfigs.getByName("release").takeIf { it.storeFile != null }
+            vcsInfo.include = false
             ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
         }
     }
