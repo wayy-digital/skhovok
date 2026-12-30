@@ -1186,3 +1186,13 @@ Ik laat het weten als er geld binnenkomt, een overboeking klaar is of er een upd
 Om QR-codes te scannen. De camera gaat nooit vanzelf aan.
 Zo worden nieuwe versies direct vanuit Skhovok geïnstalleerd. De telefoon opent zijn instellingen: zet daar de schakelaar aan en kom terug.
 Leeg: {0}
+De ruil is bezig. Zodra de munten er zijn, opent hier de betaling.
+Na de betaling blijft {0} over
+Tekort van {0}
+{0} ruilen voor {1}
+Betalen uit ‘{0}’
+Daar staat genoeg
+Na aftrek van de kosten is dit niet genoeg. Kies een andere manier.
+Alleen wat ontbreekt wordt geruild. Je ziet de precieze koers voordat je bevestigt.
+Of anders
+Uit wallet

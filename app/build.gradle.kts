@@ -12,8 +12,8 @@ android {
         applicationId = "ua.skhovok.wallet"
         minSdk = 26
         targetSdk = 36
-        versionCode = 45
-        versionName = "1.32.1"
+        versionCode = 46
+        versionName = "1.33.0"
         // Where the newest APK lies.
         buildConfigField("String", "SITE", "\"https://skhovok-app.vercel.app\"")
         // Public identifier from dashboard.walletconnect.com, not a secret.

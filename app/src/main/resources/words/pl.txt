@@ -1186,3 +1186,13 @@ Powiem, gdy przyjdą pieniądze, zakończy się przelew lub wyjdzie aktualizacja
 Do skanowania kodów QR. Aparat nigdy nie włącza się sam.
 Aby nowe wersje instalowały się prosto ze Skhovoka. Telefon otworzy swoje ustawienia: włącz tam przełącznik i wróć tutaj.
 Puste: {0}
+Wymiana trwa. Gdy tylko monety dotrą, tutaj otworzy się płatność.
+Po płatności zostanie {0}
+Brakuje {0}
+Wymień {0} na {1}
+Zapłać z „{0}”
+Tam wystarczy
+Po odjęciu opłat to nie wystarczy. Wybierz inny sposób.
+Wymienia się tylko to, czego brakuje. Dokładny kurs zobaczysz przed potwierdzeniem.
+Albo inaczej
+Z portfela

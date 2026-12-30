@@ -1186,3 +1186,13 @@ Jag säger till när pengar kommer in, en överföring är klar eller en uppdate
 För att skanna QR-koder. Kameran slås aldrig på av sig själv.
 Så att nya versioner installeras direkt från Skhovok. Telefonen öppnar sina inställningar: slå på reglaget där och kom tillbaka.
 Tomma: {0}
+Bytet pågår. Så fort mynten kommer öppnas betalningen här.
+Efter betalningen återstår {0}
+Det fattas {0}
+Byt {0} mot {1}
+Betala från ”{0}”
+Där finns det nog
+Efter avgifterna räcker det inte. Välj ett annat sätt.
+Bara det som fattas byts. Du ser den exakta kursen innan du bekräftar.
+Eller på annat sätt
+Från plånboken

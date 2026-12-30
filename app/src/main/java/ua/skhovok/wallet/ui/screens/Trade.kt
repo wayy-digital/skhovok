@@ -58,6 +58,9 @@ fun swapPair(s: AppState, w: Wallet, cgId: String): Pair<Asset, Asset>? {
 }
 fun openSwap(p: Pair<Asset, Asset>, amount: BigInteger? = null) { form.from = p.first; form.to = p.second; form.text = amount?.let { p.first.amount(it).trimmed(8).toPlainString().replace('.', Fmt.decimal) } ?: ""; Jump.tab = 2 }
 
+/** What stays of a network's own coin to pay for its swap. */
+fun swapTip(a: Asset): BigInteger = a.raw(BigDecimal(if (a.net == Net.ETHEREUM) "0.002" else if (a.net == Net.POLYGON) "0.5" else "0.0005"))
+
 @Composable
 fun SwapTab() {
     val repo = LocalRepo.current; val s by appState(); val w = s.wallet ?: return; val haptic = LocalHapticFeedback.current; val c = MaterialTheme.colorScheme
@@ -92,7 +95,7 @@ fun SwapTab() {
                 Side(tr("Віддаєш", "You give"), from, s, RoundedCornerShape(32.dp, 32.dp, 10.dp, 10.dp), { pick = 1 }, footer = { Text(tr("Є ", "Have ") + Fmt.amount(from.amount(have)) + if (kept.signum() > 0) " · " + tr("Ще {0} у сейфі", "{0} more in the safe", Fmt.amount(from.amount(kept))) else "", Modifier.padding(bottom = 26.dp, top = 4.dp), style = MaterialTheme.typography.bodyMedium, color = if (over) c.error else c.onSurfaceVariant) }, header = {
                     listOf(25, 50, 100).forEach { p -> TextButton({ haptic.performHapticFeedback(HapticFeedbackType.SegmentTick)
                         // On a network coin a little stays for the fee.
-                        val part = have * BigInteger.valueOf(p.toLong()) / BigInteger.valueOf(100); val keep = if (from.isNative && p == 100) from.raw(BigDecimal(if (from.net == Net.ETHEREUM) "0.002" else if (from.net == Net.POLYGON) "0.5" else "0.0005")) else BigInteger.ZERO
+                        val part = have * BigInteger.valueOf(p.toLong()) / BigInteger.valueOf(100); val keep = if (from.isNative && p == 100) swapTip(from) else BigInteger.ZERO
                         form.text = from.amount((part - keep).max(BigInteger.ZERO)).trimmed(8).toPlainString().replace('.', Fmt.decimal) }, enabled = have.signum() > 0, contentPadding = PaddingValues(horizontal = 8.dp)) { Text(if (p == 100) tr("Усе", "All") else "$p%") } }
                 }) { BasicTextField(form.text, { t -> if (t.length < 20 && t.count { it == ',' || it == '.' } <= 1 && t.all { it.isDigit() || it == ',' || it == '.' }) form.text = t }, Modifier.fillMaxWidth().semantics { contentDescription = tr("Сума {0}", "{0} amount", from.symbol) }, singleLine = true, textStyle = MaterialTheme.typography.displaySmall.copy(color = if (over) c.error else c.onSurface), cursorBrush = SolidColor(c.primary), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal), decorationBox = { f -> if (form.text.isEmpty()) Text("0", style = MaterialTheme.typography.displaySmall, color = c.outline); f() }) }
                 // It sits on the border of the two, wherever that is, and the text above ends before it begins.
@@ -149,7 +152,7 @@ fun AssetPicker(w: Wallet, nets: List<Net>, start: Net, owned: Boolean, onClose:
 
 /** Confirmation for a contract action (exchange, deposit, withdrawal), and its progress. */
 @Composable
-fun ActionSheet(title: String, a: EvmAction, q: SwapQuote?, onClose: () -> Unit, note: String? = null, onSent: () -> Unit = {}) {
+fun ActionSheet(title: String, a: EvmAction, q: SwapQuote?, onClose: () -> Unit, note: String? = null, /** The page that asked for this goes on by itself, so nobody is taken away from it. */ stay: ((Tx) -> Unit)? = null, onSent: () -> Unit = {}) {
     val repo = LocalRepo.current; val nav = LocalNav.current; val auth = LocalAuth.current; val s by appState(); val scope = rememberWork(); val c = MaterialTheme.colorScheme; val net = a.call.net
     var fees by remember { mutableStateOf<List<Fee>?>(null) }; var speed by remember { mutableStateOf(Speed.NORMAL) }; var err by remember { mutableStateOf<String?>(null) }; var stage by remember { mutableStateOf<String?>(null) }; var needs by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) { try {
@@ -163,7 +166,7 @@ fun ActionSheet(title: String, a: EvmAction, q: SwapQuote?, onClose: () -> Unit,
         q?.loss(s)?.takeIf { it > 3 }?.let { Note(tr("Ти втратиш близько {0} вартості. Спробуй меншу суму або іншу пару.", "You will lose about {0} of the value. Try a smaller amount or another pair.", Fmt.rate(it)), Tone.DANGER) }
         if (note != null) Note(note)
         if (needs) Note(tr("Спочатку контракт отримає дозвіл рівно на цю суму, потім пройде сама операція. Комісію мережі буде сплачено двічі.", "First the contract is allowed to use exactly this amount, then the action runs. The network fee is paid twice."))
-        when { fees != null -> FeePicker(fees!!, speed, net, s) { if (!busy) speed = it }; err == null -> Loading() }
+        when { fees != null -> FeePicker(fees!!, speed, net, s, ours = q != null && q.ours.signum() > 0) { if (!busy) speed = it }; err == null -> Loading() }
         err?.let { Note(it, Tone.DANGER) }
         if (stage == "approve") Text(tr("Крок 1 з 2: чекаємо на дозвіл…", "Step 1 of 2: waiting for the approval…"), color = c.onSurfaceVariant) else if (stage == "main" && needs) Text(tr("Крок 2 з 2: надсилаю…", "Step 2 of 2: sending…"), color = c.onSurfaceVariant)
         HoldButton(tr("Утримуй, щоб підтвердити", "Hold to confirm"), { scope.launch {
@@ -172,7 +175,7 @@ fun ActionSheet(title: String, a: EvmAction, q: SwapQuote?, onClose: () -> Unit,
             repo.scope.launch { try {
                 // A quote older than a minute is refreshed, and a worse one is not accepted silently.
                 val act = if (q != null && System.currentTimeMillis() - q.at > 60_000) { val n = SwapApi.quote(q.from, q.to, q.amount, a.wallet.address(net)!!, q.slippage); if (n.receive < q.minimum) throw WalletError.Rejected(tr("курс погіршився, онови обмін", "the price got worse, refresh the swap")); if (n.extra > q.extra) throw WalletError.FeeJumped(); a.copy(call = n.call, toAmount = n.receive, promise = n.promise) } else a
-                val t = repo.execute(act, speed, fees!!.first { it.speed == speed }) { stage = it }; onSent(); onClose(); nav.home(); nav.go(TxPage(t.id))
+                val t = repo.execute(act, speed, fees!!.first { it.speed == speed }) { stage = it }; onSent(); if (stay != null) { stay(t); onClose() } else { onClose(); nav.home(); nav.go(TxPage(t.id)) }
             } catch (e: Exception) { err = explain(e); stage = null } }
         } }, enabled = fees != null, busy = busy)
     }

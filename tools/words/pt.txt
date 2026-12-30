@@ -1210,3 +1210,13 @@ Aviso-te quando chegar dinheiro, terminar uma transferência ou sair uma atualiz
 Para ler códigos QR. A câmara nunca se liga sozinha.
 Para as novas versões se instalarem a partir do Skhovok. O telefone abrirá as definições: liga lá o interruptor e volta aqui.
 Vazias: {0}
+A troca está em andamento. Assim que as moedas chegarem, o pagamento abre aqui.
+Depois do pagamento sobram {0}
+Faltam {0}
+Trocar {0} por {1}
+Pagar de “{0}”
+Lá há o suficiente
+Descontadas as taxas, isto não chega. Escolhe outra forma.
+Só se troca o que falta. Vês o preço exato antes de confirmar.
+Ou de outra forma
+Da carteira

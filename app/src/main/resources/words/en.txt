@@ -1186,3 +1186,13 @@ I'll tell you when money comes in, a transfer is done or an update is out.
 To scan QR codes. The camera never turns on by itself.
 So that new versions install right from Skhovok. The phone will open its settings: turn the switch on there and come back.
 Empty: {0}
+The swap is under way. The payment opens here as soon as the coins arrive.
+{0} left after the payment
+Short of {0}
+Swap {0} for {1}
+Pay from “{0}”
+There is enough there
+This is not enough once the fees are taken. Pick another way.
+Only what is missing gets swapped. You see the exact price before you confirm.
+Or another way
+From the wallet

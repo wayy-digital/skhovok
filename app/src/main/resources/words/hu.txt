@@ -1186,3 +1186,13 @@ Szólok, ha pénz érkezik, befejeződik egy utalás vagy megjelenik egy frissí
 QR-kódok beolvasásához. A kamera soha nem kapcsol be magától.
 Hogy az új verziók közvetlenül a Skhovokból települjenek. A telefon megnyitja a beállításait: kapcsold be ott a kapcsolót, és gyere vissza.
 Üres: {0}
+A csere folyamatban van. Amint megérkeznek az érmék, itt megnyílik a fizetés.
+Fizetés után marad: {0}
+Hiányzik {0}
+{0} cseréje erre: {1}
+Fizetés innen: „{0}”
+Ott van elég
+A díjak levonása után ez nem elég. Válassz más módot.
+Csak a hiányzó rész cserélődik. A pontos árat a megerősítés előtt látod.
+Vagy másképp
+Ebből a tárcából

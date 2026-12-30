@@ -1186,3 +1186,13 @@ Je te préviens quand de l'argent arrive, qu'un transfert est fini ou qu'une mis
 Pour scanner les codes QR. L'appareil photo ne s'allume jamais tout seul.
 Pour installer les nouvelles versions directement depuis Skhovok. Le téléphone ouvrira ses réglages : active l'interrupteur et reviens ici.
 Vides : {0}
+L'échange est en cours. Dès que les pièces arrivent, le paiement s'ouvre ici.
+Il restera {0} après le paiement
+Il manque {0}
+Échanger {0} contre {1}
+Payer depuis « {0} »
+Il y a assez là-bas
+Une fois les frais déduits, cela ne suffit pas. Choisis un autre moyen.
+Seul ce qui manque est échangé. Tu vois le prix exact avant de confirmer.
+Ou autrement
+Depuis le portefeuille

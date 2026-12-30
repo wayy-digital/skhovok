@@ -1210,3 +1210,13 @@ Poviem ti, keď prídu peniaze, dokončí sa prevod alebo vyjde aktualizácia.
 Na skenovanie QR kódov. Fotoaparát sa nikdy nezapne sám.
 Aby sa nové verzie inštalovali priamo zo Skhovoku. Telefón otvorí svoje nastavenia: zapni tam prepínač a vráť sa sem.
 Prázdne: {0}
+Zámena prebieha. Len čo mince dorazia, otvorí sa tu platba.
+Po platbe zostane {0}
+Chýba {0}
+Zameniť {0} za {1}
+Zaplatiť z „{0}“
+Je tam dosť
+Po odpočítaní poplatkov to nestačí. Vyber iný spôsob.
+Zamení sa len to, čo chýba. Presný kurz uvidíš pred potvrdením.
+Alebo inak
+Z peňaženky

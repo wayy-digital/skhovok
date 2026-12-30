@@ -1210,3 +1210,13 @@ Para geldiğinde, transfer bittiğinde veya güncelleme çıktığında haber ve
 QR kodlarını taramak için. Kamera asla kendiliğinden açılmaz.
 Yeni sürümler doğrudan Skhovok'tan kurulsun diye. Telefon ayarlarını açacak: oradaki anahtarı aç ve buraya dön.
 Boş: {0}
+Takas sürüyor. Coinler gelir gelmez ödeme burada açılır.
+Ödemeden sonra {0} kalır
+{0} eksik
+{0} verip {1} al
+“{0}” cüzdanından öde
+Orada yeterince var
+Ücretler düşülünce bu yetmiyor. Başka bir yol seç.
+Yalnızca eksik olan takas edilir. Kesin fiyatı onaylamadan önce görürsün.
+Ya da başka yolla
+Şu cüzdandan

@@ -1210,3 +1210,13 @@ Aku beri tahu saat uang masuk, transfer selesai, atau ada pembaruan.
 Untuk memindai kode QR. Kamera tidak pernah menyala sendiri.
 Agar versi baru terpasang langsung dari Skhovok. Ponsel akan membuka setelannya: nyalakan tombol di sana lalu kembali ke sini.
 Kosong: {0}
+Penukaran sedang berjalan. Begitu koin tiba, pembayaran terbuka di sini.
+Sisa setelah pembayaran {0}
+Kurang {0}
+Tukar {0} ke {1}
+Bayar dari “{0}”
+Di sana cukup
+Ini tidak cukup setelah dipotong biaya. Pilih cara lain.
+Hanya kekurangannya yang ditukar. Harga pasti terlihat sebelum kamu mengonfirmasi.
+Atau cara lain
+Dari dompet

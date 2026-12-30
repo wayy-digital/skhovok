@@ -1210,3 +1210,13 @@ Ich melde mich, wenn Geld eingeht, eine Überweisung fertig ist oder ein Update 
 Zum Scannen von QR-Codes. Die Kamera geht nie von selbst an.
 Damit neue Versionen direkt aus Skhovok installiert werden. Das Telefon öffnet seine Einstellungen: Schalter dort einschalten und zurückkommen.
 Leer: {0}
+Der Tausch läuft. Sobald die Coins da sind, öffnet sich hier die Zahlung.
+Nach der Zahlung bleiben {0}
+Es fehlen {0}
+{0} gegen {1} tauschen
+Aus „{0}“ zahlen
+Dort ist genug
+Nach Abzug der Gebühren reicht das nicht. Wähle einen anderen Weg.
+Getauscht wird nur, was fehlt. Den genauen Kurs siehst du vor der Bestätigung.
+Oder anders
+Aus der Wallet

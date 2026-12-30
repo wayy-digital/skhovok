@@ -1210,3 +1210,13 @@ Tôi sẽ báo khi có tiền đến, chuyển khoản xong hoặc có bản c�
 Để quét mã QR. Máy ảnh không bao giờ tự bật.
 Để các phiên bản mới cài thẳng từ Skhovok. Điện thoại sẽ mở cài đặt: hãy bật công tắc ở đó rồi quay lại đây.
 Trống: {0}
+Đang hoán đổi. Ngay khi coin về, phần thanh toán sẽ mở tại đây.
+Sau khi thanh toán còn {0}
+Còn thiếu {0}
+Đổi {0} lấy {1}
+Trả từ “{0}”
+Ở đó có đủ
+Sau khi trừ phí thì không đủ. Hãy chọn cách khác.
+Chỉ đổi phần còn thiếu. Bạn thấy giá chính xác trước khi xác nhận.
+Hoặc cách khác
+Từ ví

@@ -1,0 +1,3 @@
+* New screen for payment requests: who asks, how much, and how much you are short of
+* Swap another coin and pay without leaving that screen, or pay from another of your wallets
+* Widget buttons are no longer cut off

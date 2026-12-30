@@ -1186,3 +1186,13 @@ Te avisaré cuando llegue dinero, termine una transferencia o salga una actualiz
 Para escanear códigos QR. La cámara nunca se enciende sola.
 Para que las nuevas versiones se instalen desde Skhovok. El teléfono abrirá sus ajustes: activa allí el interruptor y vuelve aquí.
 Vacías: {0}
+El cambio está en marcha. En cuanto lleguen las monedas, el pago se abrirá aquí.
+Tras el pago quedan {0}
+Faltan {0}
+Cambiar {0} por {1}
+Pagar desde «{0}»
+Ahí hay suficiente
+No alcanza una vez descontadas las comisiones. Elige otra forma.
+Solo se cambia lo que falta. Verás el precio exacto antes de confirmar.
+O de otra forma
+Desde la billetera

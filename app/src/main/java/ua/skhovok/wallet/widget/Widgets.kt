@@ -104,15 +104,20 @@ internal fun BalanceBody(s: AppState) {
             } }
             Row(GlanceModifier.fillMaxWidth().height(if (tall) 32.dp else 28.dp), verticalAlignment = Alignment.CenterVertically) { Text(w.name, GlanceModifier.defaultWeight(), words(14, ink, true), maxLines = 1); if (acts && !tall && !hide) news(); eye() }
             sum(inner); if (tall || !acts) { Spacer(GlanceModifier.height(2.dp)); news() }
-            if (acts) { Spacer(GlanceModifier.defaultWeight()); val labels = inner >= 285.dp
+            if (acts) { Spacer(GlanceModifier.defaultWeight())
                 Row(GlanceModifier.fillMaxWidth().height(if (tall) 48.dp else 44.dp)) {
                     val list = listOfNotNull(if (w.canSign) Triple(R.drawable.h_arrow_up_right, tr("Надіслати", "Send"), "send") else null, Triple(R.drawable.h_arrow_down_left, tr("Отримати", "Receive"), "receive"), Triple(R.drawable.h_qr_code, tr("Сканувати", "Scan"), "scan"))
+                    // Long words do without their icons, and where even that is too tight only the icons stay.
+                    val cell = ((inner - 8.dp * (list.size - 1)) / list.size).value; val long = list.maxOf { span(c, it.second, 13) }; val icons = long + 23 + 8 <= cell || long + 10 > cell; val labels = inner >= 285.dp && long + 10 <= cell
                     list.forEachIndexed { i, (icon, name, place) -> if (i > 0) Spacer(GlanceModifier.width(8.dp)); val main = i == 0; val on = if (main) k.onPrimary else k.onSurface
-                        Row(GlanceModifier.defaultWeight().fillMaxHeight().fill(R.drawable.w_pill, if (main) k.primary else k.surface).clickable(open(c, place)).then(if (labels) GlanceModifier else GlanceModifier.semantics { contentDescription = name }), Alignment.CenterHorizontally, Alignment.CenterVertically) { Icon(icon, on, 18.dp); if (labels) { Spacer(GlanceModifier.width(5.dp)); Text(name, style = words(13, on, true), maxLines = 1) } } }
+                        Row(GlanceModifier.defaultWeight().fillMaxHeight().fill(R.drawable.w_pill, if (main) k.primary else k.surface).clickable(open(c, place)).then(if (labels) GlanceModifier else GlanceModifier.semantics { contentDescription = name }), Alignment.CenterHorizontally, Alignment.CenterVertically) { if (icons || !labels) Icon(icon, on, 18.dp); if (icons && labels) Spacer(GlanceModifier.width(5.dp)); if (labels) Text(name, style = words(13, on, true), maxLines = 1) } }
                 } }
         }
     }
 }
+
+/** How wide a word of a widget is, in dp and with a little to spare. */
+private fun span(c: Context, t: String, sp: Int): Float { val m = c.resources.displayMetrics; return android.graphics.Paint().apply { typeface = android.graphics.Typeface.create("sans-serif-medium", android.graphics.Typeface.NORMAL); textSize = android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_SP, sp.toFloat(), m) }.measureText(t) / m.density * 1.04f }
 
 // ---------------------------------------------------------------- card
 

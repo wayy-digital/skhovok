@@ -1210,3 +1210,13 @@ Fotoaparát
 Ke skenování QR kódů. Fotoaparát se nikdy nezapne sám.
 Aby se nové verze instalovaly přímo ze Skhovoku. Telefon otevře své nastavení: zapni tam přepínač a vrať se sem.
 Prázdné: {0}
+Směna probíhá. Jakmile mince dorazí, otevře se tu platba.
+Po platbě zbude {0}
+Chybí {0}
+Směnit {0} za {1}
+Zaplatit z „{0}“
+Je tam dost
+Po odečtení poplatků to nestačí. Vyber jiný způsob.
+Smění se jen to, co chybí. Přesný kurz uvidíš před potvrzením.
+Nebo jinak
+Z peněženky

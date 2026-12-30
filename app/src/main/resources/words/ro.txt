@@ -1186,3 +1186,13 @@ Te anunț când vin bani, se termină un transfer sau apare o actualizare.
 Pentru a scana coduri QR. Camera nu pornește niciodată singură.
 Ca versiunile noi să se instaleze direct din Skhovok. Telefonul își va deschide setările: activează comutatorul acolo și revino aici.
 Goale: {0}
+Schimbul este în curs. Imediat ce sosesc monedele, plata se deschide aici.
+După plată rămân {0}
+Lipsesc {0}
+Schimbă {0} în {1}
+Plătește din „{0}”
+Acolo sunt destule
+După scăderea comisioanelor nu ajunge. Alege altă cale.
+Se schimbă doar ce lipsește. Vezi prețul exact înainte de confirmare.
+Sau altfel
+Din portofel

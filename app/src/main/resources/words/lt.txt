@@ -1186,3 +1186,13 @@ Pranešiu, kai ateis pinigų, baigsis pervedimas ar pasirodys naujinimas.
 QR kodams nuskaityti. Kamera niekada neįsijungia pati.
 Kad naujos versijos būtų diegiamos tiesiai iš Skhovok. Telefonas atvers savo nustatymus: įjunk ten jungiklį ir grįžk čia.
 Tuščios: {0}
+Keitimas vyksta. Kai tik monetos ateis, čia atsidarys mokėjimas.
+Po mokėjimo liks {0}
+Trūksta {0}
+Keisti {0} į {1}
+Mokėti iš „{0}“
+Ten užtenka
+Atskaičius mokesčius to nepakaks. Pasirink kitą būdą.
+Keičiama tik tai, ko trūksta. Tikslų kursą matysi prieš patvirtindamas.
+Arba kitaip
+Iš piniginės

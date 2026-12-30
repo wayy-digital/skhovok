@@ -1210,3 +1210,13 @@ Ti avviso quando arrivano soldi, finisce un trasferimento o esce un aggiornament
 Per scansionare i codici QR. La fotocamera non si accende mai da sola.
 Per installare le nuove versioni direttamente da Skhovok. Il telefono aprirà le impostazioni: attiva l'interruttore e torna qui.
 Vuote: {0}
+Lo scambio è in corso. Appena arrivano le monete, qui si apre il pagamento.
+Dopo il pagamento restano {0}
+Mancano {0}
+Scambia {0} con {1}
+Paga da «{0}»
+Lì ce n'è abbastanza
+Tolte le commissioni non basta. Scegli un altro modo.
+Si scambia solo ciò che manca. Vedi il prezzo esatto prima di confermare.
+Oppure in altro modo
+Dal portafoglio
