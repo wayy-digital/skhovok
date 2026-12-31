@@ -139,8 +139,8 @@ private fun Scanner(forSend: Boolean, ok: Boolean, onOk: (Boolean) -> Unit) {
         when {
             x.wish != null -> go { nav.replace(ask(x)) }
             // A bare address is someone's card; a sum or a network makes it a request to pay.
-            l?.family != null && l.amount == null && l.chainId == null -> go { nav.replace(FriendPage(Addresses.normalize(l.family, l.address) ?: l.address, x.look, x.all)) }
-            l != null -> go { val w = s.wallet!!; nav.replace(SendPage(s.netsFor(w).firstOrNull { it.family == l.family && (l.chainId == null || it.chainId == l.chainId) }?.native?.id?.takeIf { l.family != ua.skhovok.wallet.core.Family.EVM || l.chainId != null }, l.address, l.amount)) }
+            l?.family != null && l.amount == null && l.chainId == null && l.memo == null -> go { nav.replace(FriendPage(Addresses.normalize(l.family, l.address) ?: l.address, x.look, x.all)) }
+            l != null -> go { val w = s.wallet!!; nav.replace(SendPage(s.netsFor(w).firstOrNull { it.family == l.family && (l.chainId == null || it.chainId == l.chainId) }?.native?.id?.takeIf { l.family != ua.skhovok.wallet.core.Family.EVM || l.chainId != null }, l.address, l.amount, memo = l.memo)) }
             t.startsWith("https://") || t.startsWith("http://") -> msg = tr("Це посилання на сайт, а не адреса гаманця.", "This is a link to a site, not a wallet address.")
             else -> msg = tr("У цьому коді немає адреси гаманця.", "There is no wallet address in this code.")
         }

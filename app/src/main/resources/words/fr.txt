@@ -1199,3 +1199,12 @@ Depuis le portefeuille
 La carte est dans Google Wallet
 Google n’a pas ajouté la carte. {0}
 Une carte avec ton nom et un seul code QR pour tous les réseaux. Google conservera le nom et les adresses.
+Cette adresse est celle d’une plateforme d’échange. Sans commentaire (mémo), elle ne saura pas à qui est l’argent. Reviens en arrière et ajoute-le.
+Format WIF, commence par T
+Format WIF, commence par Q
+La même adresse, écrite autrement : {0}
+Commentaire (mémo)
+C’est ainsi qu’une plateforme sait à qui est l’argent. Si elle t’en a donné un, ajoute-le absolument. Tout le monde voit le commentaire.
+Commentaire
+Si une plateforme demande un mémo ou un commentaire, laisse le champ vide : cette adresse n’en a pas besoin.
+Ce réseau n’a pas de jetons

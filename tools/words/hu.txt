@@ -1224,3 +1224,12 @@ A kártya a Google Walletben van
 A Google nem adta hozzá a kártyát. {0}
 ## 1200
 Kártya a neveddel és egyetlen QR-kóddal minden hálózathoz. A Google megőrzi a nevet és a címeket.
+Ez a cím egy tőzsdéé. Megjegyzés (memo) nélkül nem tudja, kié a pénz. Menj vissza, és add meg.
+WIF formátum, T-vel kezdődik
+WIF formátum, Q-val kezdődik
+Ugyanaz a cím, másképp írva: {0}
+Megjegyzés (memo)
+A tőzsde ebből tudja, kié a pénz. Ha adott egyet, mindenképp írd be. A megjegyzést bárki láthatja.
+Megjegyzés
+Ha egy tőzsde memót vagy megjegyzést kér, hagyd üresen: ennek a címnek nem kell.
+Ezen a hálózaton nincsenek tokenek

@@ -46,7 +46,7 @@ fun SendScreen(r: SendPage) {
     // Everything typed survives a visit to another page and back.
     var assetId by rememberSaveable { mutableStateOf(r.assetId?.takeIf { id -> s.assets(w).any { it.id == id } }) }; val asset = assetId?.let { id -> s.assets(w).firstOrNull { it.id == id } }
     var step by rememberSaveable { mutableStateOf(if (asset == null) Step.ASSET else Step.TO) }; val firstStep = rememberSaveable { step }
-    var to by rememberSaveable { mutableStateOf("") }; var name by rememberSaveable { mutableStateOf<String?>(null) }; var typed by rememberSaveable { mutableStateOf(r.amount?.replace('.', Fmt.decimal) ?: "") }; var fiat by rememberSaveable { mutableStateOf(false) }; var max by rememberSaveable { mutableStateOf(false) }
+    var to by rememberSaveable { mutableStateOf("") }; var name by rememberSaveable { mutableStateOf<String?>(null) }; var typed by rememberSaveable { mutableStateOf(r.amount?.replace('.', Fmt.decimal) ?: "") }; var memo by rememberSaveable { mutableStateOf(r.memo.orEmpty()) }; var fiat by rememberSaveable { mutableStateOf(false) }; var max by rememberSaveable { mutableStateOf(false) }
     fun back() { when (step) { firstStep -> nav.back(); Step.REVIEW -> step = Step.AMOUNT; Step.AMOUNT -> step = Step.TO; else -> step = Step.ASSET } }
     BackHandler(step != firstStep) { back() }
     val a = asset; val price = a?.let { s.price(it) }
@@ -60,11 +60,11 @@ fun SendScreen(r: SendPage) {
                 val only = r.to?.let { Addresses.detect(it) }; val any = list.filter { it.raw.signum() > 0 }; val have = any.filter { only == null || it.asset.net.family == only }
                 item { if (have.isEmpty() && any.isNotEmpty()) Empty(R.drawable.h_wallet, tr("Немає монет для цієї адреси", "No coins for this address"), tr("Вона приймає лише монети мережі {0}.", "It takes only {0} coins.", familyName(only!!)), action = tr("Поповнити", "Top up")) { nav.replace(TopUpPage()) }
                     else if (have.isEmpty()) Empty(R.drawable.h_wallet, tr("Поки нічого надсилати", "Nothing to send yet"), tr("Спершу поповни гаманець.", "Fund the wallet first."), action = tr("Поповнити", "Top up")) { nav.replace(TopUpPage()) }
-                    else Group { have.forEach { h -> row(h.asset.symbol, h.asset.net.title, leading = { AssetLogo(h.asset, 42.dp) }, trailing = { Money(h, s) }) { assetId = h.asset.id; step = Step.TO } } } }
+                    else Group { have.forEach { h -> row(h.asset.symbol, h.asset.net.title, leading = { AssetLogo(h.asset, 42.dp) }, trailing = { Money(h, s) }) { if (assetId != h.asset.id) { to = ""; memo = r.memo.orEmpty() }; assetId = h.asset.id; step = Step.TO } } } }
             }
-            Step.TO -> if (a != null) ToStep(a, w, r.to, ::back) { addr, n -> to = addr; name = n; step = Step.AMOUNT }
-            Step.AMOUNT -> if (a != null) AmountStep(a, s, to, r.exact || r.amount != null, typed, fiat, max, raw, units, { typed = it; max = false }, { fiat = it }, { max = true }, ::back) { step = Step.REVIEW }
-            Step.REVIEW -> if (a != null && raw != null) ReviewStep(SendInput(w, a, to, raw, max), name, ::back, exact = r.exact || r.amount != null)
+            Step.TO -> if (a != null) ToStep(a, w, to.ifEmpty { null } ?: r.to, memo, { memo = it }, ::back) { addr, n -> to = addr; name = n; step = Step.AMOUNT }
+            Step.AMOUNT -> if (a != null) AmountStep(a, s, to, memo, r.exact || r.amount != null, typed, fiat, max, raw, units, { typed = it; max = false }, { fiat = it }, { max = true }, ::back) { step = Step.REVIEW }
+            Step.REVIEW -> if (a != null && raw != null) ReviewStep(SendInput(w, a, to, raw, max, memo = memo.trim().takeIf { it.isNotEmpty() && a.net.family == Family.TON }), name, ::back, exact = r.exact || r.amount != null)
         }
     }
 }
@@ -76,10 +76,10 @@ fun Money(h: Holding, s: AppState) = Column(horizontalAlignment = Alignment.End)
 }
 
 @Composable
-private fun ToStep(a: Asset, w: Wallet, preset: String?, back: () -> Unit, next: (String, String?) -> Unit) {
+private fun ToStep(a: Asset, w: Wallet, preset: String?, memo: String, onMemo: (String) -> Unit, back: () -> Unit, next: (String, String?) -> Unit) {
     val repo = LocalRepo.current; val nav = LocalNav.current; val s by appState(); val ctx = LocalContext.current; val f = a.net.family
     var text by remember { mutableStateOf(preset ?: "") }; var ens by remember { mutableStateOf<String?>(null) }; var looking by remember { mutableStateOf(false) }; var err by remember { mutableStateOf<String?>(null) }
-    fun take(raw: String) { val c = ua.skhovok.wallet.data.CardCode.open(raw); val t = (c?.all ?: raw.split('~')).takeIf { it.size > 1 }?.let { l -> l.firstOrNull { Addresses.detect(it) == f } ?: l[0] } ?: c?.text ?: raw; val l = PaymentLink.parse(t); text = if (l != null && (l.family == f)) l.address else t.trim() }
+    fun take(raw: String) { val c = ua.skhovok.wallet.data.CardCode.open(raw); val t = (c?.all ?: raw.split('~')).takeIf { it.size > 1 }?.let { l -> l.firstOrNull { Addresses.detect(it) == f } ?: l[0] } ?: c?.text ?: raw; val l = PaymentLink.parse(t); text = if (l != null && (l.family == f)) l.address else t.trim(); l?.memo?.let(onMemo) }
     LaunchedEffect(Scanned.text) { Scanned.text?.let { take(it); Scanned.text = null } }
     val direct = Addresses.normalize(f, text)
     LaunchedEffect(text) {
@@ -94,9 +94,10 @@ private fun ToStep(a: Asset, w: Wallet, preset: String?, back: () -> Unit, next:
     fun label(x: String) = book.firstOrNull { it.address.equals(x, true) }?.name ?: s.wallets.firstOrNull { it.addresses[f].equals(x, true) }?.name ?: Support.name(x)
     Screen(tr("Кому", "Recipient"), back, subtitle = "${a.symbol} · ${a.net.title}", bottom = { BigButton(tr("Далі", "Next"), { next(addr!!, label(addr) ?: ens?.let { text.trim() }) }, enabled = addr != null, busy = looking) }) {
         item {
-            Field(text, { text = it }, if (f == Family.EVM) tr("Адреса або ім'я .eth", "Address or .eth name") else tr("Адреса {0}", "{0} address", a.net.title), error = err, single = false, keyboard = KeyboardOptions(autoCorrectEnabled = false, keyboardType = KeyboardType.Uri), hint = ens?.let { Fmt.short(it, 10, 8) } ?: direct?.let { label(it) })
+            Field(text, { text = it }, if (f == Family.EVM) tr("Адреса або ім'я .eth", "Address or .eth name") else tr("Адреса {0}", "{0} address", a.net.title), error = err, single = false, keyboard = KeyboardOptions(autoCorrectEnabled = false, keyboardType = KeyboardType.Uri), hint = ens?.let { Fmt.short(it, 10, 8) } ?: direct?.let { label(it) ?: it.takeIf { x -> f == Family.TON && x != text.trim() }?.let { x -> tr("Та сама адреса, інший запис: {0}", "The same address, spelled differently: {0}", Fmt.short(x, 8, 6)) } })
             Row(Modifier.padding(top = 8.dp), Arrangement.spacedBy(8.dp)) { SmallButton(tr("Вставити", "Paste"), { paste(ctx)?.let(::take) }, icon = R.drawable.h_clipboard); SmallButton(tr("Сканувати", "Scan"), { nav.go(ScanPage(true)) }, icon = R.drawable.h_qr_code) }
         }
+        if (f == Family.TON) item { Field(memo, { onMemo(it.take(PaymentLink.MEMO)) }, tr("Коментар (Memo)", "Comment (memo)"), single = false, hint = tr("Біржа дізнається з нього, чиї це гроші. Якщо вона його дала, впиши обов'язково. Коментар бачать усі.", "An exchange tells by it whose money this is. If it gave you one, be sure to add it. Anyone can see the comment.")) }
         if (book.isNotEmpty()) item { Group(tr("Контакти", "Contacts")) { book.forEach { c -> row(c.name, Fmt.short(c.address, 8, 6), leading = { Letter(c.name, MaterialTheme.colorScheme.tertiary, 40.dp) }) { text = c.address } } } }
         if (own.isNotEmpty()) item { Group(tr("Мої гаманці", "My wallets")) { own.forEach { x -> row(x.name, Fmt.short(x.addresses[f]!!, 8, 6), leading = { WalletMark(x.mark, x.name) }) { text = x.addresses[f]!! } } } }
         if (recent.isNotEmpty()) item { Group(tr("Нещодавні", "Recent")) { recent.forEach { x -> row(Fmt.short(x, 10, 8), icon = R.drawable.h_clock) { text = x } } } }
@@ -104,7 +105,7 @@ private fun ToStep(a: Asset, w: Wallet, preset: String?, back: () -> Unit, next:
 }
 
 @Composable
-private fun AmountStep(a: Asset, s: AppState, to: String, exact: Boolean, typed: String, fiat: Boolean, max: Boolean, raw: BigInteger?, units: BigDecimal?, onType: (String) -> Unit, onFiat: (Boolean) -> Unit, onMax: () -> Unit, back: () -> Unit, next: () -> Unit) {
+private fun AmountStep(a: Asset, s: AppState, to: String, memo: String, exact: Boolean, typed: String, fiat: Boolean, max: Boolean, raw: BigInteger?, units: BigDecimal?, onType: (String) -> Unit, onFiat: (Boolean) -> Unit, onMax: () -> Unit, back: () -> Unit, next: () -> Unit) {
     val have = s.free(s.wallet!!, a); val safe = s.locked(s.wallet!!, a); val price = s.price(a); val over = raw != null && raw > have; val c = MaterialTheme.colorScheme; val haptic = LocalHapticFeedback.current; val cur = s.settings.currency
     fun key(k: Char) {
         haptic.performHapticFeedback(HapticFeedbackType.KeyboardTap); val t = if (max) "" else typed; val dec = if (fiat) 2 else a.decimals
@@ -113,7 +114,7 @@ private fun AmountStep(a: Asset, s: AppState, to: String, exact: Boolean, typed:
     val shown = if (max) (if (fiat && price != null) Fmt.full(BigDecimal(a.amount(have).toDouble() * price).setScale(2, RoundingMode.DOWN)) else Fmt.full(a.amount(have).trimmed(8))) else typed.ifEmpty { "0" }
     // Asked for as "all", because the price of a transfer does not depend on the sum and that one is always possible.
     val repo = LocalRepo.current; var fee by remember { mutableStateOf<Fee?>(null) }
-    LaunchedEffect(a.id, to, have.signum()) { if (have.signum() > 0) fee = runCatching { repo.quote(SendInput(s.wallet!!, a, to, have, true)) }.onFailure { if (it is kotlinx.coroutines.CancellationException) throw it }.getOrNull()?.let { l -> l.firstOrNull { it.speed == Speed.NORMAL } ?: l.first() } }
+    LaunchedEffect(a.id, to, have.signum()) { if (have.signum() > 0) fee = runCatching { repo.quote(SendInput(s.wallet!!, a, to, have, true, memo = memo)) }.onFailure { if (it is kotlinx.coroutines.CancellationException) throw it }.getOrNull()?.let { l -> l.firstOrNull { it.speed == Speed.NORMAL } ?: l.first() } }
     val short = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < 720; val gap = if (short) 5.dp else 8.dp
     Scaffold(containerColor = c.surfaceContainer, topBar = { TopAppBar({ Text(tr("Сума", "Amount")) }, navigationIcon = { BackButton(back) }, colors = TopAppBarDefaults.topAppBarColors(containerColor = c.surfaceContainer)) }) { p ->
         Column(Modifier.padding(p).fillMaxSize().padding(horizontal = pad), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -175,7 +176,7 @@ internal fun ReviewStep(sum: SendInput, name: String?, back: () -> Unit, asked: 
         item { Panel {
             if (name != null && asked == null) Fact(tr("Кому", "To"), name)
             Text(tr("Адреса", "Address"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant); AddressText(i.to, Modifier.padding(top = 6.dp, bottom = 10.dp))
-            Fact(tr("Мережа", "Network"), a.net.title, leading = { NetLogo(a.net, 20.dp) }); Fact(tr("З гаманця", "From the wallet"), i.wallet.name)
+            Fact(tr("Мережа", "Network"), a.net.title, leading = { NetLogo(a.net, 20.dp) }); Fact(tr("З гаманця", "From the wallet"), i.wallet.name); if (i.memo != null) Fact(tr("Коментар", "Comment"), i.memo)
         } }
         if (asked != null && name == null && !self) item { Note(tr("Плати, лише якщо сам домовлявся про ці гроші. Ім'я в запиті можна написати будь-яке.", "Pay only if you agreed on this money yourself. A request can carry any name."), Tone.WARN) } else if (self) item { Note(tr("Це твоя ж адреса.", "This is your own address."), Tone.WARN) } else if (contract) item { Note(tr("За цією адресою працює контракт. Якщо це не біржа чи відомий тобі застосунок, монети можуть застрягнути назавжди.", "This address is a contract. Unless it is an exchange or an app you know, coins may be stuck there for good."), Tone.WARN) } else if (fresh) item { Note(tr("Сюди ти ще не надсилав. Переказ не можна скасувати, тому звір адресу.", "You have not sent here before. Transfers cannot be undone, so check the address."), Tone.WARN) }
         when { fees != null -> item { FeePicker(fees!!, speed, a.net, s, more = {
@@ -205,7 +206,7 @@ fun TxScreen(id: String) {
             if (t.amount.signum() > 0 && t.kind != TxKind.APPROVE) Text((if (out) "\u2212" else "+") + "${Fmt.amount(t.asset.amount(t.amount), 8)} ${t.asset.symbol}", Modifier.padding(top = 6.dp), style = MaterialTheme.typography.headlineLarge, textAlign = TextAlign.Center)
             if (t.toAmount != null && t.toAsset != null) Text("≈ +${Fmt.amount(t.toAsset.amount(t.toAmount))} ${t.toAsset.symbol}", style = MaterialTheme.typography.titleLarge, color = c.primary)
             else if (price != null && t.amount.signum() > 0) Text("≈ " + Fmt.money(t.asset.amount(t.amount).toDouble() * price, s.settings.currency), color = c.onSurfaceVariant)
-            if (t.note != null && t.note != "cancel") Text(t.note, color = c.onSurfaceVariant)
+            if (t.note != null && t.note != "cancel" && t.net.family != Family.TON) Text(t.note, color = c.onSurfaceVariant)
             Text(when (t.status) { TxStatus.OK -> tr("Підтверджено", "Confirmed"); TxStatus.FAILED -> tr("Не виконано", "Failed"); TxStatus.PENDING -> tr("Чекаємо на підтвердження мережі", "Waiting for the network") }, style = MaterialTheme.typography.titleMedium, color = if (t.status == TxStatus.FAILED) c.error else c.onSurface)
         } }
         if (t.suspicious) item { Note(tr("Схоже на спам. Не переходь за посиланнями з назви токена й не копіюй звідси адресу.", "Looks like spam. Do not follow links in the token's name or copy this address."), Tone.DANGER) }
@@ -213,13 +214,14 @@ fun TxScreen(id: String) {
         item { Panel {
             if (t.other.isNotEmpty()) Fact(when (t.kind) { TxKind.RECEIVE -> tr("Від", "From"); TxKind.SEND, TxKind.NFT -> tr("Кому", "To"); else -> tr("Контракт", "Contract") }, who ?: Fmt.short(t.other, 8, 6), sub = who?.let { Fmt.short(t.other, 8, 6) })
             Fact(tr("Коли", "When"), Fmt.dateTime(t.time)); Fact(tr("Мережа", "Network"), t.net.title, leading = { NetLogo(t.net, 20.dp) })
+            if (t.note != null && t.net.family == Family.TON) Fact(tr("Коментар", "Comment"), t.note)
             t.fee?.let { f -> val v = t.feeCoin.amount(f); val p = s.price(t.feeCoin); Fact(tr("Комісія", "Fee"), "${Fmt.amount(v)} ${t.feeCoin.symbol}", sub = p?.let { Fmt.money(v.toDouble() * it, s.settings.currency) }) }
             if (t.op != t.hash) Fact(tr("Номер операції", "Transaction ID"), Fmt.short(t.hash, 8, 6))
         } }
         item { Group {
             if (t.op != t.hash) row(tr("Копіювати номер операції", "Copy transaction ID"), icon = R.drawable.h_document_duplicate, trailing = {}) { copy(ctx, t.hash) }
             if (who == null && !t.suspicious && t.kind in setOf(TxKind.SEND, TxKind.RECEIVE) && t.other.isNotEmpty()) row(tr("Додати до контактів", "Add to contacts"), icon = R.drawable.h_user_plus) { save = true }
-            if (t.kind == TxKind.SEND && s.wallet?.canSign == true) row(tr("Повторити", "Send again"), icon = R.drawable.h_arrow_path) { nav.go(SendPage(t.asset.id, t.other, t.asset.amount(t.amount).toPlainString())) }
+            if (t.kind == TxKind.SEND && s.wallet?.canSign == true) row(tr("Повторити", "Send again"), icon = R.drawable.h_arrow_path) { nav.go(SendPage(t.asset.id, t.other, t.asset.amount(t.amount).toPlainString(), memo = t.note.takeIf { t.net.family == Family.TON })) }
         } }
     }
     if (save) ContactSheet(Contact("", "", t.other, t.net.family)) { save = false }
@@ -252,6 +254,7 @@ fun ReceiveScreen(assetId: String?, ask: Boolean = false) {
                 item { Panel { Text(tr("Адреса {0}", "{0} address", x.net.title), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant); AddressText(addr, Modifier.padding(top = 8.dp)) } }
                 if (Wish.knows(x)) item { Group { row(tr("Попросити суму", "Ask for a sum"), tr("У друга все буде заповнено", "Everything is filled in for your friend"), icon = R.drawable.h_banknotes) { form = true } } }
                 item { Note(tr("Надсилай сюди лише {0} у мережі {1}. Монети з іншої мережі можуть не дійти.", "Send only {0} on {1} here. Coins from another network may be lost.", x.symbol, x.net.title), Tone.WARN) }
+                if (x.net == Net.TON) item { Note(tr("Якщо біржа просить Memo чи коментар, залиш поле порожнім: цій адресі він не потрібен.", "If an exchange asks for a memo or a comment, leave it empty: this address does not need one.")) }
             }
         }
     }

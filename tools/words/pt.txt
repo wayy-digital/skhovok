@@ -1224,3 +1224,12 @@ O cartão está na Carteira do Google
 O Google não adicionou o cartão. {0}
 ## 1200
 Um cartão com o teu nome e um só código QR para todas as redes. O Google vai guardar o nome e os endereços.
+Este endereço é de uma corretora. Sem um comentário (memo), ela não saberá de quem é o dinheiro. Volta atrás e adiciona-o.
+Formato WIF, começa por T
+Formato WIF, começa por Q
+O mesmo endereço, escrito de outra forma: {0}
+Comentário (memo)
+É por ele que a corretora sabe de quem é o dinheiro. Se te deu um, não te esqueças de o adicionar. Qualquer pessoa vê o comentário.
+Comentário
+Se uma corretora pedir um memo ou comentário, deixa vazio: este endereço não precisa.
+Esta rede não tem tokens

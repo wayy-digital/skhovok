@@ -19,7 +19,7 @@ The sums and transfers in the pictures are made up.
 
 ## What it does
 
-- **Networks:** Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche.
+- **Networks:** Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin, TON.
 - **Transfers:** send and receive, request a sum by QR code or link, receipts as a picture or PDF.
 - **Swaps:** inside the app, between networks too. There is a way to get a coin for network fees when you have none.
 - **Savings:** deposits through Lido and Aave, a safe that holds a sum until a date, goals.

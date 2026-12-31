@@ -1224,3 +1224,12 @@ Die Karte ist in Google Wallet
 Google hat die Karte nicht hinzugefügt. {0}
 ## 1200
 Eine Karte mit deinem Namen und einem QR-Code für alle Netzwerke. Google speichert den Namen und die Adressen.
+Diese Adresse gehört einer Börse. Ohne Kommentar (Memo) weiß sie nicht, wessen Geld das ist. Geh zurück und füge ihn hinzu.
+WIF-Format, beginnt mit T
+WIF-Format, beginnt mit Q
+Dieselbe Adresse, anders geschrieben: {0}
+Kommentar (Memo)
+Daran erkennt eine Börse, wessen Geld das ist. Hat sie dir einen gegeben, trag ihn unbedingt ein. Den Kommentar sieht jeder.
+Kommentar
+Wenn eine Börse nach Memo oder Kommentar fragt, lass das Feld leer: Diese Adresse braucht keinen.
+In diesem Netzwerk gibt es keine Token

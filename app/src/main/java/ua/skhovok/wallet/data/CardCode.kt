@@ -64,7 +64,7 @@ object CardCode {
     /** One link for all the networks of a wallet: "all", the look, the addresses and a check, so that a cut link shows nothing instead of half. */
     fun link(l: CardLook, all: Map<Family, String>): String { val list = ORDER.mapNotNull { all[it] }; if (list.size == 1) return link(l, list[0])
         val t = Base64.getUrlEncoder().withoutPadding().encodeToString(pack(l, list[0])) + "." + list.joinToString("~"); return "$PAGE#all.$t.${"%04x".format(sum(t.toByteArray(), "all"))}" }
-    private val ORDER = listOf(Family.TRON, Family.EVM, Family.SOL, Family.BTC)
+    private val ORDER = listOf(Family.TRON, Family.EVM, Family.SOL, Family.BTC, Family.LTC, Family.DOGE, Family.TON)
     private fun openAll(rest: String): Code? { val p = rest.take(600).split('.'); if (p.size != 4 || "%04x".format(sum("${p[1]}.${p[2]}".toByteArray(), "all")) != p[3]) return null
         val list = p[2].split('~').map { r -> Addresses.detect(r)?.let { Addresses.normalize(it, r) } ?: return null }; if (list.size !in 2..ORDER.size || list.distinctBy { Addresses.detect(it) }.size < list.size) return null
         return Code(list[0], runCatching { unpack(Base64.getUrlDecoder().decode(p[1]), list[0]) }.getOrNull(), null, list) }

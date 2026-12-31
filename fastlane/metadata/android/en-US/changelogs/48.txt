@@ -1,0 +1,3 @@
+* Litecoin, Dogecoin and TON: addresses, balance, history and transfers from the same phrase
+* USDT on TON, and a comment (memo) for exchanges; Skhovok warns when an exchange needs one
+* Card with your QR code covers all thirteen networks

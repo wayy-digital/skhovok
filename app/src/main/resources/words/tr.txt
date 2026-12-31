@@ -1199,3 +1199,12 @@ Ya da başka yolla
 Kart Google Cüzdan'da
 Google kartı eklemedi. {0}
 Adının ve tüm ağlar için tek bir QR kodunun olduğu kart. Google adı ve adresleri saklayacak.
+Bu adres bir borsaya ait. Yorum (memo) olmadan paranın kime ait olduğunu bilemez. Geri dön ve ekle.
+WIF biçimi, T ile başlar
+WIF biçimi, Q ile başlar
+Aynı adres, farklı yazılış: {0}
+Yorum (memo)
+Borsa paranın kime ait olduğunu bundan anlar. Sana bir tane verdiyse mutlaka ekle. Yorumu herkes görebilir.
+Yorum
+Bir borsa memo veya yorum isterse boş bırak: bu adresin buna ihtiyacı yok.
+Bu ağda token yok

@@ -48,6 +48,7 @@ object Catalog {
         t(Net.SOLANA, "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN", "TRUMP", "Official Trump", 6, "official-trump", "53746/large/trump.png"),
         t(Net.SOLANA, "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv", "PENGU", "Pudgy Penguins", 6, "pudgy-penguins", "52622/large/PUDGY_PENGUINS_PENGU_PFP.png"),
         t(Net.SOLANA, "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof", "RENDER", "Render", 8, "render-token", "11636/large/rndr.png"),
+        t(Net.TON, "EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs", "USDT", "Tether USD", 6, "tether", "325/large/Tether.png"),
         t(Net.TRON, "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t", "USDT", "Tether USD", 6, "tether", "325/large/Tether.png"),
     )
     val byId = tokens.associateBy { it.id }

@@ -23,7 +23,7 @@ class TopUpTest {
         assertNull("the balance is not known yet", s(mapOf(have))); assertNull("nothing to send", s(mapOf(usdc.id to zero, eth.id to zero))); assertNull("a watched address cannot send anyway", s(mapOf(have, eth.id to zero), w.copy(kind = WalletKind.WATCH)))
     }
     @Test fun respectsWalletAndNetworks() {
-        val s = AppState(wallets = listOf(w)); assertEquals(25, Mercuryo.coins(s, w).size); assertEquals(9, Mercuryo.coins(s, w).count { !it.more })
+        val s = AppState(wallets = listOf(w)); assertEquals(28, Mercuryo.coins(s, w).size); assertEquals(12, Mercuryo.coins(s, w).count { !it.more })
         assertTrue(Mercuryo.coins(s.copy(settings = s.settings.copy(disabledNets = setOf(Net.TRON))), w).none { it.asset.net == Net.TRON })
         assertEquals(listOf("BTC"), Mercuryo.coins(s, w.copy(addresses = w.addresses.filterKeys { it == Family.BTC })).map { it.asset.symbol })
     }

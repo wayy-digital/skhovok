@@ -1199,3 +1199,12 @@ Từ ví
 Thẻ đã có trong Google Wallet
 Google chưa thêm được thẻ. {0}
 Thẻ có tên của bạn và một mã QR cho mọi mạng. Google sẽ lưu tên và các địa chỉ.
+Địa chỉ này thuộc về một sàn giao dịch. Không có ghi chú (memo), sàn sẽ không biết tiền này của ai. Hãy quay lại và thêm vào.
+Định dạng WIF, bắt đầu bằng T
+Định dạng WIF, bắt đầu bằng Q
+Cùng một địa chỉ, cách viết khác: {0}
+Ghi chú (memo)
+Nhờ đó sàn biết tiền này của ai. Nếu sàn đã cho bạn ghi chú, nhớ thêm vào. Ai cũng xem được ghi chú.
+Ghi chú
+Nếu sàn yêu cầu memo hoặc ghi chú, hãy để trống: địa chỉ này không cần.
+Mạng này không có token

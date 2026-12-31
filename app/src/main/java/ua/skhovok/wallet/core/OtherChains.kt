@@ -1,7 +1,6 @@
 package ua.skhovok.wallet.core
 
 import fr.acinq.bitcoin.*
-import fr.acinq.bitcoin.utils.Either
 import org.bouncycastle.math.ec.rfc8032.Ed25519
 import java.math.BigInteger
 
@@ -14,45 +13,66 @@ class InsufficientFunds : Exception("insufficient funds")
 data class BtcPlan(val inputs: List<Utxo>, val amount: Long, val fee: Long, val change: Long)
 
 object Btc {
-    private val chain = Block.LivenetGenesisBlock.hash
-    private const val DUST = 546L
+    /** What sets Bitcoin and its relatives apart: how addresses begin, whether the signature lies apart from the transaction, and the least an output may hold. */
+    enum class Kind(internal val pub: Int, internal val pay: List<Int>, internal val hrp: String?, internal val wif: Int, val dust: Long) {
+        BTC(0x00, listOf(0x05), "bc", 0x80, 546),
+        // The old "3…" spelling is the same as Bitcoin's, so nobody can tell whose it is. Only the new "M…" is taken.
+        LTC(0x30, listOf(0x32), "ltc", 0xb0, 5_460),
+        DOGE(0x1e, listOf(0x16), null, 0x9e, 1_000_000);
 
-    fun script(address: String): ByteArray = when (val r = Bitcoin.addressToPublicKeyScript(chain, address)) {
-        is Either.Right -> Script.write(r.value)
-        is Either.Left -> error("bad address")
+        fun address(key: ByteArray): String { val h = Crypto.hash160(key); return if (hrp != null) Bech32.encodeWitnessAddress(hrp, 0, h) else base58Check(byteArrayOf(pub.toByte()) + h) }
+        /** The script an address stands for. Only the kinds that have rules for spending: what is sent to a version yet to come may be taken by anyone. */
+        fun read(address: String): ByteArray? = runCatching {
+            if (hrp != null && address.startsWith("${hrp}1", true)) { val (h, d, e) = Bech32.decode(if (address == address.uppercase()) address.lowercase() else address); val v = d[0].toInt(); val p = Bech32.five2eight(d, 1)
+                val fits = v == 0 && e == Bech32.Encoding.Bech32 && p.size in listOf(20, 32) || v == 1 && e == Bech32.Encoding.Bech32m && p.size == 32
+                if (h != hrp || !fits) null else byteArrayOf(if (v == 0) 0 else 0x51, p.size.toByte()) + p }
+            else { val raw = unbase58Check(address); val h = raw.copyOfRange(1, raw.size); val first = raw[0].toInt() and 0xff
+                when { raw.size != 21 -> null; first == pub -> "76a914".unhex() + h + "88ac".unhex(); first in pay -> "a914".unhex() + h + 0x87.toByte(); else -> null } }
+        }.getOrNull()
+        /** Virtual bytes of one input. */ internal val input get() = if (hrp != null) 68L else 148L
     }
+    fun kind(f: Family) = when (f) { Family.LTC -> Kind.LTC; Family.DOGE -> Kind.DOGE; else -> { require(f == Family.BTC); Kind.BTC } }
 
-    // P2WPKH input is 68 vB; an output is 9 bytes plus its script; 11 vB covers the rest.
-    private fun vsize(inputs: Int, outScripts: List<Int>) = 11L + 68L * inputs + outScripts.sumOf { 9L + it }
+    fun script(address: String, kind: Kind = Kind.BTC): ByteArray = kind.read(address) ?: error("bad address")
+
+    // An output is 9 bytes plus its script; 11 vB covers the rest.
+    private fun vsize(kind: Kind, inputs: Int, outScripts: List<Int>) = 11L + kind.input * inputs + outScripts.sumOf { 9L + it }
 
     /** Picks coins largest first. With [max] the whole balance goes to the recipient, minus the fee. */
-    fun plan(utxos: List<Utxo>, to: String, from: String, amount: Long, feeRate: Double, max: Boolean): BtcPlan {
-        val toLen = script(to).size; val changeLen = script(from).size
-        fun fee(n: Int, outs: List<Int>) = kotlin.math.ceil(vsize(n, outs) * feeRate).toLong()
+    fun plan(utxos: List<Utxo>, to: String, from: String, amount: Long, feeRate: Double, max: Boolean, kind: Kind = Kind.BTC): BtcPlan {
+        val toLen = script(to, kind).size; val changeLen = script(from, kind).size
+        fun fee(n: Int, outs: List<Int>) = kotlin.math.ceil(vsize(kind, n, outs) * feeRate).toLong()
         val sorted = utxos.sortedWith(compareByDescending<Utxo> { it.confirmed }.thenByDescending { it.value })
         if (max) {
             val total = sorted.sumOf { it.value }; val f = fee(sorted.size, listOf(toLen))
-            if (total - f <= DUST) throw InsufficientFunds()
+            if (total - f <= kind.dust) throw InsufficientFunds()
             return BtcPlan(sorted, total - f, f, 0)
         }
-        require(amount > DUST) { "amount is below the network minimum" }
+        require(amount > kind.dust) { "amount is below the network minimum" }
         val picked = ArrayList<Utxo>(); var sum = 0L
         for (u in sorted) {
             picked += u; sum += u.value
             val f2 = fee(picked.size, listOf(toLen, changeLen)); val change = sum - amount - f2
-            if (change > DUST) return BtcPlan(picked, amount, f2, change)
+            if (change > kind.dust) return BtcPlan(picked, amount, f2, change)
             if (sum - amount >= fee(picked.size, listOf(toLen))) return BtcPlan(picked, amount, sum - amount, 0)
         }
         throw InsufficientFunds()
     }
 
-    fun sign(plan: BtcPlan, to: String, from: String, key: ByteArray): Transaction {
+    fun sign(plan: BtcPlan, to: String, from: String, key: ByteArray, kind: Kind = Kind.BTC): Transaction {
         val priv = PrivateKey(key); val pub = priv.publicKey()
         val outs = buildList {
-            add(TxOut(plan.amount.sat(), script(to)))
-            if (plan.change > 0) add(TxOut(plan.change.sat(), script(from)))
+            add(TxOut(plan.amount.sat(), script(to, kind)))
+            if (plan.change > 0) add(TxOut(plan.change.sat(), script(from, kind)))
         }
         val ins = plan.inputs.map { TxIn(OutPoint(TxId(it.txid), it.vout), ByteVector.empty, 0xfffffffdL) }
+        if (kind.hrp == null) {
+            var tx = Transaction(1, ins.map { it.copy(sequence = 0xffffffffL) }, outs, 0)
+            // Every signature covers the transaction with all the other ones left out, so the order does not matter.
+            plan.inputs.forEachIndexed { i, u -> val sig = tx.signInput(i, Script.pay2pkh(pub), SigHash.SIGHASH_ALL, u.value.sat(), SigVersion.SIGVERSION_BASE, priv)
+                tx = tx.updateSigScript(i, listOf(OP_PUSHDATA(sig), OP_PUSHDATA(pub.value))) }
+            return tx
+        }
         var tx = Transaction(2, ins, outs, 0)
         plan.inputs.forEachIndexed { i, u ->
             val sig = tx.signInput(i, Script.pay2pkh(pub), SigHash.SIGHASH_ALL, u.value.sat(), SigVersion.SIGVERSION_WITNESS_V0, priv)

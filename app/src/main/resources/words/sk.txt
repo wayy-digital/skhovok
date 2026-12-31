@@ -1199,3 +1199,12 @@ Z peňaženky
 Karta je v Peňaženke Google
 Google kartu nepridal. {0}
 Karta s tvojím menom a jedným QR kódom pre všetky siete. Google si uloží meno a adresy.
+Táto adresa patrí burze. Bez komentára (memo) nezistí, čie sú to peniaze. Vráť sa a doplň ho.
+Formát WIF, začína na T
+Formát WIF, začína na Q
+Tá istá adresa, iný zápis: {0}
+Komentár (memo)
+Burza podľa neho zistí, čie sú to peniaze. Ak ti ho dala, určite ho vyplň. Komentár vidia všetci.
+Komentár
+Ak burza žiada memo alebo komentár, nechaj pole prázdne: táto adresa ho nepotrebuje.
+Táto sieť nemá tokeny

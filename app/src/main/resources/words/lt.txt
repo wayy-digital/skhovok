@@ -1199,3 +1199,12 @@ Iš piniginės
 Kortelė yra „Google“ piniginėje
 „Google“ kortelės nepridėjo. {0}
 Kortelė su tavo vardu ir vienu QR kodu visiems tinklams. „Google“ saugos vardą ir adresus.
+Šis adresas priklauso biržai. Be komentaro (memo) ji nesužinos, kieno tai pinigai. Grįžk ir jį įrašyk.
+WIF formatas, prasideda T
+WIF formatas, prasideda Q
+Tas pats adresas, kitaip užrašytas: {0}
+Komentaras (memo)
+Pagal jį birža sužino, kieno tai pinigai. Jei ji tau jį davė, būtinai įrašyk. Komentarą mato visi.
+Komentaras
+Jei birža prašo memo ar komentaro, palik lauką tuščią: šiam adresui jo nereikia.
+Šiame tinkle nėra žetonų

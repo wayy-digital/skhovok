@@ -68,8 +68,15 @@ import ua.skhovok.wallet.data.*
 import ua.skhovok.wallet.ui.*
 import ua.skhovok.wallet.ui.components.*
 
-private val families = listOf(Family.EVM, Family.BTC, Family.SOL, Family.TRON)
-internal fun main(f: Family) = when (f) { Family.EVM -> Net.ETHEREUM; Family.BTC -> Net.BITCOIN; Family.SOL -> Net.SOLANA; Family.TRON -> Net.TRON }
+private val families = listOf(Family.EVM, Family.BTC, Family.SOL, Family.TRON, Family.LTC, Family.DOGE, Family.TON)
+internal fun main(f: Family) = when (f) { Family.EVM -> Net.ETHEREUM; Family.BTC -> Net.BITCOIN; Family.SOL -> Net.SOLANA; Family.TRON -> Net.TRON; Family.LTC -> Net.LITECOIN; Family.DOGE -> Net.DOGECOIN; Family.TON -> Net.TON }
+/** Which network's address to show. A few fit in a row of buttons; more of them wrap, so that none is hidden behind the edge. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun Nets(all: List<Family>, on: Family, modifier: Modifier = Modifier, pick: (Family) -> Unit) { val haptic = LocalHapticFeedback.current; fun take(f: Family) { if (f != on) { haptic.performHapticFeedback(HapticFeedbackType.SegmentTick); pick(f) } }
+    if (all.size <= 4) Choice(all.map { it to main(it).title }, on, ::take, modifier)
+    else FlowRow(modifier.fillMaxWidth(), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)) { all.forEach { f -> FilterChip(f == on, { take(f) }, { Text(main(f).title) }, leadingIcon = { NetLogo(main(f), 20.dp) }) } } }
+
 internal fun unnamed() = tr("Мій гаманець", "My wallet")
 
 /** The colors of a card: [ink] for the words on its [ground]. */
@@ -91,7 +98,7 @@ fun MyCode(onClose: () -> Unit, modifier: Modifier = Modifier, /** What floats o
             FilledTonalIconButton({ edit = true }, IconButtonDefaults.shapes()) { HIcon(R.drawable.h_cog_6_tooth, tr("Налаштування картки", "Card settings")) }
         } }
         item("card") { Box(Modifier.widthIn(max = 420.dp).fillMaxWidth()) { VisitingCard(look, f, address, nets) } }
-        if (can.size > 1) item("net") { Choice(can.map { it to main(it).title }, f, { haptic.performHapticFeedback(HapticFeedbackType.SegmentTick); picked = it }, Modifier.wide()) }
+        if (can.size > 1) item("net") { Nets(can, f, Modifier.wide()) { picked = it } }
         item("do") { Row(Modifier.wide(), Arrangement.spacedBy(8.dp)) {
             BigButton(tr("Поділитися", "Share"), { if (!busy) { busy = true; scope.launch { try { shareImage(ctx, picture(ctx, pen, type, coat, look, f, address, nets), address) } catch (e: Exception) { if (e is CancellationException) throw e; shareText(ctx, address) } finally { busy = false } } } }, Modifier.weight(1f), R.drawable.h_share)
             BigButton(tr("Копіювати", "Copy"), { haptic.performHapticFeedback(HapticFeedbackType.Confirm); copy(ctx, address) }, Modifier.weight(1f), R.drawable.h_document_duplicate, tonal = true)

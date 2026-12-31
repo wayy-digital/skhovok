@@ -1199,3 +1199,12 @@ Dal portafoglio
 La carta è in Google Wallet
 Google non ha aggiunto la carta. {0}
 Una carta con il tuo nome e un solo codice QR per tutte le reti. Google conserverà il nome e gli indirizzi.
+Questo indirizzo è di un exchange. Senza un commento (memo) non saprà di chi sono i soldi. Torna indietro e aggiungilo.
+Formato WIF, inizia con T
+Formato WIF, inizia con Q
+Lo stesso indirizzo, scritto diversamente: {0}
+Commento (memo)
+Da questo l’exchange capisce di chi sono i soldi. Se te ne ha dato uno, aggiungilo sempre. Il commento lo vedono tutti.
+Commento
+Se un exchange chiede un memo o un commento, lascia vuoto: a questo indirizzo non serve.
+Questa rete non ha token

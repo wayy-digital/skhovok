@@ -98,7 +98,7 @@ object Herald {
 
     private fun settled(ctx: Context, s: AppState, t: Tx) {
         if (!s.settings.tellMoney || t.kind == TxKind.APPROVE) return
-        val sum = if (s.settings.hideBalances || t.kind == TxKind.NFT || t.amount.signum() == 0) (t.note ?: t.asset.symbol) else "${Fmt.amount(t.asset.amount(t.amount))} ${t.asset.symbol}"
+        val sum = if (s.settings.hideBalances || t.kind == TxKind.NFT || t.amount.signum() == 0) (t.note?.takeIf { t.kind == TxKind.NFT } ?: t.asset.symbol) else "${Fmt.amount(t.asset.amount(t.amount))} ${t.asset.symbol}"
         val who = s.contacts.firstOrNull { it.address.equals(t.other, true) }?.name ?: s.wallets.firstOrNull { w -> w.addresses.values.any { it.equals(t.other, true) } }?.name ?: Fmt.short(t.other)
         if (t.status == TxStatus.OK) Notices.show(ctx, t.id.hashCode(), Notices.MONEY, when (t.kind) { TxKind.SEND, TxKind.NFT -> tr("Надіслано ", "Sent ") + sum; TxKind.SWAP -> tr("Обмін виконано", "Swap done"); else -> txTitle(t) },
             when (t.kind) { TxKind.SEND, TxKind.NFT -> tr("Кому: {0}. Квитанція готова", "To {0}. The receipt is ready", who); TxKind.SWAP -> "$sum → ${t.toAsset?.symbol}. " + tr("Квитанція готова", "The receipt is ready"); else -> if (t.kind == TxKind.CONTRACT) t.net.title else "$sum · ${t.net.title}" }, t.id)

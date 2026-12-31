@@ -1199,3 +1199,12 @@ Desde la billetera
 La tarjeta está en Google Wallet
 Google no añadió la tarjeta. {0}
 Una tarjeta con tu nombre y un solo código QR para todas las redes. Google guardará el nombre y las direcciones.
+Esta dirección es de un exchange. Sin un comentario (memo) no sabrá de quién es el dinero. Vuelve y añádelo.
+Formato WIF, empieza por T
+Formato WIF, empieza por Q
+La misma dirección, escrita de otra forma: {0}
+Comentario (memo)
+Con él, el exchange sabe de quién es el dinero. Si te dio uno, no olvides añadirlo. El comentario lo ve cualquiera.
+Comentario
+Si un exchange pide un memo o comentario, déjalo vacío: esta dirección no lo necesita.
+Esta red no tiene tokens

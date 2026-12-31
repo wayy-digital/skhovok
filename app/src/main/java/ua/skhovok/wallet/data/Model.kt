@@ -29,6 +29,10 @@ enum class Net(
     ETHEREUM("Ethereum", Family.EVM, 1, "ETH", "Ethereum", 18, "ethereum", 0xFF627EEA, listOf("https://ethereum-rpc.publicnode.com", "https://eth.drpc.org"), "279/large/ethereum.png", llama = "ethereum"),
     SOLANA("Solana", Family.SOL, 0, "SOL", "Solana", 9, "solana", 0xFF9945FF, listOf("https://api.mainnet-beta.solana.com", "https://solana-rpc.publicnode.com"), "4128/large/solana.png", llama = "solana"),
     TRON("TRON", Family.TRON, 0, "TRX", "TRON", 6, "tron", 0xFFEB0029, listOf("https://tron-rpc.publicnode.com", "https://api.trongrid.io"), "1094/large/photo_2026-04-13_09-59-16.png", llama = "tron"),
+    LITECOIN("Litecoin", Family.LTC, 0, "LTC", "Litecoin", 8, "litecoin", 0xFF345D9D, listOf("https://litecoinspace.org/api", "https://blockbook.ltc.zelcore.io/api/v2"), "2/large/litecoin.png"),
+    DOGECOIN("Dogecoin", Family.DOGE, 0, "DOGE", "Dogecoin", 8, "dogecoin", 0xFFBA9F33, listOf("https://blockbook.doge.zelcore.io/api/v2", "https://api.blockcypher.com/v1/doge/main"), "5/large/dogecoin.png"),
+    // The coin was called Toncoin until June 2026. The network kept its name.
+    TON("TON", Family.TON, 0, "GRAM", "Gram", 9, "the-open-network", 0xFF0098EA, listOf("https://tonapi.io/v2", "https://toncenter.com/api"), "17980/large/Gram_Circular_Badge.png", llama = "ton"),
     BNB("BNB Smart Chain", Family.EVM, 56, "BNB", "BNB", 18, "binancecoin", 0xFFF0B90B, listOf("https://bsc-rpc.publicnode.com", "https://bsc-dataseed.bnbchain.org"), "825/large/bnb-icon2_2x.png", llama = "bsc"),
     BASE("Base", Family.EVM, 8453, "ETH", "Ethereum", 18, "ethereum", 0xFF0052FF, listOf("https://base-rpc.publicnode.com", "https://mainnet.base.org"), "279/large/ethereum.png", llama = "base"),
     ARBITRUM("Arbitrum", Family.EVM, 42161, "ETH", "Ethereum", 18, "ethereum", 0xFF28A0F0, listOf("https://arbitrum-one-rpc.publicnode.com", "https://arb1.arbitrum.io/rpc"), "279/large/ethereum.png", llama = "arbitrum"),
@@ -165,7 +169,7 @@ data class AppState(
     @kotlinx.serialization.Transient private val held = java.util.concurrent.ConcurrentHashMap<Wallet, List<Holding>>()
     private fun list(w: Wallet): List<Holding> {
         val d = data[w.id] ?: WalletData()
-        val main = setOf(Net.BITCOIN, Net.ETHEREUM, Net.SOLANA, Net.TRON, Net.SEPOLIA)
+        val main = setOf(Net.BITCOIN, Net.ETHEREUM, Net.SOLANA, Net.TRON, Net.LITECOIN, Net.DOGECOIN, Net.TON, Net.SEPOLIA)
         return assets(w).mapNotNull { a ->
             val bal = d.balances[a.id] ?: BigInteger.ZERO
             val shown = a.id in pinnedAssets || (a.id !in hiddenAssets && (bal.signum() > 0 || (a.isNative && a.net in main) || a.id == USDT_TRON))
@@ -188,7 +192,7 @@ data class AppState(
 }
 
 /** Less than this does not pay for moving a token even on a quiet day. */
-val Net.feeFloor: BigInteger get() = BigInteger(when (this) { Net.ETHEREUM, Net.SEPOLIA -> "10000000000000"; Net.BASE, Net.OPTIMISM, Net.ARBITRUM -> "250000000000"; Net.BNB -> "2000000000000"; Net.POLYGON -> "1000000000000000"; Net.AVALANCHE -> "10000000000000"; Net.SOLANA -> "5000"; Net.TRON -> "300000"; else -> "1" })
+val Net.feeFloor: BigInteger get() = BigInteger(when (this) { Net.ETHEREUM, Net.SEPOLIA -> "10000000000000"; Net.BASE, Net.OPTIMISM, Net.ARBITRUM -> "250000000000"; Net.BNB -> "2000000000000"; Net.POLYGON -> "1000000000000000"; Net.AVALANCHE -> "10000000000000"; Net.SOLANA -> "5000"; Net.TRON -> "300000"; Net.TON -> "60000000"; else -> "1" })
 
 /** Tokens that cannot move, because their network takes its fee in [native] and there is none. */
 data class FeeGap(val token: Asset, val native: Asset)

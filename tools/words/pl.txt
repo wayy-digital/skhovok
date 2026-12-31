@@ -1224,3 +1224,12 @@ Karta jest w Portfelu Google
 Google nie dodał karty. {0}
 ## 1200
 Karta z twoim imieniem i jednym kodem QR dla wszystkich sieci. Google zachowa imię i adresy.
+To adres giełdy. Bez komentarza (memo) nie dowie się ona, czyje to pieniądze. Wróć i go wpisz.
+Format WIF, zaczyna się od T
+Format WIF, zaczyna się od Q
+Ten sam adres, inny zapis: {0}
+Komentarz (memo)
+Giełda rozpoznaje po nim, czyje to pieniądze. Jeśli ci go podała, koniecznie go wpisz. Komentarz widzą wszyscy.
+Komentarz
+Jeśli giełda prosi o memo lub komentarz, zostaw pole puste: ten adres go nie potrzebuje.
+Ta sieć nie ma tokenów

@@ -115,6 +115,7 @@ fun explain(e: Throwable): String = when (e) {
     is WalletError.Reverted -> tr("Контракт відхилить цю операцію", "The contract would reject this") + (e.reason?.let { ": $it" } ?: ".")
     is WalletError.TooSmall -> tr("Замала сума. Мінімум для цієї мережі: {0}.", "Too small. This network's minimum is {0}.", e.min)
     is WalletError.MustLeave -> tr("Залиш на рахунку щонайменше {0} або надішли все.", "Leave at least {0} on the account or send everything.", e.min)
+    is WalletError.NoMemo -> tr("Це адреса біржі. Без коментаря (Memo) вона не дізнається, чиї це гроші. Повернись і впиши його.", "This address belongs to an exchange. Without a comment (memo) it cannot tell whose money this is. Go back and add it.")
     is WalletError.BadRecipient -> tr("На цю адресу не можна надіслати цей токен.", "This token cannot be sent to that address.")
     is WalletError.FeeJumped -> tr("Комісія мережі зросла в кілька разів, тому нічого не підписано. Спробуй ще раз.", "The network fee jumped several times, so nothing was signed. Try again.")
     is WalletError.Rejected -> tr("Мережа не прийняла операцію", "The network did not accept it") + (e.reason?.take(140)?.let { ": $it" } ?: ".")

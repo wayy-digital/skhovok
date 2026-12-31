@@ -12,8 +12,8 @@ android {
         applicationId = "ua.skhovok.wallet"
         minSdk = 26
         targetSdk = 36
-        versionCode = 47
-        versionName = "1.34.0"
+        versionCode = 48
+        versionName = "1.35.0"
         // Where the newest APK lies.
         buildConfigField("String", "SITE", "\"https://skhovok-app.vercel.app\"")
         // The number of the issuer of cards in Google Wallet and the account that issues them. Without the number there is no button. Neither is a secret.

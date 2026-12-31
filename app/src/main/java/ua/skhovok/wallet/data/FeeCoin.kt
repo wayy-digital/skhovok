@@ -35,12 +35,12 @@ object FeeCoin {
     const val CAP = 26.0
     private const val JUP = "https://api.jup.ag/swap/v2"
     private const val INTENTS = "https://1click.chaindefuser.com/v0"
-    private val chains = mapOf(Net.BITCOIN to "btc", Net.ETHEREUM to "eth", Net.SOLANA to "sol", Net.TRON to "tron", Net.BNB to "bsc", Net.BASE to "base", Net.ARBITRUM to "arb", Net.OPTIMISM to "op", Net.POLYGON to "pol", Net.AVALANCHE to "avax")
+    private val chains = mapOf(Net.BITCOIN to "btc", Net.ETHEREUM to "eth", Net.SOLANA to "sol", Net.TRON to "tron", Net.LITECOIN to "ltc", Net.DOGECOIN to "doge", Net.BNB to "bsc", Net.BASE to "base", Net.ARBITRUM to "arb", Net.OPTIMISM to "op", Net.POLYGON to "pol", Net.AVALANCHE to "avax")
     /** Names of coins on the exchange between networks: our id to theirs. Empty until it has been asked. */
     private val names = MutableStateFlow<Map<String, String>>(emptyMap()); val known: kotlinx.coroutines.flow.StateFlow<Map<String, String>> get() = names
 
     /** Networks that take a fee in a coin of their own that may be missing. */
-    fun nets(s: AppState, w: Wallet) = s.netsFor(w).filter { !it.test && it != Net.BITCOIN }
+    fun nets(s: AppState, w: Wallet) = s.netsFor(w).filter { !it.test && it in chains && it.family !in listOf(Family.BTC, Family.LTC, Family.DOGE) }
     /** Enough for a usual transfer of a token. On TRON it is far more than elsewhere. */
     fun enough(net: Net): BigInteger = if (net == Net.TRON) BigInteger.valueOf(7_000_000) else net.feeFloor
     /** Networks where tokens lie and there is nothing to pay the fee with, not even a dollar coin that would do (see [Payer]); the most valuable first. A balance never read is unknown, not zero. */

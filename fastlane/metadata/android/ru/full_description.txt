@@ -1,6 +1,6 @@
 Криптокошелёк для Android, который хранит ключи на твоём телефоне. Без регистрации и рекламы.
 
-* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon и Avalanche
+* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin и TON
 * Отправить, получить и попросить деньги QR-кодом или ссылкой
 * Обмен прямо в приложении, в том числе между сетями
 * Депозиты через Lido и Aave, сейф, который держит сумму до нужной даты, цели

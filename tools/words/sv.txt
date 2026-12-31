@@ -1224,3 +1224,12 @@ Kortet finns i Google Wallet
 Google lade inte till kortet. {0}
 ## 1200
 Ett kort med ditt namn och en enda QR-kod för alla nätverk. Google sparar namnet och adresserna.
+Adressen tillhör en börs. Utan kommentar (memo) vet den inte vems pengarna är. Gå tillbaka och lägg till den.
+WIF-format, börjar med T
+WIF-format, börjar med Q
+Samma adress, skriven på ett annat sätt: {0}
+Kommentar (memo)
+Med den vet börsen vems pengarna är. Har du fått en måste du ange den. Alla kan se kommentaren.
+Kommentar
+Om en börs ber om memo eller kommentar, lämna fältet tomt: den här adressen behöver ingen.
+Det här nätverket har inga tokens

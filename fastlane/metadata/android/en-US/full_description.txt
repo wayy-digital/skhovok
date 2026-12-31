@@ -1,6 +1,6 @@
 A crypto wallet for Android that keeps the keys on your phone. No sign-up, no ads.
 
-* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon and Avalanche
+* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin and TON
 * Send, receive and request money by QR code or link
 * Swaps inside the app, between networks too
 * Deposits through Lido and Aave, a safe that holds a sum until a date, goals

@@ -1224,3 +1224,12 @@ Kartu ada di Google Wallet
 Google tidak menambahkan kartu. {0}
 ## 1200
 Kartu dengan namamu dan satu kode QR untuk semua jaringan. Google akan menyimpan nama dan alamatnya.
+Alamat ini milik bursa. Tanpa komentar (memo), bursa tidak tahu ini uang siapa. Kembali dan tambahkan.
+Format WIF, diawali T
+Format WIF, diawali Q
+Alamat yang sama, ditulis berbeda: {0}
+Komentar (memo)
+Dari sini bursa tahu ini uang siapa. Jika kamu diberi memo, pastikan menambahkannya. Siapa pun bisa melihat komentar.
+Komentar
+Jika bursa meminta memo atau komentar, kosongkan saja: alamat ini tidak membutuhkannya.
+Jaringan ini tidak punya token

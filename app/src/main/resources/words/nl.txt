@@ -1199,3 +1199,12 @@ Uit wallet
 De kaart staat in Google Wallet
 Google heeft de kaart niet toegevoegd. {0}
 Een kaart met je naam en één QR-code voor alle netwerken. Google bewaart de naam en de adressen.
+Dit adres is van een beurs. Zonder opmerking (memo) weet die niet van wie het geld is. Ga terug en voeg hem toe.
+WIF-formaat, begint met T
+WIF-formaat, begint met Q
+Hetzelfde adres, anders geschreven: {0}
+Opmerking (memo)
+Hieraan ziet een beurs van wie het geld is. Heb je er een gekregen, vul die dan zeker in. Iedereen kan de opmerking zien.
+Opmerking
+Vraagt een beurs om een memo of opmerking, laat dat dan leeg: dit adres heeft er geen nodig.
+Dit netwerk heeft geen tokens

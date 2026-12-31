@@ -1199,3 +1199,12 @@ From the wallet
 The card is in Google Wallet
 Google did not add the card. {0}
 A card with your name and one QR code for all networks. Google will keep the name and the addresses.
+This address belongs to an exchange. Without a comment (memo) it cannot tell whose money this is. Go back and add it.
+WIF format, starts with T
+WIF format, starts with Q
+The same address, spelled differently: {0}
+Comment (memo)
+An exchange tells by it whose money this is. If it gave you one, be sure to add it. Anyone can see the comment.
+Comment
+If an exchange asks for a memo or a comment, leave it empty: this address does not need one.
+This network has no tokens

@@ -17,7 +17,7 @@
         <activity android:name=".HomeActivity" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|fontScale|keyboard|keyboardHidden|navigation|uiMode|locale|layoutDirection">
             <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/>
-                <data android:scheme="bitcoin"/><data android:scheme="ethereum"/><data android:scheme="solana"/><data android:scheme="tron"/></intent-filter>
+                <data android:scheme="bitcoin"/><data android:scheme="ethereum"/><data android:scheme="solana"/><data android:scheme="tron"/><data android:scheme="litecoin"/><data android:scheme="dogecoin"/><data android:scheme="ton"/></intent-filter>
             <!-- The code on a visiting card. Android checks with the site that the link is ours and then opens the app without asking. -->
             <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/>
                 <data android:scheme="https" android:host="skhovok-app.vercel.app" android:path="/c"/></intent-filter>

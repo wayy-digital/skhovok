@@ -19,7 +19,7 @@
 
 ## Что умеет
 
-- **Сети:** Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche.
+- **Сети:** Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin, TON.
 - **Переводы:** отправить и получить, попросить сумму QR-кодом или ссылкой, квитанция картинкой или PDF.
 - **Обмен:** прямо в приложении, в том числе между сетями. Если нет монеты на комиссию сети, её можно получить здесь же.
 - **Накопления:** депозиты через Lido и Aave, сейф, который держит сумму до нужной даты, цели.

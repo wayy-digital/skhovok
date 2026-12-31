@@ -1,0 +1,47 @@
+{
+ "ltc": {
+  "hex": "0200000000010201aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0000000000fdffffff02bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb0100000000fdffffff0260ae0a000000000016001443eb4f1034ab18ef576db0c17b302a493913f8ca588004000000000016001496cd3178f3de0f307bcee1aeaa4d5987862dd30a024830450221008f449bcc1d8f05ab012c42f996212abe5980c71e0d6630baa4d4a6dab5865c35022006cb65c8cc87a79920a4ca589d6bbd4f6d97ab981a45accfa343e462cfaf18d8012102e49c9b9b5d0f127235dc26a0c252814c52fb333d651a946773f59d72c2da99040247304402201f9562eb9e00259260e4852c73c54319cc4eeac1a03c4afb3ff0d0cdc5a11d1902202cb89bd9e60a260861c2473a75e21f746299bc8e31e3af03a22ff5f0eeea492e012102e49c9b9b5d0f127235dc26a0c252814c52fb333d651a946773f59d72c2da990400000000",
+  "id": "829e00d271afdd5035ba7be13e4a73d0ede97ebf695dcac025dc6817b84b43ee",
+  "from": "ltc1qjmxnz78nmc8nq77wuxh25n2es7rzm5c2rkk4wh",
+  "to": "ltc1qg0457yp54vvw74mdkrqhkvp2fyu387x2c8zs43",
+  "wif": "T5ZCYhLqXu6EJKk2nhjvwsaLH357CisixhLGWpKXEiqWTUtzte6o",
+  "m": "M9TQAWC2R2sGUmWodGk6DH6TNvVxiqXnU6",
+  "old": "LYyKS4hm5QcmAWntuZSA6Kp5TKg9fCeLQn",
+  "tap": "ltc1pyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3q29u36u"
+ },
+ "doge": {
+  "hex": "010000000201aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa000000006a4730440220204de0bb1ce3400e59c42cd94c45597bd7a0f3858247d3676f22d4d343f2feaf0220662c50ed1ebfcc8b941c9067eabbee8f30b559dc0d77344961a502c900e3fa00012102cc6b0dc33aabcf3a23643e5e2919a80c50fb3dd2129ce409bbc5f0d4643d05e0ffffffff02bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb010000006a473044022100828561d7e71e5f0a2e03df6a0930d4a06ccb2a5af2fd46baef19a6621063904c021f04c182660b2bef4880cb3c970341de78f5d747f48bc0238f1f224ce1f297fb012102cc6b0dc33aabcf3a23643e5e2919a80c50fb3dd2129ce409bbc5f0d4643d05e0ffffffff020027b929000000001976a914b1c77e3103a1374d9d2a48618b71872eaa19e60e88acc0579511000000001976a9144a483568665dcdfa68dd58a1f62893448a64333988ac00000000",
+  "id": "d79eb029caa23bb3e1596867cca560100c08ed9fa87586b1b3402bb2aef35d14",
+  "from": "DBus3bamQjgJULBJtYXpEzDWQRwF5iwxgC",
+  "to": "DMM78DyiwEPzWmykiQQUFcPcUv13YPe2ZK",
+  "wif": "QPkeC1ZfHx3c9g7WTj9cQ8gnvk2iSAfAcbq1aVAWjNTwDAKfZUzx",
+  "p2sh": "9szWbTqxXytjadcNwXRAdmURkoHYpkTR8m"
+ },
+ "ton": {
+  "plain": {
+   "root": "f0cac46b053aeaba34904a9d6f662d88550e0ea7e8726149b3fc9303669ae3e3",
+   "hash": "f0cac46b053aeaba34904a9d6f662d88550e0ea7e8726149b3fc9303669ae3e3"
+  },
+  "first": {
+   "root": "9ed9418001d1f88de5bd6302a2631b7b72590526aea05544cc59574044e76a2a",
+   "hash": "9108d997d8a2872858845cfaaf273c4660c65ca0b10d38334f99430c6920eca9"
+  },
+  "all": {
+   "root": "b4eac11fb88be0e0ed379595600cce19bb2bbdf410291e99ddfc2204dd5ed49d",
+   "hash": "b4eac11fb88be0e0ed379595600cce19bb2bbdf410291e99ddfc2204dd5ed49d"
+  },
+  "long": {
+   "root": "e2b7ffe334ce6d1d8af0313ad28a37dce018f76f481d9953326dd4e9e1c07d47",
+   "hash": "e2b7ffe334ce6d1d8af0313ad28a37dce018f76f481d9953326dd4e9e1c07d47"
+  },
+  "jetton": {
+   "root": "708fed588ed4c91c64674f574b7bc212958832c4c82a5411bb959b051ef4c98c",
+   "hash": "708fed588ed4c91c64674f574b7bc212958832c4c82a5411bb959b051ef4c98c"
+  },
+  "raw": "0:335996ba9cce6625ebfdd7019ced50927c1a08b1846a289a55efc37c01d77df9",
+  "eq": "EQAzWZa6nM5mJev91wGc7VCSfBoIsYRqKJpV78N8Add9-U9d",
+  "uq": "UQAzWZa6nM5mJev91wGc7VCSfBoIsYRqKJpV78N8Add9-RKY",
+  "test": "kQAzWZa6nM5mJev91wGc7VCSfBoIsYRqKJpV78N8Add9-fTX",
+  "std": "EQAzWZa6nM5mJev91wGc7VCSfBoIsYRqKJpV78N8Add9+U9d"
+ }
+}

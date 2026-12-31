@@ -1224,3 +1224,12 @@ Karta je v Google Peněžence
 Google kartu nepřidal. {0}
 ## 1200
 Karta s tvým jménem a jedním QR kódem pro všechny sítě. Google si uloží jméno a adresy.
+Tato adresa patří burze. Bez komentáře (memo) nepozná, čí jsou to peníze. Vrať se a doplň ho.
+Formát WIF, začíná na T
+Formát WIF, začíná na Q
+Stejná adresa, jiný zápis: {0}
+Komentář (memo)
+Burza podle něj pozná, čí jsou to peníze. Pokud ti ho dala, určitě ho vyplň. Komentář vidí všichni.
+Komentář
+Pokud burza chce memo nebo komentář, nech pole prázdné: tato adresa ho nepotřebuje.
+Tato síť nemá tokeny

@@ -47,11 +47,11 @@ fun Root(repo: Repo, bio: Biometrics, link: PaymentLink?, onLink: () -> Unit, se
             // The keypad too: a recording of the screen shows which keys light up.
             val sensitive = s.settings.blockScreenshots || locked || auth.request != null || top is SecretPage || top is ImportWallet || top is NewPin || top is BackupPage || top is NewSeed
             DisposableEffect(sensitive) { secure(sensitive); onDispose { } }
-            LaunchedEffect(open) { if (open) repo.rescue() }
+            LaunchedEffect(open) { if (open) { repo.rescue(); repo.widen() } }
             LaunchedEffect(card, locked, s.wallets.size) { if (card != null && !locked && s.wallets.isNotEmpty()) { nav.home(); nav.go(ask(card)); onCard() } }
             LaunchedEffect(link, locked, s.wallets.size) {
                 val l = link
-                if (l != null && !locked && s.wallets.isNotEmpty()) { nav.home(); nav.go(SendPage(s.netsFor(s.wallet!!).firstOrNull { it.family == l.family && (l.chainId == null || it.chainId == l.chainId) }?.native?.id, l.address, l.amount)); onLink() }
+                if (l != null && !locked && s.wallets.isNotEmpty()) { nav.home(); nav.go(SendPage(s.netsFor(s.wallet!!).firstOrNull { it.family == l.family && (l.chainId == null || it.chainId == l.chainId) }?.native?.id, l.address, l.amount, memo = l.memo)); onLink() }
             }
             LaunchedEffect(connect, locked, s.wallets.size) { if (connect != null && !locked && s.wallets.isNotEmpty()) { repo.wc.pair(connect); onConnect() } }
             // From a widget: straight to the place it names.

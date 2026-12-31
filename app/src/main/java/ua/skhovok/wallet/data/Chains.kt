@@ -49,6 +49,8 @@ sealed class WalletError : IOException() {
     /** Solana does not allow a tiny leftover: an account is either empty or holds the minimum. */
     class MustLeave(val min: String) : WalletError()
     class BadRecipient : WalletError()
+    /** An exchange cannot tell whose money it is without a comment. */
+    class NoMemo : WalletError()
     /** The fee grew several times over between the agreement and the signature. */
     class FeeJumped : WalletError()
     class Rejected(val reason: String?) : WalletError()
@@ -279,54 +281,98 @@ data class Nft(val net: Net, val contract: String, val tokenId: BigInteger, val 
     val id get() = "${net.name}:$contract:$tokenId"
 }
 
-class BtcChain(private val urls: (Net) -> List<String>) {
-    private suspend fun obj(path: String) = Http.first(urls(Net.BITCOIN)) { u -> try { Http.get(u + path) } catch (e: kotlinx.serialization.SerializationException) { throw IOException("bad answer") } }
+/** Bitcoin, Litecoin and Dogecoin: the same rules, but every free server speaks a language of its own. */
+class BtcChain(private val urls: (Net) -> List<String>, private val net: Net = Net.BITCOIN) {
+    private val kind = Btc.kind(net.family)
 
-    suspend fun balance(a: String): BigInteger = obj("/address/$a").let { r ->
-        fun s(k: String) = (r[k]["funded_txo_sum"].long ?: 0) - (r[k]["spent_txo_sum"].long ?: 0)
-        BigInteger.valueOf(s("chain_stats") + s("mempool_stats"))
+    /** A payment as the network keeps it: who put in how much, who got how much. */
+    private class Move(val id: String, val done: Boolean, val time: Long, val fee: Long, val ins: List<Pair<String, Long>>, val outs: List<Pair<String, Long>>)
+    private interface Server {
+        suspend fun balance(a: String): Long
+        suspend fun coins(a: String): List<Utxo>
+        /** Units per virtual byte: cheaper, usual, faster. */ suspend fun rates(): List<Double>
+        suspend fun push(hex: String)
+        /** Whether the payment is in a block; null when the server knows nothing about it. */ suspend fun done(id: String): Boolean?
+        suspend fun moves(a: String): List<Move>
     }
-    suspend fun utxos(a: String) = obj("/address/$a/utxo").list.map { Utxo(it["txid"].str!!, it["vout"].long!!, it["value"].long!!, it["status"]["confirmed"].bool) }
+    private fun units(coins: String?) = coins!!.toBigDecimal().movePointRight(8).toLong()
 
-    /** Fee rates in sat per virtual byte for about 6 blocks, 3 blocks and the next block. */
-    suspend fun rates(): List<Double> {
-        val r = obj("/v1/fees/recommended")
-        val slow = r["hourFee"].dbl!!.coerceAtLeast(1.0); val mid = r["halfHourFee"].dbl!!.coerceAtLeast(slow); val fast = r["fastestFee"].dbl!!.coerceAtLeast(mid + 0.5)
-        return listOf(slow, mid, fast)
+    /** mempool.space, blockstream.info, litecoinspace.org. */
+    private inner class Esplora(val u: String) : Server {
+        override suspend fun balance(a: String) = Http.get("$u/address/$a").let { r -> fun s(k: String) = r[k]["funded_txo_sum"].long!! - r[k]["spent_txo_sum"].long!!
+            s("chain_stats") + s("mempool_stats") }
+        override suspend fun coins(a: String) = Http.get("$u/address/$a/utxo").jsonArray.map { Utxo(it["txid"].str!!, it["vout"].long!!, it["value"].long!!, it["status"]["confirmed"].bool) }
+        override suspend fun rates() = try { Http.get("$u/v1/fees/recommended").let { r -> listOf(r["hourFee"].dbl!!, r["halfHourFee"].dbl!!, r["fastestFee"].dbl!!) } } catch (e: HttpError) { Http.get("$u/fee-estimates").let { r -> listOf(r["6"].dbl!!, r["3"].dbl!!, r["1"].dbl!!) } }
+        override suspend fun push(hex: String) { Http.text("$u/tx", hex, "text/plain") }
+        override suspend fun done(id: String) = Http.get("$u/tx/$id/status")["confirmed"].bool
+        override suspend fun moves(a: String) = Http.get("$u/address/$a/txs").jsonArray.map { t -> fun side(x: JsonElement?) = x["scriptpubkey_address"].str.orEmpty() to (x["value"].long ?: 0)
+            Move(t["txid"].str!!, t["status"]["confirmed"].bool, (t["status"]["block_time"].long ?: 0) * 1000, t["fee"].long ?: 0, t["vin"].list.map { side(it["prevout"]) }, t["vout"].list.map { side(it) }) }
     }
+    private inner class Blockbook(val u: String) : Server {
+        override suspend fun balance(a: String) = Http.get("$u/address/$a?details=basic").let { it["balance"].long!! + (it["unconfirmedBalance"].long ?: 0) }
+        override suspend fun coins(a: String) = Http.get("$u/utxo/$a").jsonArray.map { Utxo(it["txid"].str!!, it["vout"].long!!, it["value"].long!!, (it["confirmations"].long ?: 0) > 0) }
+        /** The answer is in coins per thousand bytes; for some depths there is none. */
+        override suspend fun rates() = coroutineScope { val r = listOf(10, 5, 2).map { n -> async { runCatching { units(Http.get("$u/estimatefee/$n")["result"].str) / 1000.0 }.onFailure { if (it is CancellationException) throw it }.getOrNull()?.takeIf { it > 0 } } }.awaitAll(); val some = r.filterNotNull().ifEmpty { throw IOException("no fees") }; listOf(r[0] ?: some.min(), r[1] ?: some.min(), r[2] ?: some.max()) }
+        override suspend fun push(hex: String) { val r = Http.text("$u/sendtx/", hex, "text/plain"); if (json.parseToJsonElement(r)["result"].str == null) throw HttpError(400, r) }
+        override suspend fun done(id: String) = (Http.get("$u/tx/$id")["confirmations"].long ?: 0) > 0
+        override suspend fun moves(a: String) = Http.get("$u/address/$a?details=txs&pageSize=25").let { r -> r["balance"].str!!; r["transactions"].list }.map { t -> fun side(x: JsonElement?) = x["addresses"].list.singleOrNull().str.orEmpty() to (x["value"].long ?: 0)
+            Move(t["txid"].str!!, (t["confirmations"].long ?: 0) > 0, (t["blockTime"].long ?: 0) * 1000, t["fees"].long ?: 0, t["vin"].list.map { side(it) }, t["vout"].list.map { side(it) }) }
+    }
+    private inner class Cypher(val u: String) : Server {
+        override suspend fun balance(a: String) = Http.get("$u/addrs/$a/balance")["final_balance"].long!!
+        override suspend fun coins(a: String) = Http.get("$u/addrs/$a?unspentOnly=true&limit=2000").let { r -> r["final_balance"].long!!; (r["txrefs"].list + r["unconfirmed_txrefs"].list).filter { (it["tx_output_n"].long ?: -1) >= 0 && !it["spent"].bool && !it["double_spend"].bool }.map { Utxo(it["tx_hash"].str!!, it["tx_output_n"].long!!, it["value"].long!!, (it["confirmations"].long ?: 0) > 0) } }
+        override suspend fun rates() = Http.get(u).let { r -> listOf("low", "medium", "high").map { r["${it}_fee_per_kb"].dbl!! / 1000 } }
+        override suspend fun push(hex: String) { Http.post("$u/txs/push", buildJsonObject { put("tx", hex) }) }
+        override suspend fun done(id: String) = (Http.get("$u/txs/$id?limit=1")["confirmations"].long ?: 0) > 0
+        override suspend fun moves(a: String) = Http.get("$u/addrs/$a/full?limit=25&txlimit=2000").let { r -> r["final_balance"].long!!; r["txs"].list }.map { t -> fun side(x: JsonElement?, v: String) = x["addresses"].list.singleOrNull().str.orEmpty() to (x[v].long ?: 0)
+            Move(t["hash"].str!!, (t["confirmations"].long ?: 0) > 0, runCatching { java.time.Instant.parse(t["confirmed"].str ?: t["received"].str!!).toEpochMilli() }.getOrDefault(System.currentTimeMillis()), t["fees"].long ?: 0, t["inputs"].list.map { side(it, "output_value") }, t["outputs"].list.map { side(it, "value") }) }
+    }
+    private fun server(u: String): Server = if ("blockcypher" in u) Cypher(u) else if (u.endsWith("/api/v2")) Blockbook(u) else Esplora(u)
+    private suspend fun <T> ask(f: suspend Server.() -> T): T = Http.first(urls(net)) { u -> sane { server(u).f() } }
+
+    suspend fun balance(a: String): BigInteger = BigInteger.valueOf(ask { balance(a) })
+    suspend fun utxos(a: String) = ask { coins(a) }
+
+    /** Fee rates per virtual byte. Dogecoin counts in thousands and asks for a hundredth of a coin per thousand bytes at the least; a guess far above that is only a guess. */
+    suspend fun rates(): List<Double> { val (a, b, d) = ask { rates() }; val least = if (kind == Btc.Kind.DOGE) 1000.0 else 1.0; val most = if (kind == Btc.Kind.DOGE) 100_000.0 else Double.MAX_VALUE
+        val slow = a.coerceIn(least, most); val mid = b.coerceIn(slow, most); return listOf(slow, mid, d.coerceIn(if (kind == Btc.Kind.DOGE) mid else mid + 0.5, most)) }
+    private val least get() = "${kind.dust.toBigDecimal().movePointLeft(8).stripTrailingZeros().toPlainString()} ${net.symbol}"
 
     suspend fun fees(from: String, to: String, amount: BigInteger, max: Boolean): List<Fee> = coroutineScope {
-        val u = async { utxos(from) }; val rates = rates(); val coins = u.await()
+        val u = async { utxos(from) }; val rates = rates(); val coins = u.await(); val block = when (kind) { Btc.Kind.BTC -> 600; Btc.Kind.LTC -> 150; Btc.Kind.DOGE -> 60 }
         Speed.entries.map { s ->
-            val plan = try { Btc.plan(coins, to, from, if (max) 0 else amount.longValueExact(), rates[s.ordinal], max) } catch (e: InsufficientFunds) { throw WalletError.NotEnough() } catch (e: IllegalArgumentException) { throw WalletError.TooSmall("0.00000546 BTC") }
-            Fee(s, plan.fee.toBigInteger(), plan.fee.toBigInteger(), when (s) { Speed.SLOW -> 3600; Speed.NORMAL -> 1800; Speed.FAST -> 600 }, rate = rates[s.ordinal])
+            val plan = try { Btc.plan(coins, to, from, if (max) 0 else amount.longValueExact(), rates[s.ordinal], max, kind) } catch (e: InsufficientFunds) { throw WalletError.NotEnough() } catch (e: IllegalArgumentException) { throw WalletError.TooSmall(least) }
+            Fee(s, plan.fee.toBigInteger(), plan.fee.toBigInteger(), block * when (s) { Speed.SLOW -> 6; Speed.NORMAL -> 3; Speed.FAST -> 1 }, rate = rates[s.ordinal])
         }
     }
 
     suspend fun send(from: String, to: String, amount: BigInteger, max: Boolean, fee: Fee, key: ByteArray): Triple<String, BigInteger, BigInteger> {
-        val plan = try { Btc.plan(utxos(from), to, from, if (max) 0 else amount.longValueExact(), fee.rate, max) } catch (e: InsufficientFunds) { throw WalletError.NotEnough() }
+        val plan = try { Btc.plan(utxos(from), to, from, if (max) 0 else amount.longValueExact(), fee.rate, max, kind) } catch (e: InsufficientFunds) { throw WalletError.NotEnough() }
         // The coins are asked for anew; the fee must stay close to the one that was agreed to.
         if (plan.fee.toBigInteger() > fee.max * BigInteger.TWO) throw WalletError.FeeJumped()
-        val tx = Btc.sign(plan, to, from, key); val hex = fr.acinq.bitcoin.Transaction.write(tx).hex()
+        val tx = Btc.sign(plan, to, from, key, kind); val hex = fr.acinq.bitcoin.Transaction.write(tx).hex(); val id = tx.txid.toString(); val sent = Triple(id, plan.amount.toBigInteger(), plan.fee.toBigInteger())
         var last: Exception = IOException()
-        for (u in urls(Net.BITCOIN)) try { Http.text("$u/tx", hex, "text/plain"); return Triple(tx.txid.toString(), plan.amount.toBigInteger(), plan.fee.toBigInteger()) }
-            catch (e: HttpError) { if (e.code == 400) throw WalletError.Rejected(e.body); last = e } catch (e: IOException) { last = e }
-        throw last
+        for (u in urls(net)) try { sane { server(u).push(hex) }; return sent } catch (e: HttpError) {
+            // The server before this one may have passed it on and gone silent. Then this one has it already, and that is not a refusal.
+            if (e.body.contains("already", true) || landed(id)) return sent
+            if (e.code in 400..499 && e.code != 429) throw WalletError.Rejected(reason(e.body)); last = e } catch (e: IOException) { last = e }
+        if (landed(id)) return sent; throw last
     }
+    private fun reason(t: String): String = runCatching { json.parseToJsonElement(t).let { it["error"].let { e -> e["message"].str ?: e.str }  } }.getOrNull() ?: t
+    private suspend fun landed(id: String): Boolean = urls(net).any { u -> runCatching { sane { server(u).done(id) } }.onFailure { if (it is CancellationException) throw it }.getOrNull() != null }
 
-    suspend fun status(hash: String): Boolean? = try { if (obj("/tx/$hash/status")["confirmed"].bool) true else null } catch (e: HttpError) { null }
+    suspend fun status(hash: String): Boolean? = try { if (ask { done(hash) } == true) true else null } catch (e: HttpError) { null }
 
-    suspend fun history(a: String): List<Tx> = obj("/address/$a/txs").list.map { t ->
-        val spent = t["vin"].list.filter { it["prevout"]["scriptpubkey_address"].str == a }.sumOf { it["prevout"]["value"].long ?: 0 }
-        val got = t["vout"].list.filter { it["scriptpubkey_address"].str == a }.sumOf { it["value"].long ?: 0 }
-        val fee = t["fee"].long ?: 0; val out = spent > 0
-        val other = if (out) t["vout"].list.firstOrNull { it["scriptpubkey_address"].str.let { x -> x != null && x != a } }?.get("scriptpubkey_address").str ?: a
-            else t["vin"].list.firstOrNull()["prevout"]["scriptpubkey_address"].str.orEmpty()
-        val done = t["status"]["confirmed"].bool
-        Tx(t["txid"].str!!, Net.BITCOIN, if (out) TxKind.SEND else TxKind.RECEIVE, Net.BITCOIN.native, BigInteger.valueOf(if (out) (spent - got - fee).coerceAtLeast(0) else got), other,
-            if (done) t["status"]["block_time"].long!! * 1000 else System.currentTimeMillis(), if (done) TxStatus.OK else TxStatus.PENDING, if (out) fee.toBigInteger() else null)
+    suspend fun history(a: String): List<Tx> = ask { moves(a) }.map { t ->
+        val spent = t.ins.filter { it.first == a }.sumOf { it.second }; val got = t.outs.filter { it.first == a }.sumOf { it.second }; val out = spent > 0
+        val other = if (out) t.outs.firstOrNull { it.first.isNotEmpty() && it.first != a }?.first ?: a else t.ins.firstOrNull()?.first.orEmpty()
+        Tx(t.id, net, if (out) TxKind.SEND else TxKind.RECEIVE, net.native, BigInteger.valueOf(if (out) (spent - got - t.fee).coerceAtLeast(0) else got), other,
+            if (t.done) t.time else System.currentTimeMillis(), if (t.done) TxStatus.OK else TxStatus.PENDING, if (out) t.fee.toBigInteger() else null)
     }
 }
+
+/** An answer in an unexpected form is the server's fault, and another one may do better. */
+private suspend fun <T> sane(f: suspend () -> T): T = try { f() } catch (e: CancellationException) { throw e } catch (e: IOException) { throw e } catch (e: RuntimeException) { throw IOException("bad answer") }
 
 internal fun tokenProgram(owner: String?): String = owner?.takeIf { it == Solana.TOKEN || it == Solana.TOKEN_2022 } ?: throw WalletError.BadRecipient()
 
@@ -517,6 +563,86 @@ class TronChain(private val urls: (Net) -> List<String>) {
         }
         return native + tokens
     }
+}
+
+class TonChain(private val urls: (Net) -> List<String>) {
+    /** Two services that know the same and answer differently. Both limit those who come without a key. */
+    private val api = Throttle(300); private val center = Throttle(1_100)
+    private suspend fun <T> ask(a: suspend (suspend (String) -> JsonElement) -> T, b: suspend (suspend (String) -> JsonElement) -> T): T = Http.first(urls(Net.TON), { it is WalletError }, 3_500) { u ->
+        sane { if ("tonapi" in u) a { p -> api.run { Http.get(u + p) } } else b { p -> center.run { Http.get(u + p) } } } }
+    private fun plain(raw: String?) = TonAddress.parse(raw.orEmpty())!!.text(false)
+    private fun coin(raw: String?) = TonAddress.parse(raw.orEmpty())!!.text(true)
+
+    suspend fun balances(a: String, tokens: List<Asset>): Map<String, BigInteger> = coroutineScope {
+        val own = async { account(a).balance }
+        val held = async { ask({ get -> get("/accounts/$a/jettons")["balances"]!!.jsonArray.map { it["jetton"]["address"].str to it["balance"].str } }, { get -> get("/v3/jetton/wallets?owner_address=$a&limit=500&exclude_zero_balance=true")["jetton_wallets"]!!.jsonArray.map { it["jetton"].str to it["balance"].str } }) }
+        buildMap { put(Net.TON.native.id, own.await()); tokens.forEach { put(it.id, BigInteger.ZERO) }; held.await().forEach { (j, v) -> v!!.toBigInteger().let { if (it.signum() > 0) put("TON:${coin(j)}", it) } } }
+    }
+
+    private class Account(val balance: BigInteger, /** A contract is there; for a wallet that means it has already sent something. */ val active: Boolean, /** An exchange that finds out whose money it is by the comment. Null when nobody said. */ val memo: Boolean?)
+    private suspend fun account(a: String): Account = ask({ get -> get("/accounts/$a").let { Account(it["balance"].str!!.toBigInteger(), it["status"].str == "active", it["memo_required"].bool) } },
+        { get -> get("/v2/getWalletInformation?address=$a")["result"].let { Account(it["balance"].str!!.toBigInteger().max(BigInteger.ZERO), it["account_state"].str == "active", null) } })
+    private suspend fun seqno(a: String): Long = ask({ get -> get("/wallet/$a/seqno")["seqno"].long!! }, { get -> get("/v2/getWalletInformation?address=$a")["result"]["seqno"].long!! })
+
+    suspend fun tokenInfo(address: String): Asset? { val a = coin(address); return runCatching { api.run { Http.get("${Net.TON.rpc[0]}/jettons/$a") } }.onFailure { if (it is CancellationException) throw it }.getOrNull()?.get("metadata")?.let { m ->
+        val sym = m["symbol"].str?.tidy()?.take(16)?.ifEmpty { null } ?: return null; Asset(Net.TON, a, sym, m["name"].str?.tidy()?.take(40) ?: sym, m["decimals"].long?.toInt()?.takeIf { it in 0..36 } ?: return null) } }
+
+    /** Fees in TON hardly move, so they are not asked for. A token travels through two more contracts, takes some coins along for them and brings back what is left. */
+    suspend fun fees(from: String, to: String, asset: Asset, memo: String?): List<Fee> = coroutineScope {
+        val me = async { account(from) }; val him = account(to); if (him.memo == true && memo.isNullOrBlank()) throw WalletError.NoMemo()
+        val first = if (me.await().active) 0L else 1_500_000L
+        val (sum, most) = if (asset.isNative) 1_000_000L to 5_000_000L else 6_000_000L to GAS.toLong() + 5_000_000L
+        listOf(Fee(Speed.NORMAL, BigInteger.valueOf(sum + first), BigInteger.valueOf(most + first), 10))
+    }
+
+    suspend fun send(from: String, to: String, asset: Asset, amount: BigInteger, all: Boolean, memo: String?, seed: ByteArray): String = coroutineScope {
+        val target = TonAddress.parse(to) ?: throw WalletError.BadRecipient(); val me = TonAddress.parse(from)!!; val note = memo?.takeIf { it.isNotBlank() }
+        val mine = async { account(from) }; val his = async { account(to) }
+        val order = if (asset.isNative) Ton.Order(target, if (all) BigInteger.ZERO else amount, note?.let(Ton::comment), his.await().active, all)
+            else { val pot = ask({ get -> get("/accounts/$from/jettons/${asset.address}")["wallet_address"]["address"].str!! }, { get -> get("/v3/jetton/wallets?owner_address=$from&jetton_address=${asset.address}&limit=1")["jetton_wallets"][0]["address"].str!! })
+                Ton.Order(TonAddress.parse(pot) ?: throw IOException("bad answer"), GAS, Ton.jetton(target, me, amount, note), true) }
+        if (his.await().memo == true && note == null) throw WalletError.NoMemo()
+        val ready = mine.await().active; val s = Ton.sign(order, seed, if (ready) seqno(from) else 0, Clock.now() / 1000 + 300, !ready); push(s); s.hash
+    }
+    /** The number in the wallet's queue lets a payment through only once, so both services may be given the same one. */
+    private suspend fun push(s: Ton.Signed) { val b = b64(s.boc); var refused: HttpError? = null; var unsure = false; var last: Exception = IOException()
+        for (u in urls(Net.TON)) try { if ("tonapi" in u) Http.text("$u/blockchain/message", buildJsonObject { put("boc", b) }.toString()) else Http.post("$u/v2/sendBoc", buildJsonObject { put("boc", b) }).let { if (!it["ok"].bool) throw HttpError(500, it["error"].str.orEmpty()) }; return }
+            catch (e: HttpError) { if (e.code == 429) last = e else refused = e }
+            catch (e: java.net.UnknownHostException) { last = e } catch (e: java.net.ConnectException) { last = e }
+            // It may have gone out, only the answer was lost. It is followed like a sent one: in five minutes it either is in the network or never will be.
+            catch (e: IOException) { unsure = true; last = e }
+        if (unsure) return; refused?.let { e -> throw WalletError.Rejected(runCatching { json.parseToJsonElement(e.body)["error"].str }.getOrNull() ?: e.body) }; throw last }
+
+    suspend fun status(hash: String): Boolean? = try { ask({ get -> get("/events/$hash").let { e -> if (e["in_progress"].bool) null else e["actions"]!!.jsonArray.let { l -> l.isNotEmpty() && l.all { it["status"].str == "ok" } } } },
+        { get -> get("/v3/traces?msg_hash=$hash&include_actions=true")["traces"]!!.jsonArray.firstOrNull()?.let { t -> if (t["is_incomplete"].bool) null else t["actions"].list.let { l -> l.isNotEmpty() && l.all { it["success"].bool } } } }) } catch (e: HttpError) { if (e.code == 404) null else throw e }
+
+    /** [hash] is the number of the request that started it all: the same one the app knows its own payments by. */
+    suspend fun history(a: String, known: (String) -> Asset?): List<Tx> = ask({ get -> get("/accounts/$a/events?limit=40&subject_only=true")["events"]!!.jsonArray.flatMap { e ->
+        val hash = e["ext_msg_hash"].str ?: e["event_id"].str!!; val fee = (e["extra"].long ?: 0).let { if (it < 0) BigInteger.valueOf(-it) else null }; val scam = e["is_scam"].bool
+        e["actions"].list.mapNotNull { x -> val t = x["type"].str!!; val v = x[t]; val fine = x["status"].str == "ok"; val state = if (e["in_progress"].bool) TxStatus.PENDING else if (fine) TxStatus.OK else TxStatus.FAILED
+            when (t) {
+                "TonTransfer" -> tx(a, hash, v["sender"]["address"].str, v["recipient"]["address"].str, Net.TON.native, v["amount"].str, v["comment"].str, e["timestamp"].long, state, fee, scam)
+                "JettonTransfer" -> { val j = v["jetton"]; val id = coin(j["address"].str); val k = known(id)
+                    tx(a, hash, v["sender"]["address"].str, v["recipient"]["address"].str, k ?: Asset(Net.TON, id, j["symbol"].str.orEmpty().tidy().take(16), j["name"].str.orEmpty().tidy().take(40), j["decimals"].long?.toInt() ?: 9), v["amount"].str, v["comment"].str, e["timestamp"].long, state, fee, scam || k == null) }
+                else -> null
+            } }.let(::joined) } },
+        { get -> get("/v3/actions?account=$a&limit=40&sort=desc&action_type=ton_transfer&action_type=jetton_transfer")["actions"]!!.jsonArray.groupBy { it["trace_id"].str }.values.flatMap { l -> l.mapNotNull { x -> val v = x["details"]; val hash = (x["trace_external_hash_norm"].str ?: x["trace_id"].str!!).let { unb64(it).hex() }; val state = if (x["success"].bool) TxStatus.OK else TxStatus.FAILED
+            when (x["type"].str) {
+                "ton_transfer" -> tx(a, hash, v["source"].str, v["destination"].str, Net.TON.native, v["value"].str, v["comment"].str, x["end_utime"].long, state, null, false)
+                "jetton_transfer" -> known(coin(v["asset"].str))?.let { k -> tx(a, hash, v["sender"].str, v["receiver"].str, k, v["amount"].str, v["comment"].str, x["end_utime"].long, state, null, false) }
+                else -> null
+            } }.let(::joined) } })
+
+    private fun tx(a: String, hash: String, from: String?, to: String?, coin: Asset, sum: String?, words: String?, at: Long?, state: TxStatus, fee: BigInteger?, bad: Boolean): Tx? {
+        val s = plain(from ?: return null); val r = plain(to ?: return null); val out = s == a; if (!out && r != a) return null; val v = sum!!.toBigInteger()
+        // Crumbs with an advertisement in the comment are the usual spam here.
+        val spam = bad || !out && coin.isNative && v < BigInteger.valueOf(10_000_000)
+        return Tx(hash, Net.TON, if (out) TxKind.SEND else TxKind.RECEIVE, coin, v, if (out) r else s, at!! * 1000, state, fee.takeIf { out }, note = words?.tidy()?.take(PaymentLink.MEMO)?.takeIf { it.isNotEmpty() && !spam }, suspicious = spam)
+    }
+    /** One request may send the same coin several times over; the history has one line for it. */
+    private fun joined(l: List<Tx>) = l.groupBy { it.id }.values.map { g -> if (g.size == 1) g[0] else g[0].copy(amount = g.fold(BigInteger.ZERO) { n, t -> n + t.amount }) }
+
+    companion object { /** What goes along with a token to pay the contracts on its way. */ val GAS: BigInteger = BigInteger.valueOf(50_000_000) }
 }
 
 fun BigDecimal.trimmed(maxDecimals: Int): BigDecimal = setScale(minOf(scale(), maxDecimals).coerceAtLeast(0), RoundingMode.DOWN).stripTrailingZeros().let { if (it.scale() < 0) it.setScale(0) else it }

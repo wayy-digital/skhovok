@@ -10,7 +10,7 @@ import java.io.IOException
 import java.math.BigInteger
 import java.util.UUID
 
-data class SendInput(val wallet: Wallet, val asset: Asset, val to: String, val amount: BigInteger, val max: Boolean = false, /** The network's fee comes out of the sum instead of on top of it. */ val inside: Boolean = false, val nft: Nft? = null, /** The coins leave for an exchange: what comes back and how much of it. */ val swap: Pair<Asset, BigInteger>? = null)
+data class SendInput(val wallet: Wallet, val asset: Asset, val to: String, val amount: BigInteger, val max: Boolean = false, /** The network's fee comes out of the sum instead of on top of it. */ val inside: Boolean = false, val nft: Nft? = null, /** The coins leave for an exchange: what comes back and how much of it. */ val swap: Pair<Asset, BigInteger>? = null, /** Words for the recipient, on TON. */ val memo: String? = null)
 
 /** A contract action waiting for the user's approval: exchange, deposit, dApp request, speed-up. */
 data class EvmAction(
@@ -21,7 +21,9 @@ data class EvmAction(
 
 class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineScope, wcFile: File, keys: DeviceKeys) {
     private val urls: (Net) -> List<String> = { n -> listOfNotNull(store.now.settings.customRpc[n]) + n.rpc }
-    val evm = EvmChain(urls); val btc = BtcChain(urls); val sol = SolChain(urls); val tron = TronChain(urls)
+    val evm = EvmChain(urls); val btc = BtcChain(urls); val sol = SolChain(urls); val tron = TronChain(urls); val ton = TonChain(urls)
+    private val ltc = BtcChain(urls, Net.LITECOIN); private val doge = BtcChain(urls, Net.DOGECOIN)
+    private fun coins(n: Net) = when (n) { Net.LITECOIN -> ltc; Net.DOGECOIN -> doge; else -> btc }
     val market = MarketApi(dir); val pictures = Pictures(dir); val tokens = TokenLists(dir); val anyCoin = AnyCoin(market); val earn = EarnApi(evm); val worth = Worth(dir)
 
     val wc by lazy { WalletConnect(this, wcFile, keys, ua.skhovok.wallet.BuildConfig.WC_PROJECT_ID) }
@@ -87,6 +89,14 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
         if (n > 0) store.save(); n
     }
 
+    /** Networks added after a wallet was made get their addresses from its phrase the next time the app is open. */
+    suspend fun widen(): Int = withContext(Dispatchers.Default) { var n = 0
+        for (w in store.now.wallets) if (w.kind == WalletKind.MNEMONIC && w.addresses.size < Family.entries.size) runCatching { val a = keysOf(vault.get(w.id), w.solPath).let { k -> k.addresses().also { k.wipe() } }
+            // What is already known must come out the same, or the phrase is not this wallet's.
+            if (w.addresses.all { (f, x) -> a[f] == x }) { store.update { s -> s.copy(wallets = s.wallets.map { if (it.id == w.id) it.copy(addresses = a) else it }) }; n++ } }
+        if (n > 0) { store.save(); refresh() }; n
+    }
+
     suspend fun <T> withKeys(w: Wallet, block: suspend (KeySet) -> T): T {
         check(w.canSign) { "watch-only" }
         val s = vault.get(w.id)
@@ -99,7 +109,8 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
     fun restore(c: Backup.Content): Int {
         var n = 0
         for (i in c.items) {
-            if (store.now.wallets.any { it.addresses == i.wallet.addresses }) continue
+            // A copy made before new networks were added knows fewer addresses of the same wallet.
+            if (store.now.wallets.any { w -> w.canSign == (i.secret != null) && i.wallet.addresses.isNotEmpty() && i.wallet.addresses.all { (f, a) -> w.addresses[f] == a } }) continue
             // The addresses are worked out anew from the keys: a file made by someone else could show his address as yours.
             val a = i.secret?.let { s -> keysOf(s, i.wallet.solPath).let { k -> k.addresses().also { k.wipe() } } } ?: i.wallet.addresses.filter { (f, x) -> Addresses.normalize(f, x) != null }; if (a.isEmpty()) continue
             add(i.wallet.copy(id = UUID.randomUUID().toString(), addresses = a, kind = if (i.secret == null) WalletKind.WATCH else if (i.secret.words != null) WalletKind.MNEMONIC else WalletKind.KEY, mark = freshMark(), backedUp = true), i.secret); n++
@@ -122,9 +133,10 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
         val a = w.address(net)!!; val list = store.now.assets(w).filter { it.net == net }
         return when (net.family) {
             Family.EVM -> evm.balances(net, a, list)
-            Family.BTC -> mapOf(net.native.id to btc.balance(a))
+            Family.BTC, Family.LTC, Family.DOGE -> mapOf(net.native.id to coins(net).balance(a))
             Family.SOL -> list.associate { it.id to BigInteger.ZERO } + sol.balances(a)
             Family.TRON -> tron.balances(a, list.filter { !it.isNative })
+            Family.TON -> ton.balances(a, list.filter { !it.isNative })
         }
     }
 
@@ -238,7 +250,7 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
                 val k = known(net)
                 var whole = true
                 val list = runCatching { when (net.family) { Family.EVM -> evm.history(net, a, Catalog.tokens.filter { it.net == net }, d.scanned[net.name] ?: 0, k).let { f ->
-                    whole = f.whole; if (f.whole && f.upTo > 0) store.walletData(w.id) { it.copy(activity = merge(it.activity, f.list, net), scanned = it.scanned + (net.name to f.upTo)) }; f.list }; Family.BTC -> btc.history(a); Family.SOL -> sol.history(a, k); Family.TRON -> tron.history(a, k) } }.onFailure { if (it is CancellationException) throw it }.getOrNull()
+                    whole = f.whole; if (f.whole && f.upTo > 0) store.walletData(w.id) { it.copy(activity = merge(it.activity, f.list, net), scanned = it.scanned + (net.name to f.upTo)) }; f.list }; Family.BTC, Family.LTC, Family.DOGE -> coins(net).history(a); Family.TON -> ton.history(a, k); Family.SOL -> sol.history(a, k); Family.TRON -> tron.history(a, k) } }.onFailure { if (it is CancellationException) throw it }.getOrNull()
                 // What was read in full a while ago is still whole: a single refusal since then changes nothing worth telling.
                 val now = System.currentTimeMillis(); val fine = list != null && whole
                 if (fine) store.walletData(w.id) { it.copy(readAt = it.readAt + (net.name to now)) }
@@ -289,7 +301,7 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
                 val open = store.now.data.flatMap { (id, d) -> d.activity.filter { it.local && it.status == TxStatus.PENDING }.map { id to it } }
                 if (open.isEmpty()) break
                 checkOpen()
-                delay(if (open.all { it.second.net == Net.BITCOIN }) 45_000 else 5_000)
+                delay(if (open.all { it.second.net in listOf(Net.BITCOIN, Net.LITECOIN, Net.DOGECOIN) }) 45_000 else 5_000)
             }
         }
     }
@@ -301,10 +313,10 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
         var fee = t.fee; var hash = t.hash; val age = System.currentTimeMillis() - t.time
         val ok = if (t.op != null) Payer.look(evm, t.net, t.op, age)?.let { fee = it.paid ?: fee; hash = it.hash; it.ok } else when (t.net.family) {
             Family.EVM -> evm.receipt(t.net, t.hash)?.let { fee = it.second; it.first }
-            Family.BTC -> btc.status(t.hash); Family.SOL -> sol.status(t.hash); Family.TRON -> tron.status(t.hash)
+            Family.BTC, Family.LTC, Family.DOGE -> coins(t.net).status(t.hash); Family.TON -> ton.status(t.hash); Family.SOL -> sol.status(t.hash); Family.TRON -> tron.status(t.hash)
         }
-        // A Solana or TRON transaction that is not in a block within minutes never will be.
-        val dead = ok == null && ((t.net.family == Family.SOL && age > 150_000) || (t.net.family == Family.TRON && age > 700_000) ||
+        // A Solana, TRON or TON transaction that is not in a block within minutes never will be.
+        val dead = ok == null && ((t.net.family == Family.SOL && age > 150_000) || (t.net.family in listOf(Family.TRON, Family.TON) && age > 700_000) ||
             (t.net.family == Family.EVM && t.evm != null && age > 600_000 && evm.missing(t.net, t.hash, store.now.wallets.first { it.id == id }.address(t.net)!!, t.evm.nonce)))
         // An EVM one is gone when another transaction has taken its place in the queue.
         val replaced = ok == null && t.evm != null && store.now.data[id]!!.activity.any { it.hash != t.hash && it.net == t.net && it.evm?.nonce == t.evm.nonce && it.status == TxStatus.OK }
@@ -331,7 +343,8 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
         val fees = when (i.asset.net.family) {
             Family.EVM -> if (i.asset.isNative) evm.fees(from, call(i, if (i.max) BigInteger.ONE else i.amount)) else { val some = free(i.wallet, i.asset)
                 evmFees(i.wallet, i.asset.net, BigInteger.ZERO, i.asset.takeIf { i.nft == null }, { coin, keep -> listOf(call(i, if (i.nft == null && coin.id == i.asset.id) i.amount.min(some - keep).also { if (it.signum() <= 0) throw WalletError.FeeOverSum(i.asset.net) } else i.amount)) }) { evm.fees(from, call(i)) } }
-            Family.BTC -> btc.fees(from, i.to, i.amount, sweeps(i))
+            Family.BTC, Family.LTC, Family.DOGE -> coins(i.asset.net).fees(from, i.to, i.amount, sweeps(i))
+            Family.TON -> ton.fees(from, i.to, i.asset, i.memo)
             // A little less will arrive, and the least a new Solana account may hold is counted from that.
             Family.SOL -> sol.fees(from, i.to, i.asset, if (i.inside && i.asset.isNative) (i.amount - BigInteger.valueOf(10_000)).max(BigInteger.ZERO) else i.amount)
             Family.TRON -> tron.fees(from, i.to, i.asset, i.amount)
@@ -376,7 +389,7 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
     fun verify(i: SendInput, fee: Fee) {
         val coin = fee.paidIn(i.asset.net); val native = balance(i.wallet, coin); val amount = finalAmount(i, fee)
         // A token sent to its own contract is the commonest way to lose it for good.
-        if (i.nft == null && i.asset.address?.equals(i.to, true) == true || i.nft?.contract?.equals(i.to, true) == true) throw WalletError.BadRecipient()
+        if (i.nft == null && i.asset.address?.let { Addresses.normalize(i.asset.net.family, it) ?: it }?.equals(i.to, true) == true || i.nft?.contract?.equals(i.to, true) == true) throw WalletError.BadRecipient()
         // The safe is told apart from an empty wallet: the money is there, only not for spending.
         val spare = free(i.wallet, coin)
         if (i.nft != null || i.asset.id != coin.id) {
@@ -386,7 +399,7 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
             if (spare < fee.max) throw WalletError.InSafe(coin)
         } else {
             if (i.inside && !i.max) { if (native < i.amount) throw WalletError.NotEnough(); if (spare < i.amount) throw WalletError.InSafe(i.asset); if (i.amount <= fee.total) throw WalletError.FeeOverSum(i.asset.net)
-                if (i.asset.net == Net.BITCOIN && amount < BigInteger.valueOf(546)) throw WalletError.TooSmall("0.00000546 BTC") }
+                if (i.asset.net.family in listOf(Family.BTC, Family.LTC, Family.DOGE)) Btc.kind(i.asset.net.family).dust.let { d -> if (amount <= BigInteger.valueOf(d)) throw WalletError.TooSmall("${d.toBigDecimal().movePointLeft(8).stripTrailingZeros().toPlainString()} ${i.asset.symbol}") } }
             val need = amount + (if (i.max) BigInteger.ZERO else fee.max)
             if (amount.signum() <= 0) throw if (spare < native) WalletError.InSafe(i.asset) else if (fee.coin != null) WalletError.FeeOverSum(i.asset.net) else WalletError.NoGas(i.asset.net)
             if (native < need) throw WalletError.NotEnough()
@@ -431,12 +444,13 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
             val key = k.key(net.family)
             when (net.family) {
                 Family.EVM -> if (fee.coin != null) Payer.send(this, fee, listOf(call(i, amount)), key) else evm.send(from, call(i, amount), fee, key).also { meta = it.second }.first
-                Family.BTC -> btc.send(from, i.to, amount, sweeps(i), fee, key).let { sent = it.second; paid = it.third; it.first }
+                Family.BTC, Family.LTC, Family.DOGE -> coins(net).send(from, i.to, amount, sweeps(i), fee, key).let { sent = it.second; paid = it.third; it.first }
                 Family.SOL -> sol.send(from, i.to, i.asset, amount, fee, key)
                 Family.TRON -> tron.send(from, i.to, i.asset, amount, fee, key)
+                Family.TON -> ton.send(from, i.to, i.asset, amount, i.asset.isNative && sweeps(i), i.memo, key)
             }
         }
-        val tx = Tx(hash, net, if (i.nft != null) TxKind.NFT else if (i.swap != null) TxKind.SWAP else TxKind.SEND, i.asset, if (i.nft != null) BigInteger.ONE else sent, i.to, System.currentTimeMillis(), TxStatus.PENDING, paid, note = i.nft?.let { it.name ?: "${it.collection} #${it.tokenId}" }, evm = meta, local = true, toAsset = i.swap?.first, toAmount = i.swap?.second, feeAsset = fee.coin, op = hash.takeIf { fee.coin != null })
+        val tx = Tx(hash, net, if (i.nft != null) TxKind.NFT else if (i.swap != null) TxKind.SWAP else TxKind.SEND, i.asset, if (i.nft != null) BigInteger.ONE else sent, i.to, System.currentTimeMillis(), TxStatus.PENDING, paid, note = i.nft?.let { it.name ?: "${it.collection} #${it.tokenId}" } ?: i.memo?.ifBlank { null }, evm = meta, local = true, toAsset = i.swap?.first, toAmount = i.swap?.second, feeAsset = fee.coin, op = hash.takeIf { fee.coin != null })
         record(i.wallet, tx)
         return tx
     }
@@ -512,7 +526,8 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
         Family.EVM -> known(net)(address) ?: evm.tokenInfo(net, address)
         Family.TRON -> known(net)(address) ?: tron.tokenInfo(address)
         Family.SOL -> known(net)(address) ?: searchSolana(address).firstOrNull { it.address == address } ?: sol.decimals(address)?.let { Asset(net, address, address.take(4), address.take(8), it) }
-        Family.BTC -> null
+        Family.TON -> TonAddress.parse(address)?.text(true)?.let { known(net)(it) ?: ton.tokenInfo(it) }
+        Family.BTC, Family.LTC, Family.DOGE -> null
     }
     private suspend fun searchSolana(q: String) = Http.get("https://lite-api.jup.ag/tokens/v2/search?query=${java.net.URLEncoder.encode(q, "UTF-8")}").list.take(20).mapNotNull { t ->
         Asset(Net.SOLANA, t["id"].str ?: return@mapNotNull null, t["symbol"].str.orEmpty().tidy().take(16), t["name"].str.orEmpty().tidy().take(40), t["decimals"].long?.toInt() ?: return@mapNotNull null, t["icon"].str)
@@ -531,7 +546,7 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
         val mine = store.now.contacts.map { it.address } + store.now.data.values.flatMap { d -> d.activity.filter { it.kind == TxKind.SEND && !it.suspicious && it.amount.signum() > 0 }.map { it.other } } + store.now.wallets.flatMap { it.addresses.values }
         return mine.firstOrNull { similar(it, address) }
     }
-    private fun similar(a: String, b: String): Boolean { val head = if (b.startsWith("0x")) 5 else 4
+    private fun similar(a: String, b: String): Boolean { val head = if (b.startsWith("0x")) 5 else if (b.startsWith("ltc1")) 7 else if (b.length == 48) 6 else 4
         return !a.equals(b, true) && a.take(head).equals(b.take(head), true) && a.takeLast(4).equals(b.takeLast(4), true) }
     fun usedBefore(address: String) = store.now.data.values.any { d -> d.activity.any { it.kind == TxKind.SEND && !it.suspicious && it.amount.signum() > 0 && it.other.equals(address, true) } }
 }

@@ -1224,3 +1224,12 @@ Cardul este în Google Wallet
 Google nu a adăugat cardul. {0}
 ## 1200
 Un card cu numele tău și un singur cod QR pentru toate rețelele. Google va păstra numele și adresele.
+Această adresă este a unei burse. Fără un comentariu (memo) nu va ști ai cui sunt banii. Întoarce-te și adaugă-l.
+Format WIF, începe cu T
+Format WIF, începe cu Q
+Aceeași adresă, scrisă altfel: {0}
+Comentariu (memo)
+După el, bursa știe ai cui sunt banii. Dacă ți-a dat unul, adaugă-l neapărat. Comentariul îl vede oricine.
+Comentariu
+Dacă o bursă cere memo sau comentariu, lasă câmpul gol: această adresă nu are nevoie.
+Această rețea nu are tokenuri

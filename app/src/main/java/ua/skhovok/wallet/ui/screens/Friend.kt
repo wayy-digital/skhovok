@@ -43,7 +43,7 @@ fun FriendScreen(first: String, scanned: CardLook?, all: List<String> = emptyLis
 
     Screen(if (own != null) tr("Твоя картка", "Your card") else tr("Картка", "Card"), { nav.back() }, large = false, bottom = if (w.canSign && f in w.addresses && own?.id != w.id) ({ BigButton(tr("Надіслати", "Send"), { nav.go(SendPage(null, address)) }, icon = R.drawable.h_arrow_up_right) }) else null) {
         item { Face(look, name, f, address, nets, s, p, dead) }
-        if (all.size > 1) item { Choice(all.mapNotNull { a -> Addresses.detect(a)?.let { a to main(it).title } }, address, { address = it }) }
+        if (all.size > 1) item { val each = all.mapNotNull { a -> Addresses.detect(a)?.let { it to a } }.toMap(); Nets(each.keys.toList(), f) { address = each.getValue(it) } }
         if (twin != null) item { Note(tr("У твоїх контактах «{0}» має іншу адресу. Уточни, чия це картка, перш ніж надсилати.", "“{0}” in your contacts has a different address. Check whose card this is before sending.", twin.name), Tone.DANGER) }
         if (own != null) item { Note(if (own.id == w.id) tr("Це адреса гаманця, яким ти зараз користуєшся.", "This is the address of the wallet you are using now.") else tr("Це твій гаманець «{0}».", "This is your wallet “{0}”.", own.name)) }
         if (!w.canSign) item { Note(tr("Поточний гаманець лише для перегляду, тому надіслати з нього не можна.", "The current wallet is view-only, so it cannot send.")) }

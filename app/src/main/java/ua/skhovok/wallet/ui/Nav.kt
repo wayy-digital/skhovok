@@ -23,7 +23,7 @@ import ua.skhovok.wallet.data.*
 @Serializable data object StudioPage : Route
 @Serializable data object NewPicturePage : Route
 /** [asked]: somebody asks for exactly this; the name is the one he goes by, or empty. */
-@Serializable data class SendPage(val assetId: String? = null, val to: String? = null, val amount: String? = null, val asked: String? = null, /** Somebody waits for exactly this sum, so nothing may be taken out of it. */ val exact: Boolean = false) : Route
+@Serializable data class SendPage(val assetId: String? = null, val to: String? = null, val amount: String? = null, val asked: String? = null, /** Somebody waits for exactly this sum, so nothing may be taken out of it. */ val exact: Boolean = false, /** Words that have to go along, on TON. */ val memo: String? = null) : Route
 /** [ask]: with a sum. */
 @Serializable data class ReceivePage(val assetId: String? = null, val ask: Boolean = false) : Route
 /** [aim]: the market coin the USDC is bought for. */
@@ -105,4 +105,4 @@ fun rememberWork(): kotlinx.coroutines.CoroutineScope {
 
 @Composable fun appState(): State<AppState> { val r = LocalRepo.current; return r.store.state.collectAsState() }
 
-fun familyName(f: Family) = when (f) { Family.EVM -> tr("Ethereum і сумісні мережі", "Ethereum and compatible"); Family.BTC -> "Bitcoin"; Family.SOL -> "Solana"; Family.TRON -> "TRON" }
+fun familyName(f: Family) = when (f) { Family.EVM -> tr("Ethereum і сумісні мережі", "Ethereum and compatible"); Family.BTC -> "Bitcoin"; Family.SOL -> "Solana"; Family.TRON -> "TRON"; Family.LTC -> "Litecoin"; Family.DOGE -> "Dogecoin"; Family.TON -> "TON" }

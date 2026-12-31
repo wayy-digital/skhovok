@@ -1,19 +1,16 @@
 package ua.skhovok.wallet.core
 
-import fr.acinq.bitcoin.Bitcoin
-import fr.acinq.bitcoin.Block
 import fr.acinq.bitcoin.ByteVector64
 import fr.acinq.bitcoin.Crypto
 import fr.acinq.bitcoin.DeterministicWallet
 import fr.acinq.bitcoin.MnemonicCode
 import fr.acinq.bitcoin.PrivateKey
 import fr.acinq.bitcoin.byteVector32
-import fr.acinq.bitcoin.utils.Either
 import org.bouncycastle.math.ec.rfc8032.Ed25519
 import java.security.SecureRandom
 
 /** Groups of networks that share one key and one address format. */
-enum class Family { BTC, EVM, SOL, TRON }
+enum class Family { BTC, EVM, SOL, TRON, LTC, DOGE, TON }
 
 object Mnemonic {
     val words: List<String> get() = MnemonicCode.englishWordlist
@@ -41,54 +38,52 @@ enum class SolPath(val path: IntArray, val label: String) {
 }
 
 /** Private keys of one wallet. Lives in memory only while something is being signed. */
-class KeySet(
-    private val btc: ByteArray? = null,
-    private val evm: ByteArray? = null,
-    private val sol: ByteArray? = null,
-    private val tron: ByteArray? = null,
-) {
-    fun key(f: Family): ByteArray = when (f) { Family.BTC -> btc; Family.EVM -> evm; Family.SOL -> sol; Family.TRON -> tron }
-        ?: error("This wallet has no key for $f")
+class KeySet(private val keys: Map<Family, ByteArray>) {
+    constructor(f: Family, key: ByteArray) : this(mapOf(f to key))
+    fun key(f: Family): ByteArray = keys[f] ?: error("This wallet has no key for $f")
 
-    fun addresses(): Map<Family, String> = buildMap {
-        btc?.let { put(Family.BTC, Addresses.btc(PrivateKey(it).publicKey().value.toByteArray())) }
-        evm?.let { put(Family.EVM, Addresses.evm(it)) }
-        sol?.let { put(Family.SOL, base58(ed25519Public(it))) }
-        tron?.let { put(Family.TRON, Addresses.tron(it)) }
-    }
+    fun addresses(): Map<Family, String> = keys.mapValues { (f, k) -> when (f) {
+        Family.BTC, Family.LTC, Family.DOGE -> Btc.kind(f).address(PrivateKey(k).publicKey().value.toByteArray())
+        Family.EVM -> Addresses.evm(k)
+        Family.SOL -> base58(ed25519Public(k))
+        Family.TRON -> Addresses.tron(k)
+        Family.TON -> Ton.address(ed25519Public(k)).text(false)
+    } }
 
-    fun wipe() { btc?.fill(0); evm?.fill(0); sol?.fill(0); tron?.fill(0) }
+    fun wipe() { keys.values.forEach { it.fill(0) } }
 
     companion object {
         fun fromMnemonic(words: List<String>, solPath: SolPath = SolPath.PHANTOM): KeySet {
             val seed = Mnemonic.seed(words)
             val master = DeterministicWallet.generate(seed)
             fun k(path: String) = master.derivePrivateKey(path).privateKey.value.toByteArray()
-            return KeySet(
-                btc = k("m/84'/0'/0'/0/0"),
-                evm = k("m/44'/60'/0'/0/0"),
-                sol = slip10(seed, solPath.path),
-                tron = k("m/44'/195'/0'/0/0"),
-            ).also { seed.fill(0) }
+            return KeySet(mapOf(
+                Family.BTC to k("m/84'/0'/0'/0/0"),
+                Family.EVM to k("m/44'/60'/0'/0/0"),
+                Family.SOL to slip10(seed, solPath.path),
+                Family.TRON to k("m/44'/195'/0'/0/0"),
+                Family.LTC to k("m/84'/2'/0'/0/0"),
+                Family.DOGE to k("m/44'/3'/0'/0/0"),
+                Family.TON to slip10(seed, intArrayOf(44, 607, 0)),
+            )).also { seed.fill(0) }
         }
 
-        /** Accepts hex keys (EVM, TRON), WIF (Bitcoin) and base58 or hex (Solana). */
+        /** Accepts hex keys (EVM, TRON, TON), WIF (Bitcoin and its relatives) and base58 or hex (Solana). */
         fun fromPrivateKey(family: Family, text: String): KeySet {
             val t = text.trim()
             return when (family) {
-                Family.EVM -> KeySet(evm = secpKey(t))
-                Family.TRON -> KeySet(tron = secpKey(t))
-                Family.BTC -> KeySet(btc = if (t.removePrefix("0x").length == 64 && t.isHex()) secpKey(t) else {
+                Family.EVM, Family.TRON -> KeySet(family, secpKey(t))
+                Family.BTC, Family.LTC, Family.DOGE -> KeySet(family, if (t.removePrefix("0x").length == 64 && t.isHex()) secpKey(t) else {
                     val raw = unbase58Check(t)
-                    require(raw[0] == 0x80.toByte() && raw.size == 34 && raw[33] == 1.toByte()) { "not a compressed WIF key" }
+                    require(raw[0] == Btc.kind(family).wif.toByte() && raw.size == 34 && raw[33] == 1.toByte()) { "not a compressed WIF key" }
                     raw.copyOfRange(1, 33).also { require(Crypto.isPrivKeyValid(it)) }
                 })
-                Family.SOL -> {
-                    val raw = if (t.isHex() && t.removePrefix("0x").length in setOf(64, 128)) t.unhex() else unbase58(t)
+                Family.SOL, Family.TON -> {
+                    val raw = if (t.isHex() && t.removePrefix("0x").length in setOf(64, 128)) t.unhex() else { require(family == Family.SOL) { "a key is 64 hex characters" }; unbase58(t) }
                     require(raw.size == 32 || raw.size == 64) { "wrong key length" }
                     val seed = raw.copyOf(32)
                     if (raw.size == 64) require(ed25519Public(seed).contentEquals(raw.copyOfRange(32, 64))) { "key does not match" }
-                    KeySet(sol = seed)
+                    KeySet(family, seed)
                 }
             }
         }
@@ -124,8 +119,6 @@ fun secpSignRecoverable(key: ByteArray, hash: ByteArray): ByteArray {
 }
 
 object Addresses {
-    fun btc(pub: ByteArray): String = Bitcoin.computeP2WpkhAddress(fr.acinq.bitcoin.PublicKey(pub), Block.LivenetGenesisBlock.hash)
-
     private fun uncompressed(key: ByteArray) = PrivateKey(key).publicKey().toUncompressedBin()
     fun evm(key: ByteArray): String = checksum(keccak256(uncompressed(key).copyOfRange(1, 65)).copyOfRange(12, 32))
     fun tron(key: ByteArray): String = base58Check(byteArrayOf(0x41) + keccak256(uncompressed(key).copyOfRange(1, 65)).copyOfRange(12, 32))
@@ -148,10 +141,9 @@ object Addresses {
             }
             Family.TRON -> if (unbase58Check(t).let { it.size == 21 && it[0] == 0x41.toByte() }) t else null
             Family.SOL -> if (t.length in 32..44 && unbase58(t).size == 32) t else null
-            Family.BTC -> (Bitcoin.addressToPublicKeyScript(Block.LivenetGenesisBlock.hash, t) as? Either.Right)?.let { fr.acinq.bitcoin.Script.write(it.value) }?.takeIf { s ->
-                // Only the kinds that have rules for spending: what is sent to a version yet to come may be taken by anyone.
-                fun starts(vararg b: Int) = b.withIndex().all { (i, x) -> s[i] == x.toByte() }
-                s.size == 25 && starts(0x76, 0xa9, 0x14) || s.size == 23 && starts(0xa9, 0x14) || s.size == 22 && starts(0x00, 0x14) || s.size == 34 && (starts(0x00, 0x20) || starts(0x51, 0x20)) }?.let { t }
+            Family.BTC, Family.LTC, Family.DOGE -> Btc.kind(family).read(t)?.let { t }
+            // Every spelling of one address becomes the same, so that it can be compared with those already known.
+            Family.TON -> TonAddress.parse(t)?.text(false)
         }
     }.getOrNull()
 
@@ -162,8 +154,9 @@ object Addresses {
 }
 
 /** What a scanned QR code or a pasted payment link holds. */
-data class PaymentLink(val address: String, val family: Family?, val amount: String? = null, val chainId: Long? = null) {
+data class PaymentLink(val address: String, val family: Family?, val amount: String? = null, val chainId: Long? = null, /** Words that have to go along with the money. */ val memo: String? = null) {
     companion object {
+        const val MEMO = 120
         fun parse(raw: String): PaymentLink? {
             val t = raw.trim()
             val scheme = t.substringBefore(':', "").lowercase()
@@ -171,11 +164,16 @@ data class PaymentLink(val address: String, val family: Family?, val amount: Str
             val rest = t.substringAfter(':').removePrefix("//")
             val path = rest.substringBefore('?').removePrefix("pay-")
             val query = rest.substringAfter('?', "").split('&').mapNotNull { p -> p.split('=').takeIf { it.size == 2 }?.let { it[0] to it[1] } }.toMap()
-            val family = when (scheme) { "bitcoin" -> Family.BTC; "ethereum" -> Family.EVM; "solana" -> Family.SOL; "tron" -> Family.TRON; else -> return null }
-            val addr = path.substringBefore('@').substringBefore('/')
+            val family = when (scheme) { "bitcoin" -> Family.BTC; "ethereum" -> Family.EVM; "solana" -> Family.SOL; "tron" -> Family.TRON; "litecoin" -> Family.LTC; "dogecoin" -> Family.DOGE; "ton" -> Family.TON; else -> return null }
+            val addr = if (family == Family.TON) path.removePrefix("transfer/").substringBefore('/') else path.substringBefore('@').substringBefore('/')
             // A contract call link (ethereum:<token>/transfer) names a token, not a person: refuse to treat it as a recipient.
             if (family == Family.EVM && path.contains('/')) return null
             Addresses.normalize(family, addr) ?: return null
+            if (family == Family.TON) {
+                // The sum is in the smallest parts. A link that names a token or a ready message is not a simple payment, and to fill half of it in would mislead.
+                if ("jetton" in query || "bin" in query || "init" in query) return PaymentLink(addr, family)
+                return PaymentLink(addr, family, query["amount"]?.takeIf { Regex("\\d{1,20}").matches(it) }?.let { java.math.BigDecimal(it).movePointLeft(9).stripTrailingZeros().toPlainString() }, memo = query["text"]?.let { runCatching { java.net.URLDecoder.decode(it, "UTF-8") }.getOrNull() }?.tidy()?.take(MEMO)?.ifEmpty { null })
+            }
             return PaymentLink(addr, family, query["amount"]?.takeIf { Regex("\\d{1,30}(\\.\\d{1,30})?").matches(it) }, path.substringAfter('@', "").toLongOrNull())
         }
     }

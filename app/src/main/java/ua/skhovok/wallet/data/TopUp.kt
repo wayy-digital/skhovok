@@ -14,14 +14,14 @@ object Mercuryo {
     const val PAGE = "https://exchange.mercuryo.io/"
 
     /** [mark] is the network badge next to the coin on Mercuryo's list, or null when there is only one entry for it. [more]: not among the first ones shown. */
-    class Coin(val asset: Asset, val mark: String?, val more: Boolean = false, val sells: Boolean = true) { val preset get() = asset == Net.BITCOIN.native }
+    class Coin(val asset: Asset, val mark: String?, val more: Boolean = false, val sells: Boolean = true, /** Its name there, when it is not ours. */ val code: String = asset.symbol) { val preset get() = asset == Net.BITCOIN.native }
 
     private fun token(net: Net, symbol: String) = Catalog.tokens.first { it.net == net && it.symbol == symbol }
 
     val coins: List<Coin> by lazy { listOf(
         Coin(Net.BITCOIN.native, null), Coin(token(Net.TRON, "USDT"), "TRC-20"), Coin(Net.ETHEREUM.native, "ETHEREUM"),
         Coin(Net.SOLANA.native, null), Coin(token(Net.BASE, "USDC"), "BASE"), Coin(Net.BASE.native, "BASE"),
-        Coin(Net.TRON.native, null), Coin(Net.BNB.native, null), Coin(Net.POLYGON.native, null), Coin(Net.AVALANCHE.native, null, true),
+        Coin(Net.TRON.native, null), Coin(Net.BNB.native, null), Coin(Net.LITECOIN.native, null), Coin(Net.DOGECOIN.native, null), Coin(Net.TON.native, "TON", sells = false, code = "TON"), Coin(Net.POLYGON.native, null), Coin(Net.AVALANCHE.native, null, true),
         Coin(token(Net.ETHEREUM, "LINK"), "ERC-20", true), Coin(token(Net.ETHEREUM, "SHIB"), "ERC-20", true), Coin(token(Net.ETHEREUM, "PEPE"), "ETHEREUM", true), Coin(token(Net.ETHEREUM, "UNI"), "ERC-20", true),
         Coin(token(Net.ARBITRUM, "ARB"), "ARBITRUM", true), Coin(token(Net.BNB, "CAKE"), "BINANCESMARTCHAIN", true),
         Coin(token(Net.SOLANA, "RENDER"), "SOLANA", true, false), Coin(token(Net.SOLANA, "JUP"), "SOLANA", true, false), Coin(token(Net.SOLANA, "TRUMP"), "SOLANA", true, false), Coin(token(Net.SOLANA, "PENGU"), "SOLANA", true, false),
@@ -31,7 +31,7 @@ object Mercuryo {
     /** What Mercuryo has switched off for now: ids of coins that cannot be bought, and of those that cannot be sold. */
     class Off(val buy: Set<String>, val sell: Set<String>)
     val off = kotlinx.coroutines.flow.MutableStateFlow(Off(emptySet(), emptySet()))
-    private val codes = mapOf(Net.BITCOIN to "BITCOIN", Net.ETHEREUM to "ETHEREUM", Net.SOLANA to "SOLANA", Net.TRON to "TRON", Net.BNB to "BINANCESMARTCHAIN", Net.BASE to "BASE", Net.ARBITRUM to "ARBITRUM", Net.POLYGON to "POLYGON", Net.AVALANCHE to "AVALANCHE")
+    private val codes = mapOf(Net.BITCOIN to "BITCOIN", Net.ETHEREUM to "ETHEREUM", Net.SOLANA to "SOLANA", Net.TRON to "TRON", Net.LITECOIN to "LITECOIN", Net.DOGECOIN to "DOGECOIN", Net.TON to "NEWTON", Net.BNB to "BINANCESMARTCHAIN", Net.BASE to "BASE", Net.ARBITRUM to "ARBITRUM", Net.POLYGON to "POLYGON", Net.AVALANCHE to "AVALANCHE")
     @Volatile private var asked = 0L
 
     /** Asks Mercuryo what it sells today. A token whose contract is not the one this app keeps counts as switched off: the money would come in another coin. */
@@ -41,7 +41,7 @@ object Mercuryo {
     }
     internal fun parse(r: kotlinx.serialization.json.JsonElement?): Off {
         val list = r["data"]["config"]["crypto_currencies"].list; check(list.isNotEmpty()) { "no coins" }
-        fun out(flag: String) = coins.filter { c -> list.none { it["currency"].str == c.asset.symbol && it["network"].str == codes[c.asset.net] && it[flag].str != "false" && (c.asset.isNative || it["contract"].str.let { a -> a.isNullOrEmpty() || a.equals(c.asset.address, c.asset.net.family == ua.skhovok.wallet.core.Family.EVM) }) } }.map { it.asset.id }.toSet()
+        fun out(flag: String) = coins.filter { c -> list.none { it["currency"].str == c.code && it["network"].str == codes[c.asset.net] && it[flag].str != "false" && (c.asset.isNative || it["contract"].str.let { a -> a.isNullOrEmpty() || a.equals(c.asset.address, c.asset.net.family == ua.skhovok.wallet.core.Family.EVM) }) } }.map { it.asset.id }.toSet()
         return Off(out("widget_onramp_enabled"), out("widget_offramp_enabled"))
     }
 
