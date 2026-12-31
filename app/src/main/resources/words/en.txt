@@ -1196,3 +1196,6 @@ This is not enough once the fees are taken. Pick another way.
 Only what is missing gets swapped. You see the exact price before you confirm.
 Or another way
 From the wallet
+The card is in Google Wallet
+Google did not add the card. {0}
+A card with your name and one QR code for all networks. Google will keep the name and the addresses.

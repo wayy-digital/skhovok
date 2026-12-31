@@ -1220,3 +1220,7 @@ Po odjęciu opłat to nie wystarczy. Wybierz inny sposób.
 Wymienia się tylko to, czego brakuje. Dokładny kurs zobaczysz przed potwierdzeniem.
 Albo inaczej
 Z portfela
+Karta jest w Portfelu Google
+Google nie dodał karty. {0}
+## 1200
+Karta z twoim imieniem i jednym kodem QR dla wszystkich sieci. Google zachowa imię i adresy.

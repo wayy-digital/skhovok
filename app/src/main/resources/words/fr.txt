@@ -1196,3 +1196,6 @@ Une fois les frais déduits, cela ne suffit pas. Choisis un autre moyen.
 Seul ce qui manque est échangé. Tu vois le prix exact avant de confirmer.
 Ou autrement
 Depuis le portefeuille
+La carte est dans Google Wallet
+Google n’a pas ajouté la carte. {0}
+Une carte avec ton nom et un seul code QR pour tous les réseaux. Google conservera le nom et les adresses.

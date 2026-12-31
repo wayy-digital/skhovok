@@ -1220,3 +1220,7 @@ No alcanza una vez descontadas las comisiones. Elige otra forma.
 Solo se cambia lo que falta. Verás el precio exacto antes de confirmar.
 O de otra forma
 Desde la billetera
+La tarjeta está en Google Wallet
+Google no añadió la tarjeta. {0}
+## 1200
+Una tarjeta con tu nombre y un solo código QR para todas las redes. Google guardará el nombre y las direcciones.

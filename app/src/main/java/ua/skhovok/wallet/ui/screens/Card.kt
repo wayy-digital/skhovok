@@ -70,7 +70,7 @@ import ua.skhovok.wallet.ui.components.*
 
 private val families = listOf(Family.EVM, Family.BTC, Family.SOL, Family.TRON)
 internal fun main(f: Family) = when (f) { Family.EVM -> Net.ETHEREUM; Family.BTC -> Net.BITCOIN; Family.SOL -> Net.SOLANA; Family.TRON -> Net.TRON }
-private fun unnamed() = tr("Мій гаманець", "My wallet")
+internal fun unnamed() = tr("Мій гаманець", "My wallet")
 
 /** The colors of a card: [ink] for the words on its [ground]. */
 class Coat(val ink: Color, val ground: Color)
@@ -97,6 +97,7 @@ fun MyCode(onClose: () -> Unit, modifier: Modifier = Modifier, /** What floats o
             BigButton(tr("Копіювати", "Copy"), { haptic.performHapticFeedback(HapticFeedbackType.Confirm); copy(ctx, address) }, Modifier.weight(1f), R.drawable.h_document_duplicate, tonal = true)
         } }
         item("other") { Group(modifier = Modifier.wide()) { row(tr("Попросити гроші", "Ask for money"), tr("Код або посилання з готовою сумою", "A code or a link with the sum in it"), icon = R.drawable.h_banknotes) { nav.go(ReceivePage(ask = true)) }; row(tr("Для іншого гаманця чи біржі", "For another wallet or an exchange"), tr("Код лише з адресою", "A code with the address only"), icon = R.drawable.h_qr_code) { nav.go(ReceivePage(main(f).native.id)) } } }
+        item("google") { GoogleCardButton(w, look, Modifier.wide()) }
         item("about") { Text(tr("Цей код відкриває камера будь-якого телефона: одразу в Сховку або на сторінці, де його можна завантажити.", "Any phone's camera opens this code: right in Skhovok, or on a page where it can be downloaded.") + " " + (if (f == Family.EVM) tr("Адреса спільна для мереж: {0}. ", "One address for these networks: {0}. ", nets.joinToString { it.title }) else tr("Адреса лише для мережі {0}. ", "For the {0} network only. ", main(f).title)) +
             if (look.hide) tr("Баланс приховано: друг у Сховку його не побачить. Забрати за адресою нічого не можна.", "The balance is hidden: a friend in Skhovok will not see it. Nobody can take anything with an address.") else tr("Хто сканує картку, бачить баланс цієї адреси, але не може нічого забрати.", "Whoever scans the card sees this address's balance but cannot take anything."), Modifier.wide().padding(horizontal = 4.dp), style = MaterialTheme.typography.bodyMedium, color = c.onSurfaceVariant) }
     } }

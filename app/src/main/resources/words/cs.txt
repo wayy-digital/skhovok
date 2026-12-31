@@ -1196,3 +1196,6 @@ Po odečtení poplatků to nestačí. Vyber jiný způsob.
 Smění se jen to, co chybí. Přesný kurz uvidíš před potvrzením.
 Nebo jinak
 Z peněženky
+Karta je v Google Peněžence
+Google kartu nepřidal. {0}
+Karta s tvým jménem a jedním QR kódem pro všechny sítě. Google si uloží jméno a adresy.

@@ -1220,3 +1220,7 @@ Efter avgifterna räcker det inte. Välj ett annat sätt.
 Bara det som fattas byts. Du ser den exakta kursen innan du bekräftar.
 Eller på annat sätt
 Från plånboken
+Kortet finns i Google Wallet
+Google lade inte till kortet. {0}
+## 1200
+Ett kort med ditt namn och en enda QR-kod för alla nätverk. Google sparar namnet och adresserna.

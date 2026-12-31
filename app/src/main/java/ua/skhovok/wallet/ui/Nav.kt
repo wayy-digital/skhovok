@@ -36,7 +36,7 @@ import ua.skhovok.wallet.data.*
 @Serializable data class FeePage(val net: String? = null, val back: Boolean = false) : Route
 @Serializable data class ScanPage(val forSend: Boolean = false, val mine: Boolean = false) : Route
 /** Someone else's visiting card. [look] is there when it has just been scanned. */
-@Serializable data class FriendPage(val address: String, val look: CardLook? = null) : Route
+@Serializable data class FriendPage(val address: String, val look: CardLook? = null, val all: List<String> = emptyList()) : Route
 @Serializable data class TxPage(val id: String) : Route
 @Serializable data class ReceiptPage(val id: String) : Route
 @Serializable data object NoticesPage : Route
@@ -57,7 +57,7 @@ import ua.skhovok.wallet.data.*
 @Serializable data object ArchivePage : Route
 @Serializable data class GoalsPage(val add: Boolean = false, val safe: Boolean = false) : Route
 
-fun ask(c: Code): Route = c.wish?.let { SendPage(it.asset.id, c.text, it.amount.toPlainString(), c.look?.name.orEmpty()) } ?: FriendPage(c.text, c.look)
+fun ask(c: Code): Route = c.wish?.let { SendPage(it.asset.id, c.text, it.amount.toPlainString(), c.look?.name.orEmpty()) } ?: FriendPage(c.text, c.look, c.all)
 @Serializable data object TilesPage : Route
 @Serializable data object LookPage : Route
 @Serializable data object SecurityPage : Route

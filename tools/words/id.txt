@@ -1220,3 +1220,7 @@ Ini tidak cukup setelah dipotong biaya. Pilih cara lain.
 Hanya kekurangannya yang ditukar. Harga pasti terlihat sebelum kamu mengonfirmasi.
 Atau cara lain
 Dari dompet
+Kartu ada di Google Wallet
+Google tidak menambahkan kartu. {0}
+## 1200
+Kartu dengan namamu dan satu kode QR untuk semua jaringan. Google akan menyimpan nama dan alamatnya.

@@ -24,6 +24,7 @@ The sums and transfers in the pictures are made up.
 - **Swaps:** inside the app, between networks too. There is a way to get a coin for network fees when you have none.
 - **Savings:** deposits through Lido and Aave, a safe that holds a sum until a date, goals.
 - **Market:** prices, charts, price alerts, NFTs. You can publish your own picture and sell it.
+- **Your card:** one QR code for all networks. It can be added to Google Wallet as a card with your name and addresses; it is not for payments.
 - **Websites:** connects to apps in the browser by QR code, on Ethereum-compatible networks.
 - **Buying by card:** opens Mercuryo, an outside service with its own fees and checks.
 - **Widgets, 25 languages, light and dark themes.**
@@ -37,6 +38,8 @@ Download the APK from the [website](https://skhovok-app.vercel.app). Android 8.0
 ```
 https://raw.githubusercontent.com/wayy-digital/skhovok/fdroid/repo?fingerprint=9C7995D1D678A83A6E5BEA3B2DF76974670F071500EE7275B57BF5970AF75861
 ```
+
+The APK from the website and from this address includes Google’s closed library `play-services-pay`, which adds the card to Google Wallet. The `fdroid` flavour is built without it.
 
 ## Fees
 

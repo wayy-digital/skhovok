@@ -1220,3 +1220,7 @@ După scăderea comisioanelor nu ajunge. Alege altă cale.
 Se schimbă doar ce lipsește. Vezi prețul exact înainte de confirmare.
 Sau altfel
 Din portofel
+Cardul este în Google Wallet
+Google nu a adăugat cardul. {0}
+## 1200
+Un card cu numele tău și un singur cod QR pentru toate rețelele. Google va păstra numele și adresele.

@@ -10,13 +10,14 @@ import com.google.zxing.qrcode.encoder.ByteMatrix
 import com.google.zxing.qrcode.encoder.CardQr
 import com.google.zxing.qrcode.encoder.Encoder
 import ua.skhovok.wallet.core.Addresses
+import ua.skhovok.wallet.core.Family
 import java.math.BigDecimal
 import java.nio.charset.Charset
 import java.util.Base64
 import java.util.zip.CRC32
 
 /** What a scanner found: the text, the visiting card when the code came from Skhovok, and the sum it asks for. */
-class Code(val text: String, val look: CardLook?, val wish: Wish? = null)
+class Code(val text: String, val look: CardLook?, val wish: Wish? = null, /** The addresses of a card for several networks, the first one is [text]. */ val all: List<String> = emptyList())
 
 /** A request for money: this much of this coin. Only coins that every Skhovok knows by itself can be asked for. */
 data class Wish(val asset: Asset, val amount: BigDecimal) {
@@ -60,8 +61,16 @@ object CardCode {
      * offers to download it. The address and the look follow the "#", and that part of a link never leaves the phone.
      */
     fun link(l: CardLook, address: String, wish: Wish? = null) = "$PAGE#$address." + Base64.getUrlEncoder().withoutPadding().encodeToString(pack(l, address)) + (wish?.let { "." + it.pack(address) } ?: "")
+    /** One link for all the networks of a wallet: "all", the look, the addresses and a check, so that a cut link shows nothing instead of half. */
+    fun link(l: CardLook, all: Map<Family, String>): String { val list = ORDER.mapNotNull { all[it] }; if (list.size == 1) return link(l, list[0])
+        val t = Base64.getUrlEncoder().withoutPadding().encodeToString(pack(l, list[0])) + "." + list.joinToString("~"); return "$PAGE#all.$t.${"%04x".format(sum(t.toByteArray(), "all"))}" }
+    private val ORDER = listOf(Family.TRON, Family.EVM, Family.SOL, Family.BTC)
+    private fun openAll(rest: String): Code? { val p = rest.take(600).split('.'); if (p.size != 4 || "%04x".format(sum("${p[1]}.${p[2]}".toByteArray(), "all")) != p[3]) return null
+        val list = p[2].split('~').map { r -> Addresses.detect(r)?.let { Addresses.normalize(it, r) } ?: return null }; if (list.size !in 2..ORDER.size || list.distinctBy { Addresses.detect(it) }.size < list.size) return null
+        return Code(list[0], runCatching { unpack(Base64.getUrlDecoder().decode(p[1]), list[0]) }.getOrNull(), null, list) }
     /** Reads a card out of its link, or out of the one that the page opens the app with. Null for anything else. */
     fun open(text: String): Code? { val t = text.trim(); val rest = STARTS.firstOrNull { t.startsWith(it, true) }?.let { t.substring(it.length) } ?: return null
+        if (rest.startsWith("all.")) return openAll(rest)
         val raw = rest.substringBefore('.').take(100); val a = Addresses.detect(raw)?.let { Addresses.normalize(it, raw) } ?: return null
         val part = rest.take(400).split('.', limit = 3)
         return Code(a, runCatching { unpack(Base64.getUrlDecoder().decode(part.getOrElse(1) { "" }.take(120)), a) }.getOrNull(), part.getOrNull(2)?.let { Wish.open(it, a) }) }

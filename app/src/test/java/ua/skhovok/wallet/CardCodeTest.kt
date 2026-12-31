@@ -36,6 +36,15 @@ class CardCodeTest {
         val f = System.getenv("CARD"); org.junit.Assume.assumeTrue(f != null); val i = javax.imageio.ImageIO.read(java.io.File(f!!)); val px = IntArray(i.width * i.height); i.getRGB(0, 0, i.width, i.height, px, 0, i.width)
         val c = ua.skhovok.wallet.ui.screens.read(RGBLuminanceSource(i.width, i.height, px))!!; println("## card ${c.text} ${c.look}"); assertNotNull(c.look)
     }
+    // ------------------------------------------------ one code for all networks and the card for Google Wallet
+    private val whole = mapOf(ua.skhovok.wallet.core.Family.EVM to addresses[0], ua.skhovok.wallet.core.Family.BTC to addresses[1], ua.skhovok.wallet.core.Family.SOL to addresses[2], ua.skhovok.wallet.core.Family.TRON to addresses[3])
+    @Test fun `one code holds every network`() { for (l in looks) { val t = CardCode.link(l, whole); assertTrue("${t.length}", t.length < 330)
+        for (x in listOf(t, "skhovok://c?to=" + t.substringAfter('#'))) { val c = CardCode.open(x)!!; assertEquals(listOf(addresses[3], addresses[0], addresses[2], addresses[1]), c.all); assertEquals(addresses[3], c.text); assertEquals(l, c.look); assertNull(c.wish) }
+        for (n in 1..60) assertNull(CardCode.open(t.dropLast(n))); assertNull(CardCode.open(t.replace(addresses[3], "TJRabPrwbZy45sbavfcjinPJC18kjpRTv8"))) }
+        assertEquals("one network needs no list", CardCode.link(looks[1], addresses[2]), CardCode.link(looks[1], mapOf(ua.skhovok.wallet.core.Family.SOL to addresses[2])))
+        println("## all " + CardCode.link(looks[1], whole)) }
+    @Test fun `the card for Google holds a name and a link`() { val t = ua.skhovok.wallet.data.GooglePass.json("3388000000012345678", "a@b.c", "Марта \"М\"", CardCode.link(looks[1], whole), "x", 1); println("## pass ${t.length} $t")
+        val o = kotlinx.serialization.json.Json.parseToJsonElement(t) as kotlinx.serialization.json.JsonObject; assertEquals(setOf("iss", "aud", "typ", "iat", "origins", "payload"), o.keys); assertTrue(t.contains("3388000000012345678.card")); assertFalse(t.contains("balance")) }
     @Test fun `every code reads`() { val r = java.util.Random(3); val l = CardLook("Марта")
         repeat(300) { val a = ua.skhovok.wallet.core.Addresses.checksum(ByteArray(20).also { b -> r.nextBytes(b) }); assertEquals(CardCode.link(l, a), shoot(l, a).text) } }
     // ------------------------------------------------ a request for a sum

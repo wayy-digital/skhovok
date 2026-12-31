@@ -1196,3 +1196,6 @@ Atskaičius mokesčius to nepakaks. Pasirink kitą būdą.
 Keičiama tik tai, ko trūksta. Tikslų kursą matysi prieš patvirtindamas.
 Arba kitaip
 Iš piniginės
+Kortelė yra „Google“ piniginėje
+„Google“ kortelės nepridėjo. {0}
+Kortelė su tavo vardu ir vienu QR kodu visiems tinklams. „Google“ saugos vardą ir adresus.

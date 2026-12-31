@@ -1196,3 +1196,6 @@ Nach Abzug der Gebühren reicht das nicht. Wähle einen anderen Weg.
 Getauscht wird nur, was fehlt. Den genauen Kurs siehst du vor der Bestätigung.
 Oder anders
 Aus der Wallet
+Die Karte ist in Google Wallet
+Google hat die Karte nicht hinzugefügt. {0}
+Eine Karte mit deinem Namen und einem QR-Code für alle Netzwerke. Google speichert den Namen und die Adressen.

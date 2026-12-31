@@ -12,10 +12,12 @@ android {
         applicationId = "ua.skhovok.wallet"
         minSdk = 26
         targetSdk = 36
-        versionCode = 46
-        versionName = "1.33.0"
+        versionCode = 47
+        versionName = "1.34.0"
         // Where the newest APK lies.
         buildConfigField("String", "SITE", "\"https://skhovok-app.vercel.app\"")
+        // The number of the issuer of cards in Google Wallet and the account that issues them. Without the number there is no button. Neither is a secret.
+        buildConfigField("String", "GOOGLE_ISSUER", "\"${property("googleWalletIssuer")}\""); buildConfigField("String", "GOOGLE_MAIL", "\"${property("googleWalletAccount")}\"")
         // Public identifier from dashboard.walletconnect.com, not a secret.
         buildConfigField("String", "WC_PROJECT_ID", "\"${property("walletConnectProjectId")}\"")
     }
@@ -38,6 +40,7 @@ android {
         create("play") { dimension = "store"; buildConfigField("boolean", "PLAY", "true"); buildConfigField("boolean", "SELF", "false"); buildConfigField("boolean", "ASKS", "false") }
         create("fdroid") { dimension = "store"; buildConfigField("boolean", "PLAY", "false"); buildConfigField("boolean", "SELF", "false"); buildConfigField("boolean", "ASKS", "true") }
     }
+    listOf("site", "play").forEach { sourceSets.getByName(it).kotlin.directories.add("src/google/java"); sourceSets.getByName(it).res.directories.add("src/google/res") }; sourceSets.getByName("fdroid").kotlin.directories.add("src/bare/java")
     listOf("play", "fdroid").forEach { sourceSets.getByName(it).kotlin.directories.add("src/still/java") }
     // Without these the same code always gives the same file, and anyone can check the published APK against it.
     dependenciesInfo { includeInApk = false; includeInBundle = false }
@@ -103,6 +106,7 @@ dependencies {
     implementation("androidx.camera:camera-view:1.7.0")
     implementation("androidx.webkit:webkit:1.18.0")
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
+    "siteImplementation"("com.google.android.gms:play-services-pay:16.5.0"); "playImplementation"("com.google.android.gms:play-services-pay:16.5.0")
     implementation("com.materialkolor:material-kolor:5.0.1")
     implementation("com.google.zxing:core:3.5.3")
     implementation("com.squareup.okhttp3:okhttp:5.5.1")

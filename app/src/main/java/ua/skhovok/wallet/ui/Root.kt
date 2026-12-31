@@ -108,7 +108,7 @@ private fun Pages(nav: Navigator, bio: Biometrics) {
             entry<FeePage> { FeeScreen(it.net, it.back) }
             entry<ReceivePage> { ReceiveScreen(it.assetId, it.ask) }
             entry<ScanPage> { ScanScreen(it.forSend, it.mine) }
-            entry<FriendPage> { FriendScreen(it.address, it.look) }
+            entry<FriendPage> { FriendScreen(it.address, it.look, it.all) }
             entry<TxPage> { TxScreen(it.id) }
             entry<ReceiptPage> { ReceiptScreen(it.id) }
             entry<NoticesPage> { NoticesScreen() }

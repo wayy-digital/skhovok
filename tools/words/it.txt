@@ -1220,3 +1220,7 @@ Tolte le commissioni non basta. Scegli un altro modo.
 Si scambia solo ciò che manca. Vedi il prezzo esatto prima di confermare.
 Oppure in altro modo
 Dal portafoglio
+La carta è in Google Wallet
+Google non ha aggiunto la carta. {0}
+## 1200
+Una carta con il tuo nome e un solo codice QR per tutte le reti. Google conserverà il nome e gli indirizzi.

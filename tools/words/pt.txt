@@ -1220,3 +1220,7 @@ Descontadas as taxas, isto não chega. Escolhe outra forma.
 Só se troca o que falta. Vês o preço exato antes de confirmar.
 Ou de outra forma
 Da carteira
+O cartão está na Carteira do Google
+O Google não adicionou o cartão. {0}
+## 1200
+Um cartão com o teu nome e um só código QR para todas as redes. O Google vai guardar o nome e os endereços.

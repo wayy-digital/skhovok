@@ -133,13 +133,13 @@ private fun Scanner(forSend: Boolean, ok: Boolean, onOk: (Boolean) -> Unit) {
         if (done) return; val t = x.text
         // The frame closes on the code for a moment, and then the screen moves on.
         fun go(then: () -> Unit) { done = true; haptic.performHapticFeedback(HapticFeedbackType.Confirm); scope.launch { delay(if (ok) 260 else 0); then() } }
-        if (forSend) { go { Scanned.text = t; nav.back() }; return }
+        if (forSend) { go { Scanned.text = if (x.all.size > 1) x.all.joinToString("~") else t; nav.back() }; return }
         WalletConnect.link(t)?.takeIf { it.isNotEmpty() }?.let { go { nav.back(); repo.wc.pair(it) }; return }
         val l = PaymentLink.parse(t)
         when {
             x.wish != null -> go { nav.replace(ask(x)) }
             // A bare address is someone's card; a sum or a network makes it a request to pay.
-            l?.family != null && l.amount == null && l.chainId == null -> go { nav.replace(FriendPage(Addresses.normalize(l.family, l.address) ?: l.address, x.look)) }
+            l?.family != null && l.amount == null && l.chainId == null -> go { nav.replace(FriendPage(Addresses.normalize(l.family, l.address) ?: l.address, x.look, x.all)) }
             l != null -> go { val w = s.wallet!!; nav.replace(SendPage(s.netsFor(w).firstOrNull { it.family == l.family && (l.chainId == null || it.chainId == l.chainId) }?.native?.id?.takeIf { l.family != ua.skhovok.wallet.core.Family.EVM || l.chainId != null }, l.address, l.amount)) }
             t.startsWith("https://") || t.startsWith("http://") -> msg = tr("Це посилання на сайт, а не адреса гаманця.", "This is a link to a site, not a wallet address.")
             else -> msg = tr("У цьому коді немає адреси гаманця.", "There is no wallet address in this code.")

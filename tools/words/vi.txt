@@ -1220,3 +1220,7 @@ Sau khi trừ phí thì không đủ. Hãy chọn cách khác.
 Chỉ đổi phần còn thiếu. Bạn thấy giá chính xác trước khi xác nhận.
 Hoặc cách khác
 Từ ví
+Thẻ đã có trong Google Wallet
+Google chưa thêm được thẻ. {0}
+## 1200
+Thẻ có tên của bạn và một mã QR cho mọi mạng. Google sẽ lưu tên và các địa chỉ.

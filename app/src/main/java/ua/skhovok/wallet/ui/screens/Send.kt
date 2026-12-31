@@ -79,7 +79,7 @@ fun Money(h: Holding, s: AppState) = Column(horizontalAlignment = Alignment.End)
 private fun ToStep(a: Asset, w: Wallet, preset: String?, back: () -> Unit, next: (String, String?) -> Unit) {
     val repo = LocalRepo.current; val nav = LocalNav.current; val s by appState(); val ctx = LocalContext.current; val f = a.net.family
     var text by remember { mutableStateOf(preset ?: "") }; var ens by remember { mutableStateOf<String?>(null) }; var looking by remember { mutableStateOf(false) }; var err by remember { mutableStateOf<String?>(null) }
-    fun take(raw: String) { val t = ua.skhovok.wallet.data.CardCode.open(raw)?.text ?: raw; val l = PaymentLink.parse(t); text = if (l != null && (l.family == f)) l.address else t.trim() }
+    fun take(raw: String) { val c = ua.skhovok.wallet.data.CardCode.open(raw); val t = (c?.all ?: raw.split('~')).takeIf { it.size > 1 }?.let { l -> l.firstOrNull { Addresses.detect(it) == f } ?: l[0] } ?: c?.text ?: raw; val l = PaymentLink.parse(t); text = if (l != null && (l.family == f)) l.address else t.trim() }
     LaunchedEffect(Scanned.text) { Scanned.text?.let { take(it); Scanned.text = null } }
     val direct = Addresses.normalize(f, text)
     LaunchedEffect(text) {

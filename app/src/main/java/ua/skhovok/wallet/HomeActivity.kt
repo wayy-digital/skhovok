@@ -108,6 +108,7 @@ class HomeActivity : FragmentActivity(), Biometrics {
     }
     /** The app has opened a gallery, a share sheet or a page of its own accord. */ private var outside = false
     @Suppress("DEPRECATION", "OVERRIDE_DEPRECATION") override fun startActivityForResult(intent: Intent, code: Int, options: Bundle?) { outside = true; super.startActivityForResult(intent, code, options) }
+    @Suppress("DEPRECATION", "OVERRIDE_DEPRECATION") override fun onActivityResult(code: Int, result: Int, data: Intent?) { super.onActivityResult(code, result, data); ua.skhovok.wallet.ui.screens.GoogleCard.heard(code, result, data) }
     override fun onResume() { super.onResume(); outside = false }
     override fun onStart() {
         super.onStart(); repo.wc.foreground(true)

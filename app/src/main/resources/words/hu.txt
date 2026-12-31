@@ -1196,3 +1196,6 @@ A díjak levonása után ez nem elég. Válassz más módot.
 Csak a hiányzó rész cserélődik. A pontos árat a megerősítés előtt látod.
 Vagy másképp
 Ebből a tárcából
+A kártya a Google Walletben van
+A Google nem adta hozzá a kártyát. {0}
+Kártya a neveddel és egyetlen QR-kóddal minden hálózathoz. A Google megőrzi a nevet és a címeket.

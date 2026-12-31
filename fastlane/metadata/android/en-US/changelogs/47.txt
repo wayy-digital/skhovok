@@ -1,0 +1,2 @@
+* One QR code for all networks: whoever scans it picks the coin and gets the right address
+* Scanning such a code in Skhovok opens a choice of networks

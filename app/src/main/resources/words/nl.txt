@@ -1196,3 +1196,6 @@ Na aftrek van de kosten is dit niet genoeg. Kies een andere manier.
 Alleen wat ontbreekt wordt geruild. Je ziet de precieze koers voordat je bevestigt.
 Of anders
 Uit wallet
+De kaart staat in Google Wallet
+Google heeft de kaart niet toegevoegd. {0}
+Een kaart met je naam en één QR-code voor alle netwerken. Google bewaart de naam en de adressen.

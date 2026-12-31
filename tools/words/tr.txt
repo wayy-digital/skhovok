@@ -1220,3 +1220,7 @@ Orada yeterince var
 Yalnızca eksik olan takas edilir. Kesin fiyatı onaylamadan önce görürsün.
 Ya da başka yolla
 Şu cüzdandan
+Kart Google Cüzdan'da
+Google kartı eklemedi. {0}
+## 1200
+Adının ve tüm ağlar için tek bir QR kodunun olduğu kart. Google adı ve adresleri saklayacak.
