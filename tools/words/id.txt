@@ -1275,3 +1275,20 @@ Profilmu
 kebijakan privasi
 ## 1250
 ketentuan penggunaan
+Pengawasan terus-menerus
+Skhovok sedang mengawasi
+Akan memberi tahu begitu uang masuk
+Langsung
+Ponsel mengawasi uangmu setiap saat
+Ponsel menidurkan Skhovok, jadi notifikasi bisa terlambat. Izinkan bekerja di latar belakang.
+Saat layar menyala, Skhovok bertanya ke jaringan tiap 10–15 detik, dan saat ponsel tidur, tiap setengah atau satu menit. Baterai habis sedikit lebih cepat. Baris senyap “Skhovok sedang mengawasi” bisa disembunyikan: tahan baris itu di panel notifikasi.
+Langsung kabari soal uang?
+Sekarang Skhovok memeriksa dompetmu tiap 15 menit. Ponsel bisa mengawasi terus; notifikasi lalu biasanya datang dalam hitungan detik, atau sekitar satu menit saat ponsel tidur.
+Tidak ada pihak baru yang tahu alamatmu
+Ponsel sendiri yang bertanya ke jaringan, seperti sekarang
+Akan ada baris senyap di panel
+“Skhovok sedang mengawasi”. Android mewajibkannya
+Baterai akan habis sedikit lebih cepat
+Bisa dimatikan kapan saja di pengaturan
+Ya, awasi
+Tidak, terima kasih

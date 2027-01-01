@@ -1249,3 +1249,20 @@ Jouw naam
 Jouw profiel
 privacybeleid
 gebruiksvoorwaarden
+Constant waken
+Skhovok houdt de wacht
+Je hoort het zodra er geld komt
+Meteen
+De telefoon let de hele tijd op je geld
+De telefoon zet Skhovok in slaap, dus meldingen kunnen laat komen. Laat het op de achtergrond werken.
+Met het scherm aan vraagt Skhovok de netwerken elke 10–15 seconden, en als de telefoon slaapt elke halve of hele minuut. De batterij loopt iets sneller leeg. De stille regel ‘Skhovok houdt de wacht’ kun je verbergen: houd hem ingedrukt in het meldingenpaneel.
+Meteen een melding bij geld?
+Skhovok bekijkt je portemonnees nu elke 15 minuten. De telefoon kan de hele tijd opletten; een melding komt dan meestal binnen enkele seconden, of binnen ongeveer een minuut als de telefoon slaapt.
+Niemand nieuws krijgt je adressen te zien
+De telefoon vraagt het zelf aan de netwerken, net als nu
+Er komt een stille regel in het paneel
+‘Skhovok houdt de wacht’. Android eist dat
+De batterij loopt iets sneller leeg
+Je kunt het altijd uitzetten bij de instellingen
+Ja, let op
+Nee, bedankt

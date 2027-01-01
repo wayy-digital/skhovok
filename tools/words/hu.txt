@@ -1275,3 +1275,20 @@ A profilod
 adatvédelmi irányelvek
 ## 1250
 felhasználási feltételek
+Állandó figyelés
+A Skhovok figyel
+Szól, amint pénz érkezik
+Azonnal
+A telefon folyamatosan figyeli a pénzedet
+A telefon elaltatja a Skhovokot, ezért az értesítések késhetnek. Engedd, hogy a háttérben dolgozzon.
+Bekapcsolt kijelzőnél a Skhovok 10–15 másodpercenként kérdezi a hálózatokat, alvó telefonnál fél-egy percenként. Az akku kicsit gyorsabban merül. A csendes „A Skhovok figyel” sor elrejthető: tartsd nyomva az értesítési sávban.
+Azonnal szóljon a pénzről?
+A Skhovok most 15 percenként nézi meg a tárcáidat. A telefon folyamatosan is figyelhet; ekkor az értesítés általában másodperceken belül jön, alvó telefonnál nagyjából egy perc alatt.
+Senki új nem tudja meg a címeidet
+A telefon maga kérdezi a hálózatokat, ahogy most is
+Lesz egy csendes sor az értesítések közt
+„A Skhovok figyel”. Az Android kéri
+Az akku kicsit gyorsabban merül majd
+A beállításokban bármikor kikapcsolható
+Igen, figyeljen
+Nem, köszönöm

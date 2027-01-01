@@ -1249,3 +1249,20 @@ Your name
 Your profile
 privacy policy
 terms of use
+Constant watch
+Skhovok is watching
+It will tell you as soon as money comes
+At once
+The phone watches your money all the time
+The phone puts Skhovok to sleep, so notices may be late. Let it work in the background.
+With the screen on, Skhovok asks the networks every 10–15 seconds, and while the phone sleeps, every half a minute or minute. The battery runs down a little faster. The quiet line “Skhovok is watching” can be hidden: hold it in the notification shade.
+Tell you about money at once?
+Skhovok now checks your wallets every 15 minutes. The phone can watch all the time; then a notice usually comes within seconds, or within about a minute while the phone sleeps.
+Nobody new learns your addresses
+The phone itself asks the networks, as it does now
+There will be a quiet line in the shade
+“Skhovok is watching”. Android requires it
+The battery will run down a little faster
+It can be switched off in the settings at any time
+Yes, watch
+No, thanks

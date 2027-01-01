@@ -1249,3 +1249,20 @@ Tavo vardas
 Tavo profilis
 privatumo politika
 naudojimo sąlygomis
+Nuolatinis stebėjimas
+Skhovok stebi
+Pasakys, kai tik ateis pinigai
+Iškart
+Telefonas nuolat stebi tavo pinigus
+Telefonas užmigdo Skhovok, todėl pranešimai gali vėluoti. Leisk jam veikti fone.
+Kai ekranas įjungtas, Skhovok klausia tinklų kas 10–15 sekundžių, o kai telefonas miega, kas pusę minutės ar minutę. Baterija senka kiek greičiau. Tylią eilutę „Skhovok stebi“ galima paslėpti: palaikyk ją pranešimų skydelyje.
+Pranešti apie pinigus iškart?
+Dabar Skhovok tikrina pinigines kas 15 minučių. Telefonas gali stebėti nuolat; tada pranešimas paprastai ateina per kelias sekundes, o kai telefonas miega, maždaug per minutę.
+Niekas naujas nesužinos tavo adresų
+Tinklų klausia pats telefonas, kaip ir dabar
+Skydelyje bus tyli eilutė
+„Skhovok stebi“. To reikalauja Android
+Baterija seks kiek greičiau
+Bet kada galima išjungti nustatymuose
+Taip, stebėti
+Ne, ačiū

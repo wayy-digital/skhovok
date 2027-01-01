@@ -58,6 +58,8 @@ object Owner {
     fun number(key: String) = sha(key).take(12).uppercase()
     fun pretty(number: String) = number.chunked(4).joinToString("-")
     fun digest(number: String) = sha("skhovok:$number").take(24)
+    /** The names under which Google's push service knows whom to knock for: everybody, this phone once it has asked the author for something, and this profile. They say nothing about the wallets. */
+    fun doors(s: AppState): Set<String> = if (!s.settings.tellNews || s.wallets.isEmpty()) emptySet() else setOfNotNull("news", s.voice.key?.takeIf { s.voice.letters.isNotEmpty() || s.voice.reward.state != "none" || s.studio.list.isNotEmpty() }?.let { "m-" + sha("skhovok:push:" + number(it)).take(32) }, s.me.id.takeIf { s.me.google && it.isNotEmpty() }?.let { "f-" + sha("skhovok:face:$it").take(32) })
     /** Words inside a wallet are believed, so they must not lead anywhere, even if somebody gets hold of the site. */
     fun plain(t: String) = t.isBlank() || !Regex("://|www\\.|\\b[a-z0-9-]+\\.(com|app|org|net|io|xyz|me|ru|ua)\\b|[A-Za-z0-9]{24,}", RegexOption.IGNORE_CASE).containsMatchIn(t)
     fun safe(n: Notice?) = n?.takeIf { plain(it.title) && plain(it.text) && plain(it.en?.title.orEmpty()) && plain(it.en?.text.orEmpty()) }?.let { it.copy(title = it.title.take(80), text = it.text.take(500)) }

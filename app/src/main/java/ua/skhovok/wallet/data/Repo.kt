@@ -129,8 +129,9 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
         return { m[key(it)] }
     }
 
-    suspend fun balances(w: Wallet, net: Net): Map<String, BigInteger> {
-        val a = w.address(net)!!; val list = store.now.assets(w).filter { it.net == net }
+    /** [brief] leaves out tokens that are neither held nor common: the constant watch asks often, and every token makes the question longer. */
+    suspend fun balances(w: Wallet, net: Net, brief: Boolean = false): Map<String, BigInteger> {
+        val s = store.now; val a = w.address(net)!!; val held = s.data[w.id]?.balances.orEmpty(); val list = s.assets(w).filter { it.net == net && (!brief || net.family != Family.EVM || it.isNative || it.symbol in COMMON || (held[it.id]?.signum() ?: 0) > 0 || it.id in s.pinnedAssets) }
         return when (net.family) {
             Family.EVM -> evm.balances(net, a, list)
             Family.BTC, Family.LTC, Family.DOGE -> mapOf(net.native.id to coins(net).balance(a))
@@ -156,7 +157,9 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
     private suspend fun gain(w: Wallet, net: Net, id: String, was: BigInteger, now: BigInteger) {
         val a = store.now.assets(w).firstOrNull { it.id == id } ?: return; val at = System.currentTimeMillis()
         if (store.now.data[w.id]?.activity.orEmpty().any { it.local && at - it.time < 300_000 && (it.asset.id == id || it.toAsset?.id == id || it.net == net && a.isNative) }) return
-        delay(RECHECK); val again = runCatching { balances(w, net)[id] }.onFailure { if (it is CancellationException) throw it }.getOrNull(); if (again != null && again < now) return
+        // Where this wallet has just paid, the nodes get longer to agree.
+        val calm = store.now.data[w.id]?.activity.orEmpty().none { it.net == net && it.kind != TxKind.RECEIVE && at - it.time < 3_600_000 }
+        delay(if (calm) 3_000 else RECHECK); val again = runCatching { balances(w, net)[id] }.onFailure { if (it is CancellationException) throw it }.getOrNull(); if (again != null && again < now) return
         val usd = a.priceKey?.let { store.now.prices[it] }?.usd?.times(a.amount(now - was).toDouble())
         // Dust and tokens nobody has a price for are how scammers get noticed.
         if (if (usd != null) usd < .01 else id !in Catalog.byId && !a.isNative) return
@@ -554,6 +557,7 @@ class Repo(dir: File, val store: Store, val vault: Vault, val scope: CoroutineSc
 /** How often an open screen asks whether anything has changed. */
 private const val PULSE = 12_000L
 private const val RECHECK = 9_000L
+private val COMMON = setOf("USDT", "USDC", "DAI", "WETH", "WBTC")
 
 /** Money that came to a wallet. */
 data class Gain(val wallet: Wallet, val asset: Asset, val amount: BigInteger)

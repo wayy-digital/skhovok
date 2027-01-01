@@ -1275,3 +1275,20 @@ Profilin
 gizlilik politikası
 ## 1250
 kullanım koşulları
+Sürekli izleme
+Skhovok izliyor
+Para gelir gelmez haber verir
+Anında
+Telefon paranı sürekli izler
+Telefon Skhovok'u uyutuyor, bu yüzden bildirimler gecikebilir. Arka planda çalışmasına izin ver.
+Ekran açıkken Skhovok ağlara her 10–15 saniyede bir, telefon uyurken yarım dakikada veya dakikada bir sorar. Pil biraz daha hızlı biter. Sessiz “Skhovok izliyor” satırı gizlenebilir: bildirim panelinde basılı tut.
+Para gelince anında haber verilsin mi?
+Şu an Skhovok cüzdanlarını 15 dakikada bir kontrol ediyor. Telefon sürekli izleyebilir; o zaman bildirim genellikle saniyeler içinde, telefon uyurken yaklaşık bir dakikada gelir.
+Adreslerini yeni kimse öğrenmez
+Ağlara şimdi olduğu gibi telefonun kendisi sorar
+Panelde sessiz bir satır olacak
+“Skhovok izliyor”. Android bunu şart koşuyor
+Pil biraz daha hızlı bitecek
+Ayarlardan istediğin an kapatabilirsin
+Evet, izle
+Hayır, gerek yok

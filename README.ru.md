@@ -40,7 +40,7 @@
 https://raw.githubusercontent.com/wayy-digital/skhovok/fdroid/repo?fingerprint=9C7995D1D678A83A6E5BEA3B2DF76974670F071500EE7275B57BF5970AF75861
 ```
 
-В APK с сайта и с этого адреса есть закрытая библиотека Google `play-services-pay`: она добавляет карточку в Google Кошелёк. Вариант `fdroid` собирается без неё.
+В APK с сайта и с этого адреса есть две закрытые библиотеки Google: `play-services-pay` добавляет карточку в Google Кошелёк, а `firebase-messaging` будит телефон, когда есть новости от разработчика (через Google проходит только сигнал, без слов, имён и адресов). Вариант `fdroid` собирается без них.
 
 ## Комиссии
 

@@ -1275,3 +1275,20 @@ Tvoj profil
 zásady ochrany súkromia
 ## 1250
 podmienky používania
+Stále stráženie
+Skhovok stráži
+Povie ti, hneď ako prídu peniaze
+Hneď
+Telefón stále stráži tvoje peniaze
+Telefón Skhovok uspáva, preto môžu upozornenia meškať. Povoľ mu bežať na pozadí.
+Pri zapnutej obrazovke sa Skhovok pýta sietí každých 10–15 sekúnd, a keď telefón spí, raz za pol minúty až minútu. Batéria sa míňa o niečo rýchlejšie. Tichý riadok „Skhovok stráži“ sa dá skryť: podrž ho v paneli upozornení.
+Hovoriť ti o peniazoch hneď?
+Skhovok teraz kontroluje peňaženky každých 15 minút. Telefón môže strážiť stále; upozornenie potom zvyčajne príde do pár sekúnd, a keď telefón spí, približne do minúty.
+Tvoje adresy sa nedozvie nikto nový
+Sietí sa pýta sám telefón, tak ako teraz
+V paneli bude tichý riadok
+„Skhovok stráži“. Vyžaduje to Android
+Batéria sa bude míňať o niečo rýchlejšie
+Vypnúť sa to dá kedykoľvek v nastaveniach
+Áno, strážiť
+Nie, ďakujem

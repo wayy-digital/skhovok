@@ -12,12 +12,14 @@ android {
         applicationId = "ua.skhovok.wallet"
         minSdk = 26
         targetSdk = 36
-        versionCode = 53
-        versionName = "1.36.0"
+        versionCode = 54
+        versionName = "1.37.0"
         // Where the newest APK lies.
         buildConfigField("String", "SITE", "\"https://skhovok-app.vercel.app\"")
         // The number of the issuer of cards in Google Wallet and the account that issues them. Without the number there is no button. Neither is a secret.
         buildConfigField("String", "GOOGLE_ISSUER", "\"${property("googleWalletIssuer")}\""); buildConfigField("String", "GOOGLE_MAIL", "\"${property("googleWalletAccount")}\"")
+        // The Firebase project that carries the "look at the site" pushes. All of it lies open in every APK; the key that may send them is only on the server.
+        buildConfigField("String", "PUSH_APP", "\"${property("firebaseApp")}\""); buildConfigField("String", "PUSH_PROJECT", "\"${property("firebaseProject")}\""); buildConfigField("String", "PUSH_KEY", "\"${property("firebaseClient")}\"")
         // Public identifier from dashboard.walletconnect.com, not a secret.
         buildConfigField("String", "WC_PROJECT_ID", "\"${property("walletConnectProjectId")}\"")
     }
@@ -107,6 +109,7 @@ dependencies {
     implementation("androidx.webkit:webkit:1.18.0")
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
     "siteImplementation"("com.google.android.gms:play-services-pay:16.5.0"); "playImplementation"("com.google.android.gms:play-services-pay:16.5.0")
+    "siteImplementation"("com.google.firebase:firebase-messaging:26.0.3"); "playImplementation"("com.google.firebase:firebase-messaging:26.0.3")
     implementation("com.materialkolor:material-kolor:5.0.1")
     implementation("com.google.zxing:core:3.5.3")
     implementation("com.squareup.okhttp3:okhttp:5.5.1")

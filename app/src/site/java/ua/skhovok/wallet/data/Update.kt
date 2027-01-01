@@ -18,6 +18,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import okhttp3.Request
+import ua.skhovok.wallet.App
 import ua.skhovok.wallet.BuildConfig
 import ua.skhovok.wallet.ui.tr
 import java.io.File
@@ -84,6 +85,7 @@ object Updater {
 class UpdateReceiver : BroadcastReceiver() {
     override fun onReceive(ctx: Context, i: Intent) {
         if (i.action == Intent.ACTION_MY_PACKAGE_REPLACED) {
+            App.repo(ctx) // Brings the language that the person has chosen.
             File(ctx.cacheDir, "update").deleteRecursively(); File(ctx.filesDir, Updater.PLAIN).delete()
             Notices.show(ctx, Notices.UPDATE_ID, Notices.NEWS, tr("Сховок оновлено", "Skhovok is updated"), tr("Тепер у тебе версія {0}. Торкнись, щоб відкрити.", "You now have version {0}. Tap to open.", BuildConfig.VERSION_NAME)); return
         }

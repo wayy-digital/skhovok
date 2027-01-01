@@ -1275,3 +1275,20 @@ Hồ sơ của bạn
 chính sách quyền riêng tư
 ## 1250
 điều khoản sử dụng
+Theo dõi liên tục
+Skhovok đang theo dõi
+Sẽ báo ngay khi có tiền đến
+Ngay lập tức
+Điện thoại luôn theo dõi tiền của bạn
+Điện thoại cho Skhovok ngủ nên thông báo có thể đến muộn. Hãy cho phép ứng dụng chạy nền.
+Khi màn hình bật, Skhovok hỏi các mạng mỗi 10–15 giây, còn khi điện thoại ngủ thì mỗi nửa phút hoặc một phút. Pin hết nhanh hơn một chút. Có thể ẩn dòng im lặng “Skhovok đang theo dõi”: nhấn giữ dòng đó trong bảng thông báo.
+Báo cho bạn về tiền ngay lập tức?
+Hiện Skhovok kiểm tra ví 15 phút một lần. Điện thoại có thể theo dõi liên tục; khi đó thông báo thường đến trong vài giây, hoặc khoảng một phút khi điện thoại ngủ.
+Không có thêm ai biết địa chỉ của bạn
+Chính điện thoại hỏi các mạng, như bây giờ
+Sẽ có một dòng im lặng trong bảng thông báo
+“Skhovok đang theo dõi”. Android yêu cầu như vậy
+Pin sẽ hết nhanh hơn một chút
+Có thể tắt bất cứ lúc nào trong cài đặt
+Có, theo dõi
+Không, cảm ơn

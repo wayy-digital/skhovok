@@ -1249,3 +1249,20 @@ Il tuo nome
 Il tuo profilo
 informativa sulla privacy
 termini di utilizzo
+Controllo costante
+Skhovok sta controllando
+Ti avvisa appena arrivano soldi
+Subito
+Il telefono controlla i tuoi soldi di continuo
+Il telefono mette Skhovok a dormire, quindi gli avvisi possono tardare. Lascialo lavorare in background.
+A schermo acceso Skhovok interroga le reti ogni 10–15 secondi e, quando il telefono dorme, ogni mezzo minuto o minuto. La batteria si scarica un po' più in fretta. La riga silenziosa «Skhovok sta controllando» si può nascondere: tienila premuta nel pannello delle notifiche.
+Avvisarti subito dei soldi?
+Ora Skhovok controlla i portafogli ogni 15 minuti. Il telefono può controllare di continuo; allora l'avviso di solito arriva in pochi secondi o, se il telefono dorme, in circa un minuto.
+Nessuno di nuovo conoscerà i tuoi indirizzi
+È il telefono stesso a interrogare le reti, come adesso
+Nel pannello ci sarà una riga silenziosa
+«Skhovok sta controllando». Lo richiede Android
+La batteria si scaricherà un po' più in fretta
+Si può spegnere quando vuoi nelle impostazioni
+Sì, controlla
+No, grazie

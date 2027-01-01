@@ -1249,3 +1249,20 @@ Ton nom
 Ton profil
 politique de confidentialité
 conditions d’utilisation
+Veille permanente
+Skhovok veille
+Il te préviendra dès que de l'argent arrive
+Tout de suite
+Le téléphone surveille ton argent en permanence
+Le téléphone met Skhovok en veille, les alertes peuvent donc tarder. Laisse-le travailler en arrière-plan.
+Écran allumé, Skhovok interroge les réseaux toutes les 10 à 15 secondes, et quand le téléphone dort, toutes les demi-minutes ou minutes. La batterie se vide un peu plus vite. La ligne discrète « Skhovok veille » peut être masquée : appuie longuement dessus dans le volet des notifications.
+Te prévenir tout de suite pour l'argent ?
+Skhovok vérifie tes portefeuilles toutes les 15 minutes. Le téléphone peut veiller en permanence ; l'alerte arrive alors en général en quelques secondes, ou en une minute environ quand le téléphone dort.
+Personne de nouveau n'apprend tes adresses
+Le téléphone interroge lui-même les réseaux, comme maintenant
+Il y aura une ligne discrète dans le volet
+« Skhovok veille ». Android l'exige
+La batterie se videra un peu plus vite
+Tu peux l'éteindre à tout moment dans les réglages
+Oui, veiller
+Non, merci

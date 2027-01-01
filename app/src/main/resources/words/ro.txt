@@ -1249,3 +1249,20 @@ Numele tău
 Profilul tău
 politica de confidențialitate
 termenii de utilizare
+Supraveghere permanentă
+Skhovok stă de veghe
+Te anunță imediat ce vin bani
+Imediat
+Telefonul îți urmărește banii tot timpul
+Telefonul adoarme Skhovok, așa că notificările pot întârzia. Lasă-l să lucreze în fundal.
+Cu ecranul aprins, Skhovok întreabă rețelele la fiecare 10–15 secunde, iar când telefonul doarme, la jumătate de minut sau un minut. Bateria scade puțin mai repede. Rândul discret „Skhovok stă de veghe” poate fi ascuns: ține apăsat pe el în panoul de notificări.
+Să te anunțe imediat despre bani?
+Acum Skhovok verifică portofelele la 15 minute. Telefonul poate urmări tot timpul; atunci notificarea vine de obicei în câteva secunde, iar când telefonul doarme, în aproximativ un minut.
+Nimeni nou nu îți află adresele
+Telefonul însuși întreabă rețelele, ca și acum
+În panou va fi un rând discret
+„Skhovok stă de veghe”. Android cere asta
+Bateria va scădea puțin mai repede
+Se poate opri oricând din setări
+Da, urmărește
+Nu, mulțumesc

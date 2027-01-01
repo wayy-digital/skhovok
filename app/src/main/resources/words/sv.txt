@@ -1249,3 +1249,20 @@ Ditt namn
 Din profil
 integritetspolicyn
 användarvillkoren
+Ständig bevakning
+Skhovok håller vakt
+Säger till så fort det kommer pengar
+Direkt
+Telefonen håller koll på dina pengar hela tiden
+Telefonen söver Skhovok, så aviseringar kan bli sena. Låt den arbeta i bakgrunden.
+Med skärmen på frågar Skhovok nätverken var 10–15:e sekund, och när telefonen sover varje halv eller hel minut. Batteriet tar slut lite snabbare. Den tysta raden ”Skhovok håller vakt” går att dölja: håll in den i aviseringspanelen.
+Säga till om pengar direkt?
+Nu kollar Skhovok dina plånböcker var 15:e minut. Telefonen kan hålla koll hela tiden; då kommer aviseringen oftast inom några sekunder, eller inom ungefär en minut när telefonen sover.
+Ingen ny får veta dina adresser
+Telefonen frågar nätverken själv, precis som nu
+Det blir en tyst rad i panelen
+”Skhovok håller vakt”. Android kräver det
+Batteriet tar slut lite snabbare
+Går att stänga av när som helst i inställningarna
+Ja, håll koll
+Nej tack

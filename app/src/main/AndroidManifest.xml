@@ -4,6 +4,12 @@
     <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- The constant watch over the money, which the person switches on himself. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <!-- Lets the wallet keep other apps' windows from being drawn over it. -->
     <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS"/>
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
@@ -38,6 +44,8 @@
         <receiver android:name=".widget.CardReceiver" android:exported="true" android:label="@string/w_card"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_card"/></receiver>
         <receiver android:name=".widget.GoalReceiver" android:exported="true" android:label="@string/w_goal"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_goal"/></receiver>
         <receiver android:name=".widget.PricesReceiver" android:exported="true" android:label="@string/w_prices"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_prices"/></receiver>
+        <service android:name=".data.LiveService" android:exported="false" android:foregroundServiceType="specialUse"><property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Watches the balances of the user's own crypto wallets on public networks and tells at once when money arrives. Switched on by the user; no server takes part, so a push message cannot replace it."/></service>
+        <receiver android:name=".data.LiveReceiver" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter></receiver>
         <!-- Usage reports of the system part that shows sites. -->
         <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true"/>
         <!-- Lends the picture of the visiting card or a receipt, and nothing else, to the app chosen for sharing. -->

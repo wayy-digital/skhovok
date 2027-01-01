@@ -90,7 +90,7 @@ data class Settings(
     val autoLockSeconds: Int = 60, val biometrics: Boolean = false, val confirmEverySend: Boolean = true, val hideBalances: Boolean = false,
     val hideSpam: Boolean = true, val hideSmall: Boolean = false, val haptics: Boolean = true,
     val testnets: Boolean = false, val disabledNets: Set<Net> = emptySet(), val customRpc: Map<Net, String> = emptyMap(), val blockScreenshots: Boolean = false,
-    /** Notices: money in and out, goals, and word from the app itself. */ val tellMoney: Boolean = true, val tellGoals: Boolean = true, val tellNews: Boolean = true, val autoUpdate: Boolean = true, /** Whether this phone may be counted. */ val count: Boolean = !ua.skhovok.wallet.BuildConfig.ASKS, /** Whether it may say where the app has fallen. */ val tellCrash: Boolean = !ua.skhovok.wallet.BuildConfig.ASKS,
+    /** Notices: money in and out, goals, and word from the app itself. */ val tellMoney: Boolean = true, val tellGoals: Boolean = true, val tellNews: Boolean = true, /** The watch never stops, so that money is told about at once. */ val live: Boolean = false, val autoUpdate: Boolean = true, /** Whether this phone may be counted. */ val count: Boolean = !ua.skhovok.wallet.BuildConfig.ASKS, /** Whether it may say where the app has fallen. */ val tellCrash: Boolean = !ua.skhovok.wallet.BuildConfig.ASKS,
     /** The home screen is seen without a PIN, so its widgets can keep the sums to themselves. */ val hideOnTiles: Boolean = false,
     /** The page of assets has been opened with a swipe, so the hint about it is not needed. */ val swiped: Boolean = false,
 )
@@ -140,7 +140,7 @@ data class AppState(
     val contacts: List<Contact> = emptyList(), val alerts: List<PriceAlert> = emptyList(), val favorites: Set<String> = emptySet(),
     val data: Map<String, WalletData> = emptyMap(), val prices: Map<String, Price> = emptyMap(), val fx: Map<String, Double> = mapOf("USD" to 1.0),
     val stashTipSeen: Boolean = false, val cards: Map<String, CardLook> = emptyMap(), val goals: List<Goal> = emptyList(),
-    /** Goals already announced; null until they are looked at for the first time. */ val reached: Set<String>? = null, val link: Link = Link(), val asked: Boolean = false,
+    /** Goals already announced; null until they are looked at for the first time. */ val reached: Set<String>? = null, val link: Link = Link(), val asked: Boolean = false, /** The person has been asked once whether to watch all the time. */ val liveAsked: Boolean = false,
     /** A little of another coin on its way to become the coin for fees. */ val feeJob: FeeJob? = null,
     /** Trips to Mercuryo, the latest last. */ val orders: List<Order> = emptyList(),
     /** Sums put away until their time. */ val safes: List<Safe> = emptyList(),

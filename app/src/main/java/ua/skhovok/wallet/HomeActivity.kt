@@ -24,15 +24,18 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.suspendCancellableCoroutine
 import ua.skhovok.wallet.core.PaymentLink
 import ua.skhovok.wallet.data.CardCode
 import ua.skhovok.wallet.data.Code
 import ua.skhovok.wallet.data.Herald
+import ua.skhovok.wallet.data.Live
 import ua.skhovok.wallet.data.Notices
 import ua.skhovok.wallet.data.Owner
 import ua.skhovok.wallet.data.People
+import ua.skhovok.wallet.data.Push
 import ua.skhovok.wallet.data.SettleWorker
 import ua.skhovok.wallet.data.WalletConnect
 import ua.skhovok.wallet.data.WatchWorker
@@ -74,6 +77,9 @@ class HomeActivity : FragmentActivity(), Biometrics {
         }
         Browser.onOwn = { take(it) }
         WatchWorker.schedule(applicationContext)
+        lifecycleScope.launch { repeatOnLifecycle(Lifecycle.State.STARTED) { repo.store.state.map { Owner.doors(it) }.distinctUntilChanged().collectLatest { delay(2_000); Push.sync(applicationContext, it) } } }
+        // The watch starts and stops with the switch, with the first wallet and with the last one.
+        lifecycleScope.launch { repeatOnLifecycle(Lifecycle.State.STARTED) { repo.store.state.collectLatest { s -> if (Live.running != Live.wanted(applicationContext, s)) { delay(300); Live.sync(applicationContext) } } } }
         lifecycleScope.launch { repeatOnLifecycle(Lifecycle.State.RESUMED) { while (true) {
             try { repo.feed.pull(); Herald.word(applicationContext, repo); Herald.poll(applicationContext, repo); if (!BuildConfig.DEBUG) Owner.hello(repo); Herald.falls(applicationContext, repo); Herald.letters(applicationContext, repo); People.tick(repo, filesDir) } catch (e: CancellationException) { throw e } catch (e: Exception) { if (BuildConfig.DEBUG) android.util.Log.w("Skhovok", "version", e) }
             delay(600_000)

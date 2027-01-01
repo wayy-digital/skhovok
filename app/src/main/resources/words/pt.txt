@@ -1249,3 +1249,20 @@ O teu nome
 O teu perfil
 política de privacidade
 termos de utilização
+Vigia constante
+O Skhovok está de vigia
+Avisa assim que chegar dinheiro
+Na hora
+O telefone vigia o teu dinheiro o tempo todo
+O telefone adormece o Skhovok, por isso os avisos podem atrasar. Deixa-o trabalhar em segundo plano.
+Com o ecrã ligado, o Skhovok consulta as redes a cada 10–15 segundos e, quando o telefone dorme, a cada meio minuto ou minuto. A bateria gasta-se um pouco mais depressa. A linha discreta «O Skhovok está de vigia» pode ser escondida: mantém-na premida no painel de notificações.
+Avisar-te do dinheiro na hora?
+Agora o Skhovok verifica as carteiras a cada 15 minutos. O telefone pode vigiar o tempo todo; assim o aviso costuma chegar em segundos ou, com o telefone a dormir, em cerca de um minuto.
+Ninguém novo fica a saber os teus endereços
+É o próprio telefone que consulta as redes, como agora
+Haverá uma linha discreta no painel
+«O Skhovok está de vigia». O Android exige-o
+A bateria vai gastar-se um pouco mais depressa
+Podes desligar quando quiseres nas definições
+Sim, vigiar
+Não, obrigado

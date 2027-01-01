@@ -1249,3 +1249,20 @@ Tu nombre
 Tu perfil
 política de privacidad
 términos de uso
+Vigilancia constante
+Skhovok está vigilando
+Te avisará en cuanto llegue dinero
+Al instante
+El teléfono vigila tu dinero todo el tiempo
+El teléfono duerme a Skhovok y los avisos pueden llegar tarde. Déjalo trabajar en segundo plano.
+Con la pantalla encendida, Skhovok consulta las redes cada 10–15 segundos y, cuando el teléfono duerme, cada medio minuto o minuto. La batería se gasta un poco más rápido. La línea silenciosa «Skhovok está vigilando» se puede ocultar: mantenla pulsada en el panel de notificaciones.
+¿Avisarte del dinero al instante?
+Ahora Skhovok revisa tus billeteras cada 15 minutos. El teléfono puede vigilar todo el tiempo; entonces el aviso suele llegar en segundos o, si el teléfono duerme, en un minuto más o menos.
+Nadie nuevo conocerá tus direcciones
+El propio teléfono consulta las redes, igual que ahora
+Habrá una línea silenciosa en el panel
+«Skhovok está vigilando». Android lo exige
+La batería se gastará un poco más rápido
+Se puede apagar en los ajustes cuando quieras
+Sí, vigilar
+No, gracias

@@ -1249,3 +1249,20 @@ Tvoje jméno
 Tvůj profil
 zásady ochrany soukromí
 podmínky použití
+Stálé hlídání
+Skhovok hlídá
+Řekne ti, jakmile přijdou peníze
+Hned
+Telefon hlídá tvoje peníze pořád
+Telefon Skhovok uspává, oznámení proto můžou chodit pozdě. Povol mu běžet na pozadí.
+Při zapnuté obrazovce se Skhovok ptá sítí každých 10–15 sekund, a když telefon spí, jednou za půl minuty až minutu. Baterie se vybíjí o něco rychleji. Tichý řádek „Skhovok hlídá“ jde skrýt: podrž ho v oznamovací liště.
+Říkat ti o penězích hned?
+Skhovok teď kontroluje peněženky každých 15 minut. Telefon může hlídat pořád; oznámení pak obvykle přijde během pár sekund, a když telefon spí, zhruba do minuty.
+Tvoje adresy se nedozví nikdo nový
+Sítí se ptá sám telefon, stejně jako teď
+V liště bude tichý řádek
+„Skhovok hlídá“. Vyžaduje to Android
+Baterie se bude vybíjet o něco rychleji
+Vypnout to jde kdykoli v nastavení
+Ano, hlídat
+Ne, díky

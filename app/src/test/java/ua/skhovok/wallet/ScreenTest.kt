@@ -638,6 +638,12 @@ class ScreenTest {
     @Test fun updateSheet() = news("76-update-sheet", null, 4000, { office(r = rel, offered = 0) }) { Assert.assertTrue(has("Пізніше")) }
     @Test fun aboutNew() = news("77-about", AboutPage, 2500, { office(r = rel) })
     @Test fun notices() = news("78-notices", NoticesPage, 2500, {})
+    private fun ring() = org.robolectric.Shadows.shadowOf(rule.activity.application).grantPermissions(android.Manifest.permission.POST_NOTIFICATIONS)
+    @Test fun noticesLive() = news("78-live", NoticesPage, 2500, { ring() }, { it.copy(theme = ThemeMode.DARK, live = true) }) { Assert.assertTrue(has("Одразу") && has("присипляє")) }
+    @Test fun liveAsk() = news("78-ask", null, 5000, { ring(); repo.store.update { it.copy(asked = true) } }) { Assert.assertTrue(has("Казати про гроші одразу?")); shot("78-ask-open")
+        rule.onNodeWithText("Не треба").performClick(); run(1500); Assert.assertTrue(repo.store.now.liveAsked && !repo.store.now.settings.live); Assert.assertFalse("asked only once", has("Казати про гроші одразу?")) }
+    @Test fun liveYes() = news("78-yes", null, 5000, { ring(); repo.store.update { it.copy(asked = true) } }) { rule.onNodeWithText("Так, стежити").performClick(); run(1500); Assert.assertTrue(repo.store.now.liveAsked && repo.store.now.settings.live) }
+    @Test @Config(qualifiers = "w360dp-h640dp-xhdpi") fun liveAskTight() = news("78-s-ask", null, 5000, { ring(); repo.store.update { it.copy(asked = true) } }, { it.copy(theme = ThemeMode.DARK, tongue = Lang.DE) })
     @Test fun txDone() = news("80-tx", TxPage("TRON:c76356c959abebf27e128766349ce62849d8396e7f8b5e296c4d797f155b6be3:${AppState.USDT_TRON}:RECEIVE"), 2500, {}) { Assert.assertTrue(has("Квитанція")); Assert.assertFalse(has("оглядач")) }
     @Test fun receiptIn() = news("81-receipt", ReceiptPage("TRON:c76356c959abebf27e128766349ce62849d8396e7f8b5e296c4d797f155b6be3:${AppState.USDT_TRON}:RECEIVE"), 9000, {})
     @Test @Config(qualifiers = "w360dp-h640dp-xhdpi") fun s9() = tight("48-s-receipt", ReceiptPage("TRON:c76356c959abebf27e128766349ce62849d8396e7f8b5e296c4d797f155b6be3:${AppState.USDT_TRON}:RECEIVE"), 7000) { office(r = rel) }

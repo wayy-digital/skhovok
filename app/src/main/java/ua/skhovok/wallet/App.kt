@@ -18,7 +18,7 @@ import java.io.File
 class App : Application(), SingletonImageLoader.Factory {
     val repo: Repo by lazy { build(this, KeystoreKeys()).also { Herald.attach(this, it); ua.skhovok.wallet.widget.Tiles.follow(this, it) } }
 
-    override fun onCreate() { super.onCreate(); Crash.watch(this) }
+    override fun onCreate() { super.onCreate(); Crash.watch(this); Push.ready(this) }
     override fun onConfigurationChanged(c: android.content.res.Configuration) { super.onConfigurationChanged(c); appLang = repo.store.now.settings.tongue.real() }
 
     override fun newImageLoader(context: PlatformContext) = ImageLoader.Builder(context)

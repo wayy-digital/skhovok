@@ -40,7 +40,7 @@ Download the APK from the [website](https://skhovok-app.vercel.app). Android 8.0
 https://raw.githubusercontent.com/wayy-digital/skhovok/fdroid/repo?fingerprint=9C7995D1D678A83A6E5BEA3B2DF76974670F071500EE7275B57BF5970AF75861
 ```
 
-The APK from the website and from this address includes Google’s closed library `play-services-pay`, which adds the card to Google Wallet. The `fdroid` flavour is built without it.
+The APK from the website and from this address includes two closed Google libraries: `play-services-pay` adds the card to Google Wallet, and `firebase-messaging` wakes the phone when there is news from the developer (only a signal passes through Google, never words, names or addresses). The `fdroid` flavour is built without them.
 
 ## Fees
 

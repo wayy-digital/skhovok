@@ -38,12 +38,14 @@ class WatchWorker(ctx: Context, p: WorkerParameters) : CoroutineWorker(ctx, p) {
 
     override suspend fun doWork(): Result {
         val ctx = applicationContext; val repo = App.repo(ctx); val s = repo.store.now
+        // Android may have stopped the constant watch.
+        part { Live.sync(ctx) }
         part { repo.feed.pull(); Herald.word(ctx, repo); Herald.poll(ctx, repo) }
         part { Herald.reward(ctx, repo) }
         part { Herald.own(ctx, repo) }
         part { Herald.letters(ctx, repo) }
         part { Herald.falls(ctx, repo) }
-        if (s.alerts.isNotEmpty()) part { alerts(ctx, repo, s) }
+        part { Herald.alerts(ctx, repo) }
         part { Herald.safes(ctx, repo) }
         if (s.wallets.isNotEmpty()) {
             part { repo.checkOpen() }
@@ -60,17 +62,9 @@ class WatchWorker(ctx: Context, p: WorkerParameters) : CoroutineWorker(ctx, p) {
         return Result.success()
     }
 
-    private suspend fun alerts(ctx: Context, repo: Repo, s: AppState) {
-        val prices = repo.market.prices(s.alerts.map { "coingecko:${it.cgId}" }); val fx = runCatching { repo.market.rates() }.getOrDefault(s.fx)
-        val hit = s.alerts.filter { a -> prices["coingecko:${a.cgId}"]?.let { p -> val v = p.usd * (fx[a.currency] ?: return@let false); if (a.above) v >= a.price else v <= a.price } == true }
-        hit.forEach { a ->
-            Notices.show(ctx, a.id.hashCode(), Notices.PRICES, tr("{0}: ціль досягнуто", "{0}: target reached", a.symbol),
-                if (a.above) tr("Ціна вже вища за {0}", "The price is above {0}", Fmt.money(a.price, a.currency)) else tr("Ціна вже нижча за {0}", "The price is below {0}", Fmt.money(a.price, a.currency)))
-        }
-        if (hit.isNotEmpty()) repo.store.update { st -> st.copy(alerts = st.alerts - hit.toSet()) }
-    }
-
     companion object {
+        /** One check out of turn: now, or when a planned word from the author is due. */
+        fun once(ctx: Context, after: Long = 0) = WorkManager.getInstance(ctx).enqueueUniqueWork(if (after > 0) "due" else "now", ExistingWorkPolicy.REPLACE, OneTimeWorkRequestBuilder<WatchWorker>().setInitialDelay(after, TimeUnit.MILLISECONDS).setConstraints(Constraints(requiredNetworkType = NetworkType.CONNECTED)).build())
         fun schedule(ctx: Context) = WorkManager.getInstance(ctx).enqueueUniquePeriodicWork("watch", ExistingPeriodicWorkPolicy.KEEP,
             PeriodicWorkRequestBuilder<WatchWorker>(15, TimeUnit.MINUTES).setConstraints(Constraints(requiredNetworkType = NetworkType.CONNECTED)).build())
     }
@@ -113,21 +107,41 @@ object Herald {
     fun poll(ctx: Context, repo: Repo) { val s = repo.store.now; val p = s.voice.poll ?: return; if (s.voice.vote.id == p.id && s.voice.vote.told) return
         if (p.push && s.settings.tellNews && p.live(Clock.now()) && s.wallets.isNotEmpty() && !visible()) Notices.show(ctx, 81, Notices.NEWS, tr("Розробник питає", "A question from the developer"), p.said().q, "go:notices")
         repo.store.update { it.copy(voice = it.voice.copy(vote = if (it.voice.vote.id == p.id) it.voice.vote.copy(told = true) else Vote(p.id, told = true))) } }
+    /**
+     * The site has something new: a word to everybody, or an answer to this very person. The knock that came through Google is empty;
+     * what there is to say the app asks the site for itself. Phones do not all ask in the same second, and a copy near the user may lag for a moment.
+     */
+    suspend fun knock(ctx: Context, repo: Repo, mine: Boolean) { if (mine) { letters(ctx, repo, true); reward(ctx, repo, true); own(ctx, repo, true); if (repo.store.now.me.google) People.look(repo, ctx.filesDir); repo.store.save(); return }
+        fun seen() = repo.store.now.let { Triple(it.voice.notice?.id, it.voice.poll?.id, it.link.release?.code) }
+        val was = seen(); delay(kotlin.random.Random.nextLong(3_000)); for (i in 0..2) { repo.feed.pull(); if (seen() != was) break; delay(4_000) }
+        word(ctx, repo); poll(ctx, repo); repo.store.save(); if (repo.store.now.link.newer() != null) WatchWorker.once(ctx) }
+
     /** Looks for an answer to a letter a few times a day, for two weeks. */
-    suspend fun letters(ctx: Context, repo: Repo) { val now = System.currentTimeMillis(); val v = repo.store.now.voice; if (now - v.lettersAsked < 4 * 3600_000L || v.letters.none { it.reply.isEmpty() && now - it.at < 14 * 86_400_000L }) return
+    suspend fun letters(ctx: Context, repo: Repo, atOnce: Boolean = false) { val now = System.currentTimeMillis(); val v = repo.store.now.voice; if (!atOnce && now - v.lettersAsked < 4 * 3600_000L || v.letters.none { it.reply.isEmpty() && now - it.at < 14 * 86_400_000L }) return
         Owner.write(repo); val l = repo.store.now.voice.letters.filter { it.reply.isNotEmpty() && it.done > v.heard }; if (l.isEmpty()) return; repo.store.update { it.copy(voice = it.voice.copy(heard = l.maxOf { x -> x.done })) }
         Notices.show(ctx, 82, Notices.NEWS, tr("Розробник відповів", "The developer has answered"), l.first().reply) }
     suspend fun falls(ctx: Context, repo: Repo) { if (BuildConfig.DEBUG) return; if (repo.store.now.settings.tellCrash) Owner.falls(repo, Crash.untold(ctx)); Crash.told(ctx) }
 
     /** What has become of pictures that were sent to be looked at, and of those on sale. */
-    suspend fun own(ctx: Context, repo: Repo) { val st = repo.store.now.studio; val now = System.currentTimeMillis(); val pause = if (st.list.any { it.state == "new" }) 3600_000L else 6 * 3600_000L; if (st.list.none { it.state == "new" || it.state == "live" } || now - st.asked < pause) return
+    suspend fun own(ctx: Context, repo: Repo, atOnce: Boolean = false) { val st = repo.store.now.studio; val now = System.currentTimeMillis(); val pause = if (st.list.any { it.state == "new" }) 3600_000L else 6 * 3600_000L; if (st.list.none { it.state == "new" || it.state == "live" } || !atOnce && now - st.asked < pause) return
         Atelier.refresh(repo); val l = repo.store.now.studio.list.filter { it.state != it.told && it.state in setOf("ok", "no", "sold") }; repo.store.update { s -> s.copy(studio = s.studio.copy(list = s.studio.list.map { it.copy(told = it.state) })) }
         l.forEach { x -> Notices.show(ctx, x.id.hashCode(), Notices.NEWS, when (x.state) { "ok" -> tr("Картинку схвалено", "Your picture is accepted"); "sold" -> tr("Твою картинку купили", "Your picture has been bought"); else -> tr("Картинку не прийнято", "Your picture was not accepted") }, when (x.state) { "ok" -> tr("«{0}» можна виставляти на продаж.", "“{0}” can be put on sale.", x.name); "sold" -> "«${x.name}» · " + Fmt.money(x.cents / 100.0, "USD"); else -> x.reply.ifBlank { x.name } }) } }
 
     /** Looks for an answer to a request for a reward a few times a day. */
-    suspend fun reward(ctx: Context, repo: Repo) { val r = repo.store.now.voice.reward; if (r.state != "new" && r.state != "ok" || System.currentTimeMillis() - r.asked < 4 * 3600_000L) return
+    suspend fun reward(ctx: Context, repo: Repo, atOnce: Boolean = false) { val r = repo.store.now.voice.reward; if (r.state != "new" && r.state != "ok" || !atOnce && System.currentTimeMillis() - r.asked < 4 * 3600_000L) return
         val x = Owner.reward(repo); if (x.told || x.state == "new") return; repo.store.update { it.copy(voice = it.voice.copy(reward = it.voice.reward.copy(told = true))) }
         Notices.show(ctx, 80, Notices.NEWS, when (x.state) { "ok" -> tr("Винагороду схвалено", "Your reward is approved"); "paid" -> tr("Винагороду надіслано", "Your reward is sent"); else -> tr("Є відповідь на твою заявку", "Your request has an answer") }, if (x.sum > 0) Fmt.amount(java.math.BigDecimal(x.sum.toString())) + " USDC" else x.reply.ifBlank { tr("Торкнись, щоб відкрити Сховок", "Tap to open Skhovok") }) }
+
+    /** Coins whose price has got to where the person wanted to know. Two checks may come together; only the first tells. */
+    suspend fun alerts(ctx: Context, repo: Repo) { val s = repo.store.now; if (s.alerts.isEmpty()) return
+        val prices = repo.market.prices(s.alerts.map { "coingecko:${it.cgId}" }); val fx = runCatching { repo.market.rates() }.getOrDefault(s.fx)
+        val hit = s.alerts.filter { a -> prices["coingecko:${a.cgId}"]?.let { p -> val v = p.usd * (fx[a.currency] ?: return@let false); if (a.above) v >= a.price else v <= a.price } == true }
+        val told = synchronized(this) { val l = hit.filter { it in repo.store.now.alerts }; if (l.isNotEmpty()) repo.store.update { st -> st.copy(alerts = st.alerts - l.toSet()) }; l }
+        told.forEach { a ->
+            Notices.show(ctx, a.id.hashCode(), Notices.PRICES, tr("{0}: ціль досягнуто", "{0}: target reached", a.symbol),
+                if (a.above) tr("Ціна вже вища за {0}", "The price is above {0}", Fmt.money(a.price, a.currency)) else tr("Ціна вже нижча за {0}", "The price is below {0}", Fmt.money(a.price, a.currency)))
+        }
+    }
 
     fun safes(ctx: Context, repo: Repo) { if (!Clock.sure) return
         var news = emptyList<Safe>(); repo.store.update { s -> val (n, l) = s.opened(); news = l; n }

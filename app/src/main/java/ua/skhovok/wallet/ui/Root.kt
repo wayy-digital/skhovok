@@ -70,7 +70,7 @@ fun Root(repo: Repo, bio: Biometrics, link: PaymentLink?, onLink: () -> Unit, se
                         if (l) LockScreen(bio) else Crossfade(if (People.due(s)) 0 else if (greet) 1 else 2, animationSpec = tween(260), label = "greet") { g -> when (g) { 0 -> JoinScreen(); 1 -> PermitScreen { greet = false }; else -> Pages(nav, bio) } }
                     }
                     BrowserHost(locked)
-                    if (!locked && s.wallets.isNotEmpty() && !People.due(s)) { ConnectHost(); if (top == Main) UpdateSheet() }
+                    if (!locked && s.wallets.isNotEmpty() && !People.due(s)) { ConnectHost(); if (top == Main) { UpdateSheet(); if (link == null && card == null && connect == null && page == null && s.link.newer().let { it == null || it.code == s.link.offered }) LiveSheet() } }
                     // A window of its own: sheets are windows too, and the PIN pad has to be above them.
                     if (!locked) auth.request?.let { r -> Dialog({ auth.finish(false) }, DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false, dismissOnClickOutside = false, securePolicy = androidx.compose.ui.window.SecureFlagPolicy.SecureOn)) { AuthScreen(r.reason, bio, { auth.finish(true) }) { auth.finish(false) } } }
                     SnackbarHost(snack, Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 96.dp)) { Snackbar(it, shape = MaterialTheme.shapes.large, containerColor = MaterialTheme.colorScheme.inverseSurface) }

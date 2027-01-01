@@ -1249,3 +1249,20 @@ Twoje imię
 Twój profil
 politykę prywatności
 warunki użytkowania
+Stały nadzór
+Skhovok czuwa
+Powie, gdy tylko przyjdą pieniądze
+Od razu
+Telefon cały czas pilnuje twoich pieniędzy
+Telefon usypia Skhovok, więc powiadomienia mogą się spóźniać. Pozwól mu działać w tle.
+Przy włączonym ekranie Skhovok pyta sieci co 10–15 sekund, a gdy telefon śpi, co pół minuty lub minutę. Bateria rozładowuje się trochę szybciej. Cichy wiersz „Skhovok czuwa” można ukryć: przytrzymaj go na pasku powiadomień.
+Mówić o pieniądzach od razu?
+Teraz Skhovok sprawdza portfele co 15 minut. Telefon może czuwać cały czas; wtedy powiadomienie zwykle przychodzi w kilka sekund, a gdy telefon śpi, w około minutę.
+Nikt nowy nie pozna twoich adresów
+Sieci pyta sam telefon, tak jak teraz
+Na pasku będzie cichy wiersz
+„Skhovok czuwa”. Wymaga tego Android
+Bateria będzie się rozładowywać trochę szybciej
+W każdej chwili można to wyłączyć w ustawieniach
+Tak, czuwaj
+Nie, dziękuję

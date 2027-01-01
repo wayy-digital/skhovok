@@ -1275,3 +1275,20 @@ Dein Profil
 Datenschutzerklärung
 ## 1250
 Nutzungsbedingungen
+Ständige Wache
+Skhovok passt auf
+Meldet sich, sobald Geld kommt
+Sofort
+Das Handy behält dein Geld ständig im Blick
+Das Handy versetzt Skhovok in den Schlaf, darum können Nachrichten spät kommen. Lass es im Hintergrund laufen.
+Bei eingeschaltetem Display fragt Skhovok die Netzwerke alle 10–15 Sekunden ab, im Schlaf des Handys alle halbe bis ganze Minute. Der Akku leert sich etwas schneller. Die stille Zeile „Skhovok passt auf“ lässt sich ausblenden: Halte sie in der Benachrichtigungsleiste gedrückt.
+Sofort über Geld Bescheid geben?
+Skhovok prüft deine Wallets jetzt alle 15 Minuten. Das Handy kann ständig aufpassen; dann kommt eine Nachricht meist in Sekunden, im Schlaf des Handys in etwa einer Minute.
+Niemand Neues erfährt deine Adressen
+Das Handy fragt die Netzwerke selbst, so wie jetzt
+In der Leiste steht dann eine stille Zeile
+„Skhovok passt auf“. Android verlangt das
+Der Akku leert sich etwas schneller
+Lässt sich jederzeit in den Einstellungen ausschalten
+Ja, aufpassen
+Nein, danke
