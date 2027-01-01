@@ -1208,3 +1208,44 @@ Da questo l’exchange capisce di chi sono i soldi. Se te ne ha dato uno, aggiun
 Commento
 Se un exchange chiede un memo o un commento, lascia vuoto: a questo indirizzo non serve.
 Questa rete non ha token
+In Skhovok l'account è facoltativo. Lo sviluppatore vede solo i totali: quanti telefoni, quali versioni, lingue e paesi. Quando l'app si blocca, viene inviato solo il punto nel codice. I nodi e i servizi qui sotto vedono il tuo indirizzo e IP quando l'app chiede il saldo.
+Cambia la foto
+Scegli come accedere. In ogni caso le chiavi restano solo su questo telefono.
+Elimina il profilo
+Eliminare il profilo?
+Basta modifiche per oggi. Prova domani.
+Accetto i {0} e l'{1}
+Al posto della foto c'è la prima lettera del nome. Potrai mettere una tua foto dopo l'accesso con Google.
+Non ha funzionato. Controlla internet e riprova.
+Le chiavi nascono e restano solo su questo telefono.
+Ora il portafoglio
+Solo su questo telefono
+Foto
+Profilo
+Togli la foto
+Metti solo ciò che hai il diritto di usare
+Metti una foto
+Mostra la foto
+Accedi di nuovo e la foto tornerà.
+Accedi con Google
+Esci
+Esci da Google
+Uscire da Google?
+Accesso con Google attivo
+Accesso non riuscito o scaduto. Riprova.
+Termini di utilizzo
+Lo sviluppatore ti ha vietato di mettere foto.
+Il nome e la foto non si potranno recuperare.
+Il nome e la foto saranno cancellati dal server per sempre
+Il nome resta su questo telefono, la foto viene tolta
+La foto è in verifica. Per ora la vedi solo tu.
+La foto non è stata accettata.
+Il profilo è eliminato
+Il portafoglio e i soldi restano su questo telefono.
+Questo nome non va bene. Scegline un altro.
+Prima spunta la casella
+Finché è vuoto, la carta mostra il nome del profilo: {0}
+Il tuo nome
+Il tuo profilo
+informativa sulla privacy
+termini di utilizzo

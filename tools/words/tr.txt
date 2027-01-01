@@ -1233,3 +1233,45 @@ Borsa paranın kime ait olduğunu bundan anlar. Sana bir tane verdiyse mutlaka e
 Yorum
 Bir borsa memo veya yorum isterse boş bırak: bu adresin buna ihtiyacı yok.
 Bu ağda token yok
+Skhovok'ta hesap isteğe bağlıdır. Geliştirici yalnızca toplamları görür: kaç telefon, hangi sürümler, diller ve ülkeler. Uygulama çöktüğünde yalnızca koddaki yer gönderilir. Aşağıdaki düğümler ve hizmetler, uygulama bakiye sorduğunda adresini ve IP'ni görür.
+Fotoğrafı değiştir
+Nasıl giriş yapacağını seç. Her durumda anahtarlar yalnızca bu telefonda kalır.
+Profili sil
+Profil silinsin mi?
+Bugünlük bu kadar değişiklik yeter. Yarın dene.
+{0} ve {1} metinlerini kabul ediyorum
+Fotoğraf yerine adının ilk harfi var. Google ile giriş yaptıktan sonra kendi fotoğrafını koyabilirsin.
+Olmadı. İnterneti kontrol edip tekrar dene.
+Anahtarlar yalnızca bu telefonda oluşur ve kalır.
+Şimdi cüzdan
+Yalnızca bu telefonda
+Fotoğraf
+Profil
+Fotoğrafı kaldır
+Yalnızca kullanma hakkın olanı koy
+Fotoğraf koy
+Fotoğrafı göster
+Yeniden giriş yap, fotoğraf geri gelir.
+Google ile giriş yap
+Çıkış yap
+Google'dan çıkış yap
+Google'dan çıkılsın mı?
+Google ile giriş yapıldı
+Giriş yapılamadı veya süresi doldu. Tekrar dene.
+Kullanım koşulları
+Geliştirici fotoğraf koymanı yasakladı.
+Ad ve fotoğraf geri getirilemez.
+Ad ve fotoğraf sunucudan kalıcı olarak silinecek
+Ad bu telefonda kalır, fotoğraf kaldırılır
+Fotoğraf inceleniyor. Şimdilik onu yalnızca sen görüyorsun.
+Fotoğraf kabul edilmedi.
+Profil silindi
+Cüzdan ve para bu telefonda kalır.
+Bu ad uygun değil. Başka bir ad seç.
+Önce kutuyu işaretle
+Boşken kart profildeki adı gösterir: {0}
+Adın
+Profilin
+gizlilik politikası
+## 1250
+kullanım koşulları

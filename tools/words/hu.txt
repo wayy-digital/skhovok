@@ -1233,3 +1233,45 @@ A tőzsde ebből tudja, kié a pénz. Ha adott egyet, mindenképp írd be. A meg
 Megjegyzés
 Ha egy tőzsde memót vagy megjegyzést kér, hagyd üresen: ennek a címnek nem kell.
 Ezen a hálózaton nincsenek tokenek
+A Skhovokban a fiók nem kötelező. A fejlesztő csak összesítést lát: hány telefon, milyen verziók, nyelvek és országok. Ha az alkalmazás összeomlik, csak a kódbeli hely kerül elküldésre. Az alábbi csomópontok és szolgáltatások látják a címedet és IP-det, amikor az app egyenleget kér.
+Fotó cseréje
+Válaszd ki, hogyan lépsz be. A kulcsok mindenképp csak ezen a telefonon maradnak.
+Profil törlése
+Törlöd a profilt?
+Mára elég a módosításból. Próbáld holnap.
+Elfogadom ezeket: {0} és {1}
+Fotó helyett a név első betűje látszik. Saját fotót a Google-belépés után tehetsz fel.
+Nem sikerült. Ellenőrizd az internetet, és próbáld újra.
+A kulcsok csak ezen a telefonon jönnek létre és maradnak.
+Most a tárca
+Csak ezen a telefonon
+Fotó
+Profil
+Fotó eltávolítása
+Csak olyat tegyél fel, amit jogod van használni
+Fotó feltétele
+Fotó megjelenítése
+Lépj be újra, és a fotó visszatér.
+Belépés Google-fiókkal
+Kilépés
+Kilépés a Google-ból
+Kilépsz a Google-ból?
+Beléptél Google-fiókkal
+A belépés nem sikerült vagy lejárt. Próbáld újra.
+Felhasználási feltételek
+A fejlesztő megtiltotta, hogy fotót tegyél fel.
+A nevet és a fotót nem lehet visszahozni.
+A név és a fotó végleg törlődik a szerverről
+A név ezen a telefonon marad, a fotó lekerül róla
+A fotót ellenőrzik. Egyelőre csak te látod.
+A fotót nem fogadták el.
+A profil törölve
+A tárca és a pénz ezen a telefonon marad.
+Ez a név nem megfelelő. Válassz másikat.
+Előbb tedd ki a pipát
+Amíg üres, a kártya a profilban lévő nevet mutatja: {0}
+A neved
+A profilod
+adatvédelmi irányelvek
+## 1250
+felhasználási feltételek

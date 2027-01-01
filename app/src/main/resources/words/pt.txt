@@ -1208,3 +1208,44 @@ Comentário (memo)
 Comentário
 Se uma corretora pedir um memo ou comentário, deixa vazio: este endereço não precisa.
 Esta rede não tem tokens
+A conta no Skhovok é opcional. O desenvolvedor vê só totais: quantos telefones, quais versões, idiomas e países. Quando o app falha, só o lugar no código é enviado. Os nós e serviços abaixo veem seu endereço e IP quando o app consulta o saldo.
+Mudar a foto
+Escolhe como entrar. Em qualquer caso, as chaves ficam só neste telefone.
+Apagar o perfil
+Apagar o perfil?
+Já chega de mudanças por hoje. Tenta amanhã.
+Aceito os {0} e a {1}
+Em vez de foto está a primeira letra do nome. Podes pôr a tua foto depois de entrar com o Google.
+Não resultou. Verifica a internet e tenta de novo.
+As chaves são criadas e ficam só neste telefone.
+Agora a carteira
+Só neste telefone
+Foto
+Perfil
+Tirar a foto
+Põe só o que tens direito de usar
+Pôr uma foto
+Mostrar a foto
+Entra de novo e a foto volta.
+Entrar com o Google
+Sair
+Sair do Google
+Sair do Google?
+Entraste com o Google
+A entrada falhou ou expirou. Tenta de novo.
+Termos de utilização
+O criador proibiu-te de pôr fotos.
+O nome e a foto não poderão ser recuperados.
+O nome e a foto serão apagados do servidor para sempre
+O nome fica neste telefone, a foto sai dele
+A foto está a ser verificada. Por agora só tu a vês.
+A foto não foi aceite.
+O perfil foi apagado
+A carteira e o dinheiro ficam neste telefone.
+Este nome não serve. Escolhe outro.
+Marca primeiro a caixa
+Enquanto estiver vazio, o cartão mostra o nome do perfil: {0}
+O teu nome
+O teu perfil
+política de privacidade
+termos de utilização

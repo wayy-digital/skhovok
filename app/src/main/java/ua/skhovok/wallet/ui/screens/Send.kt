@@ -240,7 +240,7 @@ fun ReceiveScreen(assetId: String?, ask: Boolean = false) {
             val list = s.assets(w).filter { !ask || Wish.knows(it) }.filter { q.isBlank() || it.symbol.contains(q, true) || it.name.contains(q, true) || it.net.title.contains(q, true) }.sortedBy { if (it.isNative) 0 else if (it.symbol == "USDT") 1 else 2 }
             item { Group { list.forEach { k -> row(k.symbol, k.net.title, leading = { AssetLogo(k, 42.dp) }) { asset = k; if (ask) form = true } } } }
         } else {
-            val addr = w.address(x.net)!!; val wish = sum?.takeIf { Wish.knows(x) }?.let { Wish(x, it.toBigDecimal()) }; val look = s.cards[w.id] ?: CardLook()
+            val addr = w.address(x.net)!!; val wish = sum?.takeIf { Wish.knows(x) }?.let { Wish(x, it.toBigDecimal()) }; val look = s.card(w)
             if (wish != null) { val link = CardCode.link(look, addr, wish); val much = "${Fmt.full(wish.amount)} ${x.symbol}"
                 Screen(tr("Попросити гроші", "Ask for money"), back, subtitle = x.net.title, bottom = { Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     BigButton(tr("Поділитися", "Share"), { shareText(ctx, tr("Надішли мені {0} (мережа {1}) у Сховку. Усе вже заповнено:", "Send me {0} (on {1}) with Skhovok. Everything is filled in:", much, x.net.title) + "\n" + link) }, Modifier.weight(1f), R.drawable.h_share); BigButton(tr("Копіювати", "Copy"), { haptic.performHapticFeedback(HapticFeedbackType.Confirm); copy(ctx, link) }, Modifier.weight(1f), R.drawable.h_document_duplicate, tonal = true) } }) {

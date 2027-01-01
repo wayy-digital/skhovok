@@ -140,10 +140,13 @@ fun AuthScreen(reason: String, bio: Biometrics, onOk: () -> Unit, onCancel: () -
 
 // ---------------------------------------------------------------- first run
 
+/** What falls into the stash on the first pages. */
+internal fun firstCoins() = listOf(Net.BITCOIN to .3f, Net.ETHEREUM to .2f, Net.SOLANA to .12f, Net.TRON to .1f, Net.BNB to .1f, Net.AVALANCHE to .07f, Net.POLYGON to .05f).map { (n, s) -> Nugget(n.native.id, s, n.native.logo, n.symbol, androidx.compose.ui.graphics.Color(n.color)) }
+
 @Composable
 fun WelcomeScreen() {
     val nav = LocalNav.current; val repo = LocalRepo.current; val c = MaterialTheme.colorScheme; val pile = remember { StashState() }
-    val coins = remember { listOf(Net.BITCOIN to .3f, Net.ETHEREUM to .2f, Net.SOLANA to .12f, Net.TRON to .1f, Net.BNB to .1f, Net.AVALANCHE to .07f, Net.POLYGON to .05f).map { (n, s) -> Nugget(n.native.id, s, n.native.logo, n.symbol, androidx.compose.ui.graphics.Color(n.color)) } }
+    val coins = remember { firstCoins() }
     val scope = rememberWork(); var busy by remember { mutableStateOf(false) }; var tongue by remember { mutableStateOf(false) }; if (tongue) LangSheet { tongue = false }
     fun next(what: String) { if (!repo.vault.exists) nav.go(NewPin(what)) else if (what == "import") nav.go(ImportWallet(true)) else { busy = true; scope.launch { firstWallet(repo); nav.start(Main) } } }
     Column(Modifier.fillMaxSize().systemBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -154,8 +157,8 @@ fun WelcomeScreen() {
         }
         BoxWithConstraints(Modifier.weight(1f).widthIn(max = 560.dp).padding(vertical = 12.dp)) { Stash(coins, pile, {}, tr("Монети падають у сховок", "Coins falling into the stash"), height = maxHeight) }
         Column(Modifier.widthIn(max = 560.dp), Arrangement.spacedBy(10.dp)) {
-            Text(tr("Твоя крипта.\nТвої ключі.", "Your crypto.\nYour keys."), style = MaterialTheme.typography.displaySmall)
-            Text(tr("Ключі створюються й лишаються тільки на цьому телефоні. Реєстрація не потрібна.", "Keys are made and kept only on this phone. No sign-up."), style = MaterialTheme.typography.bodyLarge, color = c.onSurfaceVariant)
+            Text(tr("Тепер гаманець", "Now the wallet"), style = MaterialTheme.typography.displaySmall)
+            Text(tr("Ключі створюються й лишаються тільки на цьому телефоні.", "Keys are made and kept only on this phone."), style = MaterialTheme.typography.bodyLarge, color = c.onSurfaceVariant)
             Spacer(Modifier.height(4.dp))
             BigButton(tr("Створити гаманець", "Create a wallet"), { next("create") }, busy = busy)
             BigButton(tr("У мене вже є гаманець", "I already have one"), { next("import") }, tonal = true)

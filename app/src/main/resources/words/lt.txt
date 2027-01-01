@@ -1208,3 +1208,44 @@ Pagal jį birža sužino, kieno tai pinigai. Jei ji tau jį davė, būtinai įra
 Komentaras
 Jei birža prašo memo ar komentaro, palik lauką tuščią: šiam adresui jo nereikia.
 Šiame tinkle nėra žetonų
+Paskyra Skhovok programoje neprivaloma. Kūrėjas mato tik bendrus skaičius: kiek telefonų, kokios versijos, kalbos ir šalys. Kai programa užlūžta, siunčiama tik vieta kode. Žemiau esantys mazgai ir paslaugos mato tavo adresą ir IP, kai programėlė klausia likučio.
+Pakeisti nuotrauką
+Pasirink, kaip prisijungti. Raktai bet kuriuo atveju lieka tik šiame telefone.
+Ištrinti profilį
+Ištrinti profilį?
+Šiandien pakeitimų užteks. Bandyk rytoj.
+Sutinku su {0} ir {1}
+Vietoj nuotraukos yra pirmoji vardo raidė. Savo nuotrauką galėsi įdėti prisijungęs per Google.
+Nepavyko. Patikrink internetą ir bandyk dar kartą.
+Raktai sukuriami ir lieka tik šiame telefone.
+Dabar piniginė
+Tik šiame telefone
+Nuotrauka
+Profilis
+Pašalinti nuotrauką
+Dėk tik tai, ką turi teisę naudoti
+Įdėti nuotrauką
+Rodyti nuotrauką
+Prisijunk dar kartą, ir nuotrauka sugrįš.
+Prisijungti per Google
+Atsijungti
+Atsijungti nuo Google
+Atsijungti nuo Google?
+Prisijungta per Google
+Prisijungti nepavyko arba laikas baigėsi. Bandyk dar kartą.
+Naudojimo sąlygos
+Kūrėjas uždraudė tau dėti nuotraukas.
+Vardo ir nuotraukos sugrąžinti nebus galima.
+Vardas ir nuotrauka bus visam laikui ištrinti iš serverio
+Vardas lieka šiame telefone, nuotrauka iš jo pašalinama
+Nuotrauka tikrinama. Kol kas ją matai tik tu.
+Nuotrauka nepriimta.
+Profilis ištrintas
+Piniginė ir pinigai lieka šiame telefone.
+Šis vardas netinka. Pasirink kitą.
+Pirmiausia pažymėk langelį
+Kol tuščia, kortelė rodo vardą iš profilio: {0}
+Tavo vardas
+Tavo profilis
+privatumo politika
+naudojimo sąlygomis

@@ -49,6 +49,7 @@ import ua.skhovok.wallet.data.*
 @Serializable data object AddToken : Route
 @Serializable data object ContactsPage : Route
 @Serializable data object SettingsPage : Route
+@Serializable data object ProfilePage : Route
 @Serializable data object HistoryPage : Route
 @Serializable data object InsightsPage : Route
 @Serializable data object AssetsPage : Route

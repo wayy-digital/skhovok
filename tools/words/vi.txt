@@ -1233,3 +1233,45 @@ Nhờ đó sàn biết tiền này của ai. Nếu sàn đã cho bạn ghi chú,
 Ghi chú
 Nếu sàn yêu cầu memo hoặc ghi chú, hãy để trống: địa chỉ này không cần.
 Mạng này không có token
+Tài khoản trong Skhovok là tùy chọn. Nhà phát triển chỉ thấy tổng số: bao nhiêu điện thoại, phiên bản, ngôn ngữ và quốc gia nào. Khi ứng dụng gặp sự cố, chỉ vị trí trong mã được gửi đi. Các nút và dịch vụ bên dưới thấy địa chỉ và IP của bạn khi ứng dụng hỏi số dư.
+Đổi ảnh
+Chọn cách đăng nhập. Dù cách nào, khóa cũng chỉ nằm trên điện thoại này.
+Xóa hồ sơ
+Xóa hồ sơ?
+Hôm nay thay đổi thế là đủ. Hãy thử lại vào ngày mai.
+Tôi chấp nhận {0} và {1}
+Thay cho ảnh là chữ cái đầu của tên. Bạn có thể đặt ảnh của mình sau khi đăng nhập bằng Google.
+Không thành công. Kiểm tra mạng rồi thử lại.
+Khóa được tạo và chỉ nằm trên điện thoại này.
+Giờ đến ví
+Chỉ trên điện thoại này
+Ảnh
+Hồ sơ
+Gỡ ảnh
+Chỉ đặt ảnh mà bạn có quyền sử dụng
+Đặt ảnh
+Hiện ảnh
+Đăng nhập lại và ảnh sẽ trở lại.
+Đăng nhập bằng Google
+Đăng xuất
+Đăng xuất khỏi Google
+Đăng xuất khỏi Google?
+Đã đăng nhập bằng Google
+Đăng nhập không thành công hoặc đã hết hạn. Thử lại.
+Điều khoản sử dụng
+Nhà phát triển đã cấm bạn đặt ảnh.
+Không thể khôi phục tên và ảnh.
+Tên và ảnh sẽ bị xóa vĩnh viễn khỏi máy chủ
+Tên ở lại trên điện thoại này, ảnh sẽ bị gỡ
+Ảnh đang được kiểm tra. Hiện chỉ bạn nhìn thấy.
+Ảnh không được chấp nhận.
+Hồ sơ đã bị xóa
+Ví và tiền vẫn ở trên điện thoại này.
+Tên này không phù hợp. Hãy chọn tên khác.
+Hãy đánh dấu vào ô trước
+Khi để trống, thẻ hiển thị tên trong hồ sơ: {0}
+Tên của bạn
+Hồ sơ của bạn
+chính sách quyền riêng tư
+## 1250
+điều khoản sử dụng

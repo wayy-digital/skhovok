@@ -1208,3 +1208,44 @@ C’est ainsi qu’une plateforme sait à qui est l’argent. Si elle t’en a d
 Commentaire
 Si une plateforme demande un mémo ou un commentaire, laisse le champ vide : cette adresse n’en a pas besoin.
 Ce réseau n’a pas de jetons
+Le compte est facultatif dans Skhovok. Le développeur ne voit que des totaux : combien de téléphones, quelles versions, langues et pays. En cas de panne, seul l’endroit dans le code est envoyé. Les nœuds blockchain et services ci-dessous voient ton adresse et ton IP quand l’appli demande un solde.
+Changer la photo
+Choisis comment te connecter. Dans tous les cas, les clés restent uniquement sur ce téléphone.
+Supprimer le profil
+Supprimer le profil ?
+Assez de changements pour aujourd’hui. Réessaie demain.
+J’accepte les {0} et la {1}
+À la place d’une photo, il y a la première lettre du nom. Tu pourras mettre ta photo après t’être connecté avec Google.
+Ça n’a pas marché. Vérifie internet et réessaie.
+Les clés sont créées et restent uniquement sur ce téléphone.
+Maintenant, le portefeuille
+Sur ce téléphone uniquement
+Photo
+Profil
+Retirer la photo
+Mets seulement ce que tu as le droit d’utiliser
+Mettre une photo
+Afficher la photo
+Reconnecte-toi et la photo reviendra.
+Se connecter avec Google
+Se déconnecter
+Se déconnecter de Google
+Se déconnecter de Google ?
+Connecté avec Google
+La connexion a échoué ou a expiré. Réessaie.
+Conditions d’utilisation
+Le développeur t’a interdit de mettre des photos.
+Le nom et la photo ne pourront pas être récupérés.
+Le nom et la photo seront effacés du serveur pour toujours
+Le nom reste sur ce téléphone, la photo en est retirée
+La photo est en cours de vérification. Pour l’instant, toi seul la vois.
+La photo n’a pas été acceptée.
+Le profil est supprimé
+Le portefeuille et l’argent restent sur ce téléphone.
+Ce nom ne convient pas. Choisis-en un autre.
+Coche d’abord la case
+Tant que c’est vide, la carte affiche le nom du profil : {0}
+Ton nom
+Ton profil
+politique de confidentialité
+conditions d’utilisation

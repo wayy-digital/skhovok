@@ -1208,3 +1208,44 @@ Hieraan ziet een beurs van wie het geld is. Heb je er een gekregen, vul die dan 
 Opmerking
 Vraagt een beurs om een memo of opmerking, laat dat dan leeg: dit adres heeft er geen nodig.
 Dit netwerk heeft geen tokens
+Een account is in Skhovok niet verplicht. De ontwikkelaar ziet alleen totalen: hoeveel telefoons, welke versies, talen en landen. Als de app vastloopt, wordt alleen de plek in de code verstuurd. De nodes en diensten hieronder zien je adres en IP als de app een saldo opvraagt.
+Foto wijzigen
+Kies hoe je inlogt. De sleutels blijven hoe dan ook alleen op deze telefoon.
+Profiel verwijderen
+Profiel verwijderen?
+Genoeg wijzigingen voor vandaag. Probeer het morgen.
+Ik accepteer de {0} en het {1}
+In plaats van een foto staat er de eerste letter van de naam. Na inloggen met Google kun je je eigen foto instellen.
+Het is niet gelukt. Controleer internet en probeer opnieuw.
+Sleutels ontstaan en blijven alleen op deze telefoon.
+Nu de wallet
+Alleen op deze telefoon
+Foto
+Profiel
+Foto weghalen
+Gebruik alleen wat je mag gebruiken
+Foto instellen
+Foto tonen
+Log opnieuw in en de foto komt terug.
+Inloggen met Google
+Uitloggen
+Uitloggen bij Google
+Uitloggen bij Google?
+Ingelogd met Google
+Inloggen is mislukt of verlopen. Probeer opnieuw.
+Gebruiksvoorwaarden
+De maker heeft je verboden foto's in te stellen.
+De naam en de foto zijn niet terug te halen.
+De naam en de foto worden voorgoed van de server gewist
+De naam blijft op deze telefoon, de foto verdwijnt ervan
+De foto wordt gecontroleerd. Voorlopig zie alleen jij hem.
+De foto is niet geaccepteerd.
+Het profiel is verwijderd
+De wallet en het geld blijven op deze telefoon.
+Deze naam kan niet. Kies een andere.
+Zet eerst het vinkje
+Zolang dit leeg is, toont de kaart de naam uit het profiel: {0}
+Jouw naam
+Jouw profiel
+privacybeleid
+gebruiksvoorwaarden

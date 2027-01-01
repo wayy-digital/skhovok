@@ -1233,3 +1233,45 @@ După el, bursa știe ai cui sunt banii. Dacă ți-a dat unul, adaugă-l neapăr
 Comentariu
 Dacă o bursă cere memo sau comentariu, lasă câmpul gol: această adresă nu are nevoie.
 Această rețea nu are tokenuri
+În Skhovok contul este opțional. Dezvoltatorul vede doar totaluri: câte telefoane, ce versiuni, limbi și țări. Când aplicația cade, se trimite doar locul din cod. Nodurile și serviciile de mai jos îți văd adresa și IP-ul când aplicația cere soldul.
+Schimbă fotografia
+Alege cum intri. Oricum ar fi, cheile rămân doar pe acest telefon.
+Șterge profilul
+Ștergi profilul?
+Destule schimbări pe azi. Încearcă mâine.
+Accept {0} și {1}
+În loc de fotografie este prima literă a numelui. Îți poți pune fotografia după ce intri cu Google.
+Nu a mers. Verifică internetul și încearcă din nou.
+Cheile se creează și rămân doar pe acest telefon.
+Acum portofelul
+Doar pe acest telefon
+Fotografie
+Profil
+Scoate fotografia
+Pune doar ce ai dreptul să folosești
+Pune o fotografie
+Arată fotografia
+Intră din nou și fotografia revine.
+Intră cu Google
+Ieși
+Ieși din Google
+Ieși din Google?
+Ai intrat cu Google
+Intrarea nu a reușit sau a expirat. Încearcă din nou.
+Termeni de utilizare
+Creatorul ți-a interzis să pui fotografii.
+Numele și fotografia nu vor mai putea fi recuperate.
+Numele și fotografia vor fi șterse definitiv de pe server
+Numele rămâne pe acest telefon, fotografia dispare de pe el
+Fotografia este în verificare. Deocamdată o vezi doar tu.
+Fotografia nu a fost acceptată.
+Profilul este șters
+Portofelul și banii rămân pe acest telefon.
+Acest nume nu se potrivește. Alege altul.
+Mai întâi bifează căsuța
+Cât timp e gol, cardul arată numele din profil: {0}
+Numele tău
+Profilul tău
+politica de confidențialitate
+## 1250
+termenii de utilizare

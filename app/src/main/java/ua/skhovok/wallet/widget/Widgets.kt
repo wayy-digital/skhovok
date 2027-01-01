@@ -123,7 +123,7 @@ private fun span(c: Context, t: String, sp: Int): Float { val m = c.resources.di
 
 @Composable
 internal fun CardBody(s: AppState, pick: Int) {
-    val w = s.wallet ?: return Nobody(); val c = LocalContext.current; val size = LocalSize.current; val look = s.cards[w.id] ?: CardLook(); val k = GlanceTheme.colors; val ink = k.onPrimaryContainer
+    val w = s.wallet ?: return Nobody(); val c = LocalContext.current; val size = LocalSize.current; val look = s.card(w); val k = GlanceTheme.colors; val ink = k.onPrimaryContainer
     val can = listOf(Family.EVM, Family.BTC, Family.SOL, Family.TRON, Family.LTC, Family.DOGE, Family.TON).filter { it in w.addresses }; val f = can[pick.mod(can.size)]; val address = w.addresses.getValue(f); val wide = size.width > size.height * 1.45f; val name = look.name.ifBlank { tr("Мій гаманець", "My wallet") }
     val pad = 12.dp; val label = !wide && size.height > size.width + 24.dp; val side = if (wide) size.height - pad * 2 else minOf(size.width, size.height) - pad * 2; val left = if (wide) size.width - pad - side else (size.width - side) / 2; val top = if (label) pad else (size.height - side) / 2
     val b = remember(look, address, size) { Ink.code(c, look, address, size, DpRect(DpOffset(left, top), DpSize(side, side))) }
@@ -232,7 +232,7 @@ object Tiles {
 
     /** Everything a widget shows, so that it is drawn again only when something of it has changed. */
     private fun face(s: AppState): List<Any?> { val w = s.wallet; val l = w?.let { s.holdings(it) }.orEmpty()
-        return listOf(w?.id, w?.name, w?.addresses, s.settings.copy(autoLockSeconds = 0, biometrics = false, haptics = false), w?.let { s.cards[it.id] }, w?.let { s.goalsOf(it) }.orEmpty().map { it to s.saved(it)?.toLong() }, Fmt.money(l.sumOf { it.value ?: 0.0 }, s.settings.currency), l.filter { it.raw.signum() > 0 }.map { it.asset.id to it.change?.toInt() }, s.favorites, s.walletData.updatedAt > 0) }
+        return listOf(w?.id, w?.name, w?.addresses, s.settings.copy(autoLockSeconds = 0, biometrics = false, haptics = false), w?.let { s.card(it) }, w?.let { s.goalsOf(it) }.orEmpty().map { it to s.saved(it)?.toLong() }, Fmt.money(l.sumOf { it.value ?: 0.0 }, s.settings.currency), l.filter { it.raw.signum() > 0 }.map { it.asset.id to it.change?.toInt() }, s.favorites, s.walletData.updatedAt > 0) }
     @OptIn(FlowPreview::class)
     fun follow(c: Context, repo: Repo) = repo.scope.launch(Dispatchers.Default) { combine(repo.store.state.map(::face).distinctUntilChanged(), repo.market.board.map { it?.at }.distinctUntilChanged()) { a, b -> a to b }.drop(1).debounce(1200).collect { redraw(c) } }
 }

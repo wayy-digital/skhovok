@@ -2,7 +2,7 @@
 
 # Skhovok
 
-A crypto wallet for Android that keeps the keys on your phone. No sign-up, no ads.
+A crypto wallet for Android that keeps the keys on your phone. An account is optional, no ads.
 
 [Русская версия](README.ru.md) · [Website](https://skhovok-app.vercel.app)
 
@@ -25,6 +25,7 @@ The sums and transfers in the pictures are made up.
 - **Savings:** deposits through Lido and Aave, a safe that holds a sum until a date, goals.
 - **Market:** prices, charts, price alerts, NFTs. You can publish your own picture and sell it.
 - **Your card:** one QR code for all networks. It can be added to Google Wallet as a card with your name and addresses; it is not for payments.
+- **Profile:** sign in with Google or use the wallet on this phone only. The server keeps a name and a photo, and never the wallet or its addresses. Photos are looked at before others see them.
 - **Websites:** connects to apps in the browser by QR code, on Ethereum-compatible networks.
 - **Buying by card:** opens Mercuryo, an outside service with its own fees and checks.
 - **Widgets, 25 languages, light and dark themes.**

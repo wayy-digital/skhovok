@@ -11,6 +11,8 @@ import com.google.zxing.qrcode.encoder.CardQr
 import com.google.zxing.qrcode.encoder.Encoder
 import ua.skhovok.wallet.core.Addresses
 import ua.skhovok.wallet.core.Family
+import ua.skhovok.wallet.core.hex
+import ua.skhovok.wallet.core.unhex
 import java.math.BigDecimal
 import java.nio.charset.Charset
 import java.util.Base64
@@ -46,7 +48,9 @@ object CardCode {
     fun pack(l: CardLook, address: String): ByteArray {
         var name = clean(l.name); val plain = short.newEncoder().canEncode(name); while (name.toByteArray().size > 48) name = name.dropLast(1)
         val n = name.toByteArray(if (plain) short else Charsets.UTF_8); val set = (if (l.hide) 1 else 0) or (if (plain) 0 else 2)
-        val b = byteArrayOf(MARK.toByte(), set.toByte(), n.size.toByte()) + n; val c = sum(b, address); return b + byteArrayOf((c shr 8).toByte(), c.toByte())
+        val b = byteArrayOf(MARK.toByte(), set.toByte(), n.size.toByte()) + n; val c = sum(b, address); val one = b + byteArrayOf((c shr 8).toByte(), c.toByte()); if (!People.ID.matches(l.pic)) return one
+        // The number of the photo stands after the check, where versions before 1.36.0 do not look.
+        val id = l.pic.unhex(); val k = sum(id, address); return one + id + byteArrayOf((k shr 8).toByte(), k.toByte())
     }
     /** Until 1.20.0 the upper bits of the settings held the picture of the card; they are passed over. */
     fun unpack(b: ByteArray, address: String): CardLook? {
@@ -54,7 +58,8 @@ object CardCode {
         val n = b[2].toInt() and 0xFF; if (b.size < n + 5) return null
         val c = ((b[n + 3].toInt() and 0xFF) shl 8) or (b[n + 4].toInt() and 0xFF); if (c != sum(b.copyOf(n + 3), address)) return null
         val set = b[1].toInt() and 0xFF
-        return CardLook(clean(String(b, 3, n, if (set and 2 == 0) short else Charsets.UTF_8)), set and 1 == 1)
+        val id = if (b.size == n + 13) b.copyOfRange(n + 5, n + 11).takeIf { sum(it, address) == (((b[n + 11].toInt() and 0xFF) shl 8) or (b[n + 12].toInt() and 0xFF)) } else null
+        return CardLook(clean(String(b, 3, n, if (set and 2 == 0) short else Charsets.UTF_8)), set and 1 == 1, pic = id?.hex().orEmpty())
     }
     /**
      * What the code on a card says: a link that any phone camera opens. With Skhovok on the phone Android hands it to the app, otherwise a page

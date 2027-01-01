@@ -32,6 +32,7 @@ import ua.skhovok.wallet.data.Code
 import ua.skhovok.wallet.data.Herald
 import ua.skhovok.wallet.data.Notices
 import ua.skhovok.wallet.data.Owner
+import ua.skhovok.wallet.data.People
 import ua.skhovok.wallet.data.SettleWorker
 import ua.skhovok.wallet.data.WalletConnect
 import ua.skhovok.wallet.data.WatchWorker
@@ -74,7 +75,7 @@ class HomeActivity : FragmentActivity(), Biometrics {
         Browser.onOwn = { take(it) }
         WatchWorker.schedule(applicationContext)
         lifecycleScope.launch { repeatOnLifecycle(Lifecycle.State.RESUMED) { while (true) {
-            try { repo.feed.pull(); Herald.word(applicationContext, repo); Herald.poll(applicationContext, repo); if (!BuildConfig.DEBUG) Owner.hello(repo); Herald.falls(applicationContext, repo); Herald.letters(applicationContext, repo) } catch (e: CancellationException) { throw e } catch (e: Exception) { if (BuildConfig.DEBUG) android.util.Log.w("Skhovok", "version", e) }
+            try { repo.feed.pull(); Herald.word(applicationContext, repo); Herald.poll(applicationContext, repo); if (!BuildConfig.DEBUG) Owner.hello(repo); Herald.falls(applicationContext, repo); Herald.letters(applicationContext, repo); People.tick(repo, filesDir) } catch (e: CancellationException) { throw e } catch (e: Exception) { if (BuildConfig.DEBUG) android.util.Log.w("Skhovok", "version", e) }
             delay(600_000)
         } } }
         // Asked once, when there is a wallet to tell about.
@@ -93,6 +94,7 @@ class HomeActivity : FragmentActivity(), Biometrics {
     /** Opens what a link holds; true when an answer is due to a browser outside. */
     private fun take(t: String): Boolean {
         CardCode.open(t)?.let { card = it; return false }
+        People.ticket(t)?.let { k -> lifecycleScope.launch { People.enter(repo, filesDir, k) }; return false }
         val wc = WalletConnect.link(t)
         if (wc != null) { if (wc.isNotEmpty()) connect = wc; return true }
         if (!t.startsWith("http")) link = PaymentLink.parse(t); return false

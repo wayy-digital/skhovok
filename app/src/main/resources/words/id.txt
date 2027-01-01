@@ -1208,3 +1208,44 @@ Dari sini bursa tahu ini uang siapa. Jika kamu diberi memo, pastikan menambahkan
 Komentar
 Jika bursa meminta memo atau komentar, kosongkan saja: alamat ini tidak membutuhkannya.
 Jaringan ini tidak punya token
+Akun di Skhovok bersifat opsional. Pengembang hanya melihat total: berapa ponsel, versi, bahasa, dan negara apa. Saat aplikasi gagal, hanya tempat dalam kode yang dikirim. Node dan layanan di bawah melihat alamat dan IP-mu saat aplikasi menanyakan saldo.
+Ganti foto
+Pilih cara masuk. Apa pun pilihannya, kunci tetap hanya di ponsel ini.
+Hapus profil
+Hapus profil?
+Cukup perubahan untuk hari ini. Coba besok.
+Saya menerima {0} dan {1}
+Sebagai ganti foto ada huruf pertama nama. Kamu bisa memasang foto sendiri setelah masuk dengan Google.
+Tidak berhasil. Periksa internet dan coba lagi.
+Kunci dibuat dan tetap hanya di ponsel ini.
+Sekarang dompetnya
+Hanya di ponsel ini
+Foto
+Profil
+Hapus foto
+Pasang hanya yang berhak kamu gunakan
+Pasang foto
+Tampilkan foto
+Masuk lagi dan fotonya akan kembali.
+Masuk dengan Google
+Keluar
+Keluar dari Google
+Keluar dari Google?
+Masuk dengan Google aktif
+Gagal masuk atau waktunya habis. Coba lagi.
+Ketentuan penggunaan
+Pengembang melarangmu memasang foto.
+Nama dan foto tidak bisa dikembalikan.
+Nama dan foto akan dihapus dari server selamanya
+Nama tetap di ponsel ini, fotonya dihapus dari sini
+Foto sedang diperiksa. Untuk sementara hanya kamu yang melihatnya.
+Foto tidak diterima.
+Profil sudah dihapus
+Dompet dan uang tetap di ponsel ini.
+Nama ini tidak cocok. Pilih yang lain.
+Centang kotaknya dulu
+Selama kosong, kartu menampilkan nama dari profil: {0}
+Namamu
+Profilmu
+kebijakan privasi
+ketentuan penggunaan

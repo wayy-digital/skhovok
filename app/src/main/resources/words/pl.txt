@@ -1208,3 +1208,44 @@ Giełda rozpoznaje po nim, czyje to pieniądze. Jeśli ci go podała, koniecznie
 Komentarz
 Jeśli giełda prosi o memo lub komentarz, zostaw pole puste: ten adres go nie potrzebuje.
 Ta sieć nie ma tokenów
+Konto w Skhovoku jest opcjonalne. Twórca widzi tylko sumy: ile telefonów, jakie wersje, języki i kraje. Gdy aplikacja zawiedzie, wysyłane jest tylko miejsce w kodzie. Węzły blockchain i usługi poniżej widzą twój adres i IP, gdy aplikacja pyta o saldo.
+Zmień zdjęcie
+Wybierz, jak się zalogować. Klucze i tak zostają tylko w tym telefonie.
+Usuń profil
+Usunąć profil?
+Na dziś wystarczy zmian. Spróbuj jutro.
+Akceptuję {0} i {1}
+Zamiast zdjęcia jest pierwsza litera imienia. Własne zdjęcie ustawisz po zalogowaniu przez Google.
+Nie udało się. Sprawdź internet i spróbuj ponownie.
+Klucze powstają i zostają tylko w tym telefonie.
+Teraz portfel
+Tylko w tym telefonie
+Zdjęcie
+Profil
+Usuń zdjęcie
+Ustawiaj tylko to, do czego masz prawo
+Ustaw zdjęcie
+Pokaż zdjęcie
+Zaloguj się ponownie, a zdjęcie wróci.
+Zaloguj się przez Google
+Wyloguj się
+Wyloguj się z Google
+Wylogować się z Google?
+Zalogowano przez Google
+Logowanie nie powiodło się lub wygasło. Spróbuj ponownie.
+Warunki użytkowania
+Twórca zabronił ci ustawiać zdjęcia.
+Imienia i zdjęcia nie będzie można przywrócić.
+Imię i zdjęcie zostaną na zawsze usunięte z serwera
+Imię zostaje w tym telefonie, zdjęcie z niego znika
+Zdjęcie jest sprawdzane. Na razie widzisz je tylko ty.
+Zdjęcie nie zostało przyjęte.
+Profil jest usunięty
+Portfel i pieniądze zostają w tym telefonie.
+To imię nie pasuje. Wybierz inne.
+Najpierw zaznacz pole
+Dopóki jest pusto, karta pokazuje imię z profilu: {0}
+Twoje imię
+Twój profil
+politykę prywatności
+warunki użytkowania

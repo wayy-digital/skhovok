@@ -1,10 +1,11 @@
-A crypto wallet for Android that keeps the keys on your phone. No sign-up, no ads.
+A crypto wallet for Android that keeps the keys on your phone. An account is optional, no ads.
 
 * Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin and TON
 * Send, receive and request money by QR code or link
 * Swaps inside the app, between networks too
 * Deposits through Lido and Aave, a safe that holds a sum until a date, goals
 * Prices, charts, price alerts and NFTs
+* A name and a photo for your card: sign in with Google, or keep everything on this phone only
 * Widgets and 25 languages
 
 The wallet takes 0.5% of a swap and 3% of the price of a picture sold in the app. Networks and exchanges charge their own fees on top.

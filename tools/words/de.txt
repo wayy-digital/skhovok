@@ -1233,3 +1233,45 @@ Daran erkennt eine Börse, wessen Geld das ist. Hat sie dir einen gegeben, trag 
 Kommentar
 Wenn eine Börse nach Memo oder Kommentar fragt, lass das Feld leer: Diese Adresse braucht keinen.
 In diesem Netzwerk gibt es keine Token
+Ein Konto ist in Skhovok freiwillig. Der Entwickler sieht nur Summen: wie viele Handys, welche Versionen, Sprachen und Länder. Bei einem Absturz wird nur die Stelle im Code gesendet. Die Blockchain-Knoten und Dienste unten sehen deine Adresse und IP, wenn die App das Guthaben abfragt.
+Foto ändern
+Wähle, wie du dich anmeldest. Die Schlüssel bleiben in jedem Fall nur auf diesem Handy.
+Profil löschen
+Profil löschen?
+Genug Änderungen für heute. Versuche es morgen.
+Ich akzeptiere die {0} und die {1}
+Statt eines Fotos steht dort der erste Buchstabe des Namens. Ein eigenes Foto geht nach der Anmeldung mit Google.
+Das hat nicht geklappt. Prüfe das Internet und versuche es erneut.
+Schlüssel entstehen und bleiben nur auf diesem Handy.
+Jetzt die Wallet
+Nur auf diesem Handy
+Foto
+Profil
+Foto entfernen
+Nimm nur, was du verwenden darfst
+Foto einstellen
+Foto zeigen
+Melde dich wieder an, dann kommt das Foto zurück.
+Mit Google anmelden
+Abmelden
+Von Google abmelden
+Von Google abmelden?
+Mit Google angemeldet
+Die Anmeldung hat nicht geklappt oder ist abgelaufen. Versuche es erneut.
+Nutzungsbedingungen
+Der Entwickler hat dir Fotos untersagt.
+Name und Foto lassen sich nicht zurückholen.
+Name und Foto werden endgültig vom Server gelöscht
+Der Name bleibt auf diesem Handy, das Foto verschwindet davon
+Das Foto wird geprüft. Bis dahin siehst nur du es.
+Das Foto wurde nicht angenommen.
+Das Profil ist gelöscht
+Wallet und Geld bleiben auf diesem Handy.
+Dieser Name passt nicht. Wähle einen anderen.
+Setze zuerst das Häkchen
+Solange es leer ist, zeigt die Karte den Namen aus dem Profil: {0}
+Dein Name
+Dein Profil
+Datenschutzerklärung
+## 1250
+Nutzungsbedingungen

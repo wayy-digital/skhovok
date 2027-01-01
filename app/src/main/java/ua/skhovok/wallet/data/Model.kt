@@ -117,7 +117,7 @@ data class Tx(
 ) { val id get() = "${net.name}:${op ?: hash}:${asset.id}:${kind.name}"; val feeCoin: Asset get() = feeAsset ?: net.native }
 
 /** What a wallet's card tells others besides the address. */
-@Serializable data class CardLook(val name: String = "", /** Skhovok does not show the balance to those who scan the card. */ val hide: Boolean = false)
+@Serializable data class CardLook(val name: String = "", /** Skhovok does not show the balance to those who scan the card. */ val hide: Boolean = false, /** The photo may be shown on this card; [pic] is its number. */ val face: Boolean = true, val pic: String = "")
 
 /** Something to save for. [symbol] limits it to one coin; without it the whole wallet counts. */
 @Serializable data class Goal(val id: String, val walletId: String, val name: String, val amount: Double, val currency: String, val icon: Int = 0, val symbol: String? = null, val since: Long = 0, val until: Long? = null, /** When the whole sum was there: the goal is in the archive since then. */ val done: Long? = null) {
@@ -146,6 +146,7 @@ data class AppState(
     /** Sums put away until their time. */ val safes: List<Safe> = emptyList(),
     /** What the site has said to this phone. */ val voice: Voice = Voice(),
     /** Pictures of one's own. */ val studio: Studio = Studio(),
+    val me: Me = Me(),
 ) {
     val wallet: Wallet? get() = wallets.firstOrNull { it.id == currentId } ?: wallets.firstOrNull()
     val walletData: WalletData get() = data[wallet?.id] ?: WalletData()

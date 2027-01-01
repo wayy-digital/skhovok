@@ -1233,3 +1233,45 @@ Con él, el exchange sabe de quién es el dinero. Si te dio uno, no olvides aña
 Comentario
 Si un exchange pide un memo o comentario, déjalo vacío: esta dirección no lo necesita.
 Esta red no tiene tokens
+La cuenta en Skhovok es opcional. El desarrollador solo ve totales: cuántos teléfonos, qué versiones, idiomas y países. Cuando la app falla, solo se envía el lugar en el código. Los nodos y servicios de abajo ven tu dirección e IP cuando la app consulta el saldo.
+Cambiar la foto
+Elige cómo entrar. En ambos casos las claves se quedan solo en este teléfono.
+Eliminar el perfil
+¿Eliminar el perfil?
+Suficientes cambios por hoy. Inténtalo mañana.
+Acepto los {0} y la {1}
+En lugar de una foto está la primera letra del nombre. Podrás poner tu foto después de entrar con Google.
+No ha funcionado. Revisa internet e inténtalo de nuevo.
+Las claves se crean y se quedan solo en este teléfono.
+Ahora la billetera
+Solo en este teléfono
+Foto
+Perfil
+Quitar la foto
+Pon solo lo que tengas derecho a usar
+Poner una foto
+Mostrar la foto
+Vuelve a entrar y la foto volverá.
+Entrar con Google
+Salir
+Salir de Google
+¿Salir de Google?
+Has entrado con Google
+No se pudo entrar o el acceso caducó. Inténtalo de nuevo.
+Términos de uso
+El desarrollador te ha prohibido poner fotos.
+El nombre y la foto no se podrán recuperar.
+El nombre y la foto se borrarán del servidor para siempre
+El nombre se queda en este teléfono, la foto se quita
+La foto se está revisando. Por ahora solo la ves tú.
+La foto no fue aceptada.
+El perfil está eliminado
+La billetera y el dinero se quedan en este teléfono.
+Este nombre no sirve. Elige otro.
+Marca primero la casilla
+Mientras esté vacío, la tarjeta muestra el nombre del perfil: {0}
+Tu nombre
+Tu perfil
+política de privacidad
+## 1250
+términos de uso

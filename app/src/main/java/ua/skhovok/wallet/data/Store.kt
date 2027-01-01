@@ -8,7 +8,8 @@ import java.io.File
 class Store(private val file: File, scope: CoroutineScope) {
     /** The previous good version, in case the main file is ever damaged. */
     private val copy = File(file.path + ".bak")
-    private fun read(f: File) = if (f.exists()) runCatching { json.decodeFromString<AppState>(f.readText()) }.getOrNull() else null
+    /** A trial version knew one more kind of operation; its history must not stop the wallets from being read. */
+    private fun read(f: File) = if (f.exists()) runCatching { json.decodeFromString<AppState>(f.readText().replace("\"kind\":\"FUND\"", "\"kind\":\"CONTRACT\"")) }.getOrNull() else null
     private val _state = MutableStateFlow(read(file) ?: read(copy) ?: AppState())
     val state: StateFlow<AppState> = _state
     val now: AppState get() = _state.value

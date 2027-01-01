@@ -1208,3 +1208,44 @@ Med den vet börsen vems pengarna är. Har du fått en måste du ange den. Alla 
 Kommentar
 Om en börs ber om memo eller kommentar, lämna fältet tomt: den här adressen behöver ingen.
 Det här nätverket har inga tokens
+Konto är frivilligt i Skhovok. Utvecklaren ser bara summor: hur många telefoner, vilka versioner, språk och länder. När appen kraschar skickas bara platsen i koden. Noderna och tjänsterna nedan ser din adress och IP när appen frågar efter saldo.
+Byt foto
+Välj hur du loggar in. Nycklarna stannar i båda fallen bara i den här telefonen.
+Ta bort profilen
+Ta bort profilen?
+Tillräckligt med ändringar för i dag. Försök i morgon.
+Jag godkänner {0} och {1}
+I stället för ett foto visas namnets första bokstav. Du kan lägga in ett eget foto när du har loggat in med Google.
+Det gick inte. Kontrollera internet och försök igen.
+Nycklarna skapas och stannar bara i den här telefonen.
+Nu plånboken
+Bara i den här telefonen
+Foto
+Profil
+Ta bort fotot
+Använd bara det du har rätt att använda
+Lägg in ett foto
+Visa fotot
+Logga in igen så kommer fotot tillbaka.
+Logga in med Google
+Logga ut
+Logga ut från Google
+Logga ut från Google?
+Inloggad med Google
+Inloggningen misslyckades eller har gått ut. Försök igen.
+Användarvillkor
+Utvecklaren har förbjudit dig att lägga in foton.
+Namnet och fotot går inte att få tillbaka.
+Namnet och fotot raderas från servern för alltid
+Namnet stannar i den här telefonen, fotot tas bort från den
+Fotot granskas. Än så länge ser bara du det.
+Fotot godkändes inte.
+Profilen är borttagen
+Plånboken och pengarna stannar i den här telefonen.
+Det här namnet passar inte. Välj ett annat.
+Kryssa i rutan först
+Så länge det är tomt visar kortet namnet från profilen: {0}
+Ditt namn
+Din profil
+integritetspolicyn
+användarvillkoren

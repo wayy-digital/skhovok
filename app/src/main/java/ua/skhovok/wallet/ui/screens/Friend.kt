@@ -67,6 +67,7 @@ fun FriendScreen(first: String, scanned: CardLook?, all: List<String> = emptyLis
 private fun Face(look: CardLook, name: String?, f: Family, address: String, nets: List<Net>, s: AppState, p: Repo.Peek?, dead: Boolean) {
     val k = coat(); val t = MaterialTheme.typography
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(36.dp)).background(k.ground).padding(horizontal = 24.dp, vertical = 22.dp)) {
+        if (look.pic.isNotEmpty()) FacePic(look.pic, 92.dp, Modifier.padding(bottom = 16.dp))
         Column { FitText(name ?: tr("Картка без імені", "Card without a name"), t.headlineLarge, color = k.ink); Text(places(nets.ifEmpty { listOf(main(f)) }), style = t.titleSmall, color = k.ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
         Spacer(Modifier.height(28.dp))

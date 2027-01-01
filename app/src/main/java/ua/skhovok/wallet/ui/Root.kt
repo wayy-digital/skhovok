@@ -67,10 +67,10 @@ fun Root(repo: Repo, bio: Biometrics, link: PaymentLink?, onLink: () -> Unit, se
             Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.surfaceContainer) {
                 Box {
                     AnimatedContent(locked, transitionSpec = { (fadeIn(tween(220)) + scaleIn(initialScale = 1.06f)) togetherWith (fadeOut(tween(160)) + scaleOut(targetScale = .94f)) }, label = "lock") { l ->
-                        if (l) LockScreen(bio) else Crossfade(greet, animationSpec = tween(260), label = "greet") { g -> if (g) PermitScreen { greet = false } else Pages(nav, bio) }
+                        if (l) LockScreen(bio) else Crossfade(if (People.due(s)) 0 else if (greet) 1 else 2, animationSpec = tween(260), label = "greet") { g -> when (g) { 0 -> JoinScreen(); 1 -> PermitScreen { greet = false }; else -> Pages(nav, bio) } }
                     }
                     BrowserHost(locked)
-                    if (!locked && s.wallets.isNotEmpty()) { ConnectHost(); if (top == Main) UpdateSheet() }
+                    if (!locked && s.wallets.isNotEmpty() && !People.due(s)) { ConnectHost(); if (top == Main) UpdateSheet() }
                     // A window of its own: sheets are windows too, and the PIN pad has to be above them.
                     if (!locked) auth.request?.let { r -> Dialog({ auth.finish(false) }, DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false, dismissOnClickOutside = false, securePolicy = androidx.compose.ui.window.SecureFlagPolicy.SecureOn)) { AuthScreen(r.reason, bio, { auth.finish(true) }) { auth.finish(false) } } }
                     SnackbarHost(snack, Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 96.dp)) { Snackbar(it, shape = MaterialTheme.shapes.large, containerColor = MaterialTheme.colorScheme.inverseSurface) }
@@ -127,6 +127,7 @@ private fun Pages(nav: Navigator, bio: Biometrics) {
             entry<ArchivePage> { ArchiveScreen() }
             entry<GoalsPage> { if (it.safe) SafeScreen() else GoalsScreen(it.add) }
             entry<SettingsPage> { SettingsScreen() }
+            entry<ProfilePage> { ProfileScreen() }
             entry<TilesPage> { TilesScreen() }
             entry<LookPage> { LookScreen() }
             entry<MoneyPage> { MoneyScreen() }

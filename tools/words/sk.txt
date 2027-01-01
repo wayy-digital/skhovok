@@ -1233,3 +1233,45 @@ Burza podľa neho zistí, čie sú to peniaze. Ak ti ho dala, určite ho vyplň.
 Komentár
 Ak burza žiada memo alebo komentár, nechaj pole prázdne: táto adresa ho nepotrebuje.
 Táto sieť nemá tokeny
+Účet v Skhovoku je nepovinný. Vývojár vidí len súčty: koľko telefónov, aké verzie, jazyky a krajiny. Keď aplikácia spadne, odošle sa len miesto v kóde. Uzly blockchainov a služby nižšie vidia tvoju adresu a IP, keď sa aplikácia pýta na zostatok.
+Zmeniť fotku
+Vyber, ako sa prihlásiť. Kľúče v oboch prípadoch ostávajú len v tomto telefóne.
+Vymazať profil
+Vymazať profil?
+Na dnes dosť zmien. Skús to zajtra.
+Prijímam {0} a {1}
+Namiesto fotky je prvé písmeno mena. Vlastnú fotku si môžeš nastaviť po prihlásení cez Google.
+Nepodarilo sa. Skontroluj internet a skús to znova.
+Kľúče vznikajú a ostávajú len v tomto telefóne.
+Teraz peňaženka
+Len v tomto telefóne
+Fotka
+Profil
+Odstrániť fotku
+Dávaj len to, čo máš právo použiť
+Nastaviť fotku
+Zobraziť fotku
+Prihlás sa znova a fotka sa vráti.
+Prihlásiť sa cez Google
+Odhlásiť sa
+Odhlásiť sa z Googlu
+Odhlásiť sa z Googlu?
+Prihlásenie cez Google
+Prihlásenie sa nepodarilo alebo vypršalo. Skús to znova.
+Podmienky používania
+Vývojár ti zakázal nastavovať fotky.
+Meno ani fotku sa nebude dať vrátiť.
+Meno a fotka sa zo servera vymažú navždy
+Meno ostane v tomto telefóne, fotka z neho zmizne
+Fotka sa kontroluje. Zatiaľ ju vidíš len ty.
+Fotka nebola prijatá.
+Profil je vymazaný
+Peňaženka a peniaze ostávajú v tomto telefóne.
+Toto meno sa nehodí. Vyber iné.
+Najprv zaškrtni políčko
+Kým je prázdne, karta ukazuje meno z profilu: {0}
+Tvoje meno
+Tvoj profil
+zásady ochrany súkromia
+## 1250
+podmienky používania

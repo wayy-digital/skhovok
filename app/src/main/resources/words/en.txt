@@ -1208,3 +1208,44 @@ An exchange tells by it whose money this is. If it gave you one, be sure to add 
 Comment
 If an exchange asks for a memo or a comment, leave it empty: this address does not need one.
 This network has no tokens
+An account is optional in Skhovok. The developer sees only totals: how many phones, which versions, languages and countries. When the app fails, only the place in the code is sent. The blockchain nodes and services below see your address and IP when the app asks for a balance.
+Change the photo
+Choose how to sign in. Either way the keys stay on this phone only.
+Delete the profile
+Delete the profile?
+Enough changes for today. Try tomorrow.
+I accept the {0} and the {1}
+Instead of a photo there is the first letter of the name. You can set your own photo after signing in with Google.
+It did not work. Check the internet and try again.
+Keys are made and kept only on this phone.
+Now the wallet
+On this phone only
+Photo
+Profile
+Remove the photo
+Set only what you have the right to use
+Set a photo
+Show the photo
+Sign in again and the photo comes back.
+Sign in with Google
+Sign out
+Sign out of Google
+Sign out of Google?
+Signed in with Google
+Signing in did not work or has expired. Try again.
+Terms of use
+The developer has forbidden you to set photos.
+The name and the photo cannot be brought back.
+The name and the photo will be erased from the server for good
+The name stays on this phone, the photo leaves it
+The photo is being checked. For now only you see it.
+The photo was not accepted.
+The profile is deleted
+The wallet and the money stay on this phone.
+This name does not fit. Choose another.
+Tick the box first
+While empty, the card shows the name from the profile: {0}
+Your name
+Your profile
+privacy policy
+terms of use
