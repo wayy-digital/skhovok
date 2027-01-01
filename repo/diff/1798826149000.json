@@ -1,0 +1,126 @@
+{
+  "repo": {
+    "timestamp": 1798840220000
+  },
+  "packages": {
+    "ua.skhovok.wallet": {
+      "metadata": {
+        "added": 1798759262000,
+        "lastUpdated": 1798840220000
+      },
+      "versions": {
+        "8ced8797f890ef522e8c2dbb8874fe6d75d44f71494bfd6a4202619d7f2e4826": null,
+        "36d03556fd70c8d5308609dcba4fbef7444c95cbbc4af0fa7d9e94cae5f5cac9": {
+          "added": 1798840220000,
+          "file": {
+            "name": "/ua.skhovok.wallet_54.apk",
+            "sha256": "36d03556fd70c8d5308609dcba4fbef7444c95cbbc4af0fa7d9e94cae5f5cac9",
+            "size": 11053288
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "1.37.0",
+            "versionCode": 54,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "3f422ec0730413a1f93ca412d73bab6e4f9d2d3c6a2c50277673e7a1c11d9960"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.HIDE_OVERLAY_WINDOWS"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "com.google.android.c2dm.permission.RECEIVE"
+              },
+              {
+                "name": "ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Contains Google's closed libraries for the card in Google Wallet and for news from the developer.",
+              "ru": "Содержит закрытые библиотеки Google для карточки в Google Кошельке и для новостей от разработчика."
+            },
+            "NonFreeNet": {
+              "en-US": "Card purchases go through Mercuryo, swaps through LI.FI, the optional sign-in through Google, and the website's own server is not published.",
+              "ru": "Покупка картой идёт через Mercuryo, обмен через LI.FI, вход по желанию через Google, а код собственного сервера не опубликован."
+            }
+          },
+          "whatsNew": {
+            "en-US": "* Notices about money at once: the phone can watch all the time\n* New versions, news and the developer’s answers arrive at once\n* Updated privacy policy\n",
+            "ru": "* Уведомления о деньгах сразу: телефон может следить постоянно\n* Новые версии, новости и ответы разработчика приходят сразу\n* Обновлённая политика конфиденциальности\n"
+          }
+        },
+        "02ec21986e693f13413aac12d9cf36f879091cac8f737c7c52e25e7657c94ce9": {
+          "whatsNew": null,
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Contains Google's closed libraries for the card in Google Wallet and for news from the developer.",
+              "ru": "Содержит закрытые библиотеки Google для карточки в Google Кошельке и для новостей от разработчика."
+            }
+          }
+        },
+        "2b965fb5d7622e730e76ce3868ba18c92ed4664ac628b9408d8208b34ee245ac": {
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Contains Google's closed libraries for the card in Google Wallet and for news from the developer.",
+              "ru": "Содержит закрытые библиотеки Google для карточки в Google Кошельке и для новостей от разработчика."
+            }
+          }
+        }
+      }
+    }
+  }
+}

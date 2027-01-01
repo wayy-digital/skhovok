@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Skhovok" pubkey="308204d9308202c1a00302010202080e8bc3e1b1636b6e300d06092a864886f70d01010c0500301a311830160603550403130f536b686f766f6b20462d44726f69643020170d3236313232393230333435365a180f32303536313232313230333435365a301a311830160603550403130f536b686f766f6b20462d44726f696430820222300d06092a864886f70d01010105000382020f003082020a0282020100a264a005d2c96f4a6996e9e5c78431efbf11ced6cf072b98ad51eb63703cefdd2d3ae4a033b32290c00e42049d1a280aa96d757dd24c28a6ab772dbd4cc8df531fb71327d7f6e3bc4a6a8dd13ed6d76b350d89aff5def6d4c3f99383e1c5019ee7f176ffdb4158cfea47e0e641ef6b11d526c6e84cb3a13e1c7caaf2b5bf2afe483c8eded06243b9345ccb8413b23d9af4c49a79652ee31a84b7169c631eed21890098648223ebbf44e107e9555c11b85595cf93d0f54b76f7b26d0990f11f3e2786807ffab58f38316a39517805ff96c75fb4ae03d220f9a11d4222cb5019aad62245c930b1a115ae32aeb99325f6806ec743b09c796a5e945deea087d87cf2ff707800a1c530c9805098d27f2d8fc7c21e2b5b8fa71591a540d22a2df09bea206c47fa572482c1600ef88ccc5f3190ab6a88a399b245789454f1dbfa94a0971f773e870cc6f3573f910d658c5f28e3c2593073a891f87aabbede493eb46b67b56e5fd4715dd423e59006f26f443aaa5264e05be80991003ae037095854cc502dfd00b705bf7478ab9d9abc7217aa636f55bfb51d88b66c0981aaa76008acbc20cec34fc08fae9f04f7045b21e816847c2179e1b4f28f2da962cecd49016e8f41ca48c421ee11be5aa841278adfb969afc691685a37c214278da16b6009e6ae91031d7ecdd9f87d36e5a45e97febee2b27082ea53ff62b3bfa95d04583340910203010001a321301f301d0603551d0e04160414bc90ac13bc05dbc62806e17f7c395f5bcd7544c6300d06092a864886f70d01010c050003820201001221fa6bba041321e01bfe8a032fc9376074a38df527a02284196db3d53e5895ad3c056afbf7b7a79b651ecea03358a8dc06689ae4cb533393c0204128eb65d3270bce7a19363a888d5d3a03cf885ee85fdcf32c78bc7bdbd38eebbd1d197af30afa83dc3f67072fe04670f69a4ffb116652f26dd6fcc441bac7cc0b0c6877654066a5e953b97218b45992c802b048b8d805d7080e7960f94bb5f743744b52cc0654516f056a07532d48e2a577bf5c7d7e2fcd39d852d6fc6234600147bcd9c939af79a13e6877f14ed3c4272954f62c1d45a93a26acbe8f7c09bb71e78653d1af04aef1b0b46b438a3b3107780d95d1d85e8ad96325a94446191e73c81a97bb948702cc875e126df43c16ded194c0183c99ce5015ed25c9ac2a4a114a706a3c9fca6583ba48b23211f7ae2a4a6a70e843199fad0b7f6dc84b7128bb727aa73ec63ee2d6734b73da964a1ea725b4b5343b65b58c8a578f8990def1982f7b654d4da3f93fcf853f0a6fde1185ba8912a767af39eb288d0fe12729316e438fef9fc24c0fadd07a21fd42de0c4ca51714e2cb1f7d9dfc6ac3944c344d240e67c1626b896a765483f055463582dea9c9782b3495a56a1f55f243c67a039cd23a95a6a923d49bc83a1479ba2d32fe529d32fb224ea39956ae614d9f8c49d2b0d4c2fe79cf43fdd38dac42b710bde64a8d5a71281a23506221b977139c62431cdc9538" timestamp="1798840220" url="https://raw.githubusercontent.com/wayy-digital/skhovok/fdroid/repo" version="20002">
+		<description>The Skhovok crypto wallet for Android. The same signed file as on the website.</description>
+	</repo>
+	<application id="ua.skhovok.wallet">
+		<id>ua.skhovok.wallet</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Skhovok</name>
+		<summary>Crypto wallet that keeps the keys on your phone</summary>
+		<desc>A crypto wallet for Android that keeps the keys on your phone. An account is optional, no ads.
+
+* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin and TON
+* Send, receive and request money by QR code or link
+* Swaps inside the app, between networks too
+* Deposits through Lido and Aave, a safe that holds a sum until a date, goals
+* Prices, charts, price alerts and NFTs
+* A name and a photo for your card: sign in with Google, or keep everything on this phone only
+* Widgets and 25 languages
+
+The wallet takes 0.5% of a swap and 3% of the price of a picture sold in the app. Networks and exchanges charge their own fees on top.
+
+There has been no independent security audit. Start with small sums, and keep your recovery phrase on paper: nobody can restore it for you.
+
+This is the same signed file as on the website. The app can also update itself; that can be switched off in &quot;About Skhovok&quot;.
+</desc>
+		<license>Unknown</license>
+		<categories>Wallet</categories>
+		<category>Wallet</category>
+		<web>https://skhovok-app.vercel.app</web>
+		<source>https://github.com/wayy-digital/skhovok</source>
+		<tracker>https://github.com/wayy-digital/skhovok/issues</tracker>
+		<marketversion>1.37.0</marketversion>
+		<marketvercode>54</marketvercode>
+		<antifeatures>NonFreeDep,NonFreeNet</antifeatures>
+		<package>
+			<version>1.37.0</version>
+			<versioncode>54</versioncode>
+			<apkname>ua.skhovok.wallet_54.apk</apkname>
+			<hash type="sha256">36d03556fd70c8d5308609dcba4fbef7444c95cbbc4af0fa7d9e94cae5f5cac9</hash>
+			<size>11053288</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>f2701cda29d4a03b293a5b42d66bb8ff</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,HIDE_OVERLAY_WINDOWS,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,USE_BIOMETRIC,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,com.google.android.c2dm.permission.RECEIVE,ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.36.0</version>
+			<versioncode>53</versioncode>
+			<apkname>ua.skhovok.wallet_53.apk</apkname>
+			<hash type="sha256">02ec21986e693f13413aac12d9cf36f879091cac8f737c7c52e25e7657c94ce9</hash>
+			<size>10840943</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>f2701cda29d4a03b293a5b42d66bb8ff</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,HIDE_OVERLAY_WINDOWS,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,USE_BIOMETRIC,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.35.0</version>
+			<versioncode>48</versioncode>
+			<apkname>ua.skhovok.wallet_48.apk</apkname>
+			<hash type="sha256">2b965fb5d7622e730e76ce3868ba18c92ed4664ac628b9408d8208b34ee245ac</hash>
+			<size>10781431</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>f2701cda29d4a03b293a5b42d66bb8ff</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,HIDE_OVERLAY_WINDOWS,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,USE_BIOMETRIC,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+	</application>
+</fdroid>

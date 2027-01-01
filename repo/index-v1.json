@@ -1,0 +1,305 @@
+{
+  "repo": {
+    "timestamp": 1798840220000,
+    "version": 20002,
+    "name": "Skhovok",
+    "icon": "icon.png",
+    "address": "https://raw.githubusercontent.com/wayy-digital/skhovok/fdroid/repo",
+    "description": "The Skhovok crypto wallet for Android. The same signed file as on the website."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "antiFeatures": [
+        "NonFreeDep",
+        "NonFreeNet"
+      ],
+      "categories": [
+        "Wallet"
+      ],
+      "suggestedVersionName": "1.37.0",
+      "suggestedVersionCode": "54",
+      "issueTracker": "https://github.com/wayy-digital/skhovok/issues",
+      "license": "Unknown",
+      "sourceCode": "https://github.com/wayy-digital/skhovok",
+      "webSite": "https://skhovok-app.vercel.app",
+      "added": 1798759262000,
+      "packageName": "ua.skhovok.wallet",
+      "lastUpdated": 1798840220000,
+      "localized": {
+        "en-US": {
+          "description": "A crypto wallet for Android that keeps the keys on your phone. An account is optional, no ads.\n\n* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin and TON\n* Send, receive and request money by QR code or link\n* Swaps inside the app, between networks too\n* Deposits through Lido and Aave, a safe that holds a sum until a date, goals\n* Prices, charts, price alerts and NFTs\n* A name and a photo for your card: sign in with Google, or keep everything on this phone only\n* Widgets and 25 languages\n\nThe wallet takes 0.5% of a swap and 3% of the price of a picture sold in the app. Networks and exchanges charge their own fees on top.\n\nThere has been no independent security audit. Start with small sums, and keep your recovery phrase on paper: nobody can restore it for you.\n\nThis is the same signed file as on the website. The app can also update itself; that can be switched off in \"About Skhovok\".\n",
+          "icon": "icon_rrQVkxDnuJ1mxZxjW-b6jnZbJW72alNB-Os2a3Lf7Fc=.png",
+          "name": "Skhovok",
+          "phoneScreenshots": [
+            "1_home.png",
+            "2_assets.png",
+            "3_market.png",
+            "4_swap.png",
+            "5_savings.png",
+            "6_settings.png"
+          ],
+          "summary": "Crypto wallet that keeps the keys on your phone",
+          "whatsNew": "* Notices about money at once: the phone can watch all the time\n* New versions, news and the developer\u2019s answers arrive at once\n* Updated privacy policy\n"
+        },
+        "ru": {
+          "description": "\u041a\u0440\u0438\u043f\u0442\u043e\u043a\u043e\u0448\u0435\u043b\u0451\u043a \u0434\u043b\u044f Android, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u0445\u0440\u0430\u043d\u0438\u0442 \u043a\u043b\u044e\u0447\u0438 \u043d\u0430 \u0442\u0432\u043e\u0451\u043c \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0435. \u0410\u043a\u043a\u0430\u0443\u043d\u0442 \u043f\u043e \u0436\u0435\u043b\u0430\u043d\u0438\u044e, \u0431\u0435\u0437 \u0440\u0435\u043a\u043b\u0430\u043c\u044b.\n\n* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin \u0438 TON\n* \u041e\u0442\u043f\u0440\u0430\u0432\u0438\u0442\u044c, \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u0438 \u043f\u043e\u043f\u0440\u043e\u0441\u0438\u0442\u044c \u0434\u0435\u043d\u044c\u0433\u0438 QR-\u043a\u043e\u0434\u043e\u043c \u0438\u043b\u0438 \u0441\u0441\u044b\u043b\u043a\u043e\u0439\n* \u041e\u0431\u043c\u0435\u043d \u043f\u0440\u044f\u043c\u043e \u0432 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0438, \u0432 \u0442\u043e\u043c \u0447\u0438\u0441\u043b\u0435 \u043c\u0435\u0436\u0434\u0443 \u0441\u0435\u0442\u044f\u043c\u0438\n* \u0414\u0435\u043f\u043e\u0437\u0438\u0442\u044b \u0447\u0435\u0440\u0435\u0437 Lido \u0438 Aave, \u0441\u0435\u0439\u0444, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u0434\u0435\u0440\u0436\u0438\u0442 \u0441\u0443\u043c\u043c\u0443 \u0434\u043e \u043d\u0443\u0436\u043d\u043e\u0439 \u0434\u0430\u0442\u044b, \u0446\u0435\u043b\u0438\n* \u0426\u0435\u043d\u044b, \u0433\u0440\u0430\u0444\u0438\u043a\u0438, \u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u044f \u043e \u0446\u0435\u043d\u0435 \u0438 NFT\n* \u0418\u043c\u044f \u0438 \u0444\u043e\u0442\u043e \u0434\u043b\u044f \u0432\u0438\u0437\u0438\u0442\u043a\u0438: \u0432\u0445\u043e\u0434 \u0447\u0435\u0440\u0435\u0437 Google \u0438\u043b\u0438 \u0442\u043e\u043b\u044c\u043a\u043e \u043d\u0430 \u044d\u0442\u043e\u043c \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0435\n* \u0412\u0438\u0434\u0436\u0435\u0442\u044b \u0438 25 \u044f\u0437\u044b\u043a\u043e\u0432\n\n\u041a\u043e\u0448\u0435\u043b\u0451\u043a \u0431\u0435\u0440\u0451\u0442 0,5% \u0441 \u043e\u0431\u043c\u0435\u043d\u0430 \u0438 3% \u043e\u0442 \u0446\u0435\u043d\u044b \u043a\u0430\u0440\u0442\u0438\u043d\u043a\u0438, \u043f\u0440\u043e\u0434\u0430\u043d\u043d\u043e\u0439 \u0432 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0438. \u0421\u0435\u0442\u0438 \u0438 \u0431\u0438\u0440\u0436\u0438 \u0431\u0435\u0440\u0443\u0442 \u0441\u0432\u043e\u0438 \u043a\u043e\u043c\u0438\u0441\u0441\u0438\u0438 \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u043e.\n\n\u041d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e\u0433\u043e \u0430\u0443\u0434\u0438\u0442\u0430 \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 \u043d\u0435 \u0431\u044b\u043b\u043e. \u041d\u0430\u0447\u0438\u043d\u0430\u0439 \u0441 \u043d\u0435\u0431\u043e\u043b\u044c\u0448\u0438\u0445 \u0441\u0443\u043c\u043c \u0438 \u0445\u0440\u0430\u043d\u0438 \u0444\u0440\u0430\u0437\u0443 \u0434\u043b\u044f \u0432\u043e\u0441\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u043d\u0430 \u0431\u0443\u043c\u0430\u0433\u0435: \u0432\u043e\u0441\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c \u0435\u0451 \u0437\u0430 \u0442\u0435\u0431\u044f \u043d\u0438\u043a\u0442\u043e \u043d\u0435 \u0441\u043c\u043e\u0436\u0435\u0442.\n\n\u042d\u0442\u043e \u0442\u043e\u0442 \u0436\u0435 \u043f\u043e\u0434\u043f\u0438\u0441\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b, \u0447\u0442\u043e \u0438 \u043d\u0430 \u0441\u0430\u0439\u0442\u0435. \u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0443\u043c\u0435\u0435\u0442 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u0442\u044c\u0441\u044f \u0438 \u0441\u0430\u043c\u043e, \u044d\u0442\u043e \u043c\u043e\u0436\u043d\u043e \u0432\u044b\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0432 \u0440\u0430\u0437\u0434\u0435\u043b\u0435 \u00ab\u041e \u0421\u0445\u043e\u0432\u043a\u0435\u00bb.\n",
+          "icon": "icon_rrQVkxDnuJ1mxZxjW-b6jnZbJW72alNB-Os2a3Lf7Fc=.png",
+          "name": "\u0421\u0445\u043e\u0432\u043e\u043a",
+          "summary": "\u041a\u0440\u0438\u043f\u0442\u043e\u043a\u043e\u0448\u0435\u043b\u0451\u043a, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u0445\u0440\u0430\u043d\u0438\u0442 \u043a\u043b\u044e\u0447\u0438 \u043d\u0430 \u0442\u0432\u043e\u0451\u043c \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0435",
+          "whatsNew": "* \u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u044f \u043e \u0434\u0435\u043d\u044c\u0433\u0430\u0445 \u0441\u0440\u0430\u0437\u0443: \u0442\u0435\u043b\u0435\u0444\u043e\u043d \u043c\u043e\u0436\u0435\u0442 \u0441\u043b\u0435\u0434\u0438\u0442\u044c \u043f\u043e\u0441\u0442\u043e\u044f\u043d\u043d\u043e\n* \u041d\u043e\u0432\u044b\u0435 \u0432\u0435\u0440\u0441\u0438\u0438, \u043d\u043e\u0432\u043e\u0441\u0442\u0438 \u0438 \u043e\u0442\u0432\u0435\u0442\u044b \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u0447\u0438\u043a\u0430 \u043f\u0440\u0438\u0445\u043e\u0434\u044f\u0442 \u0441\u0440\u0430\u0437\u0443\n* \u041e\u0431\u043d\u043e\u0432\u043b\u0451\u043d\u043d\u0430\u044f \u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u043a\u043e\u043d\u0444\u0438\u0434\u0435\u043d\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u0438\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "ua.skhovok.wallet": [
+      {
+        "added": 1798840220000,
+        "apkName": "ua.skhovok.wallet_54.apk",
+        "hash": "36d03556fd70c8d5308609dcba4fbef7444c95cbbc4af0fa7d9e94cae5f5cac9",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ],
+        "packageName": "ua.skhovok.wallet",
+        "sig": "f2701cda29d4a03b293a5b42d66bb8ff",
+        "signer": "3f422ec0730413a1f93ca412d73bab6e4f9d2d3c6a2c50277673e7a1c11d9960",
+        "size": 11053288,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.HIDE_OVERLAY_WINDOWS",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
+            "com.google.android.c2dm.permission.RECEIVE",
+            null
+          ],
+          [
+            "ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 54,
+        "versionName": "1.37.0"
+      },
+      {
+        "added": 1798826149000,
+        "apkName": "ua.skhovok.wallet_53.apk",
+        "hash": "02ec21986e693f13413aac12d9cf36f879091cac8f737c7c52e25e7657c94ce9",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ],
+        "packageName": "ua.skhovok.wallet",
+        "sig": "f2701cda29d4a03b293a5b42d66bb8ff",
+        "signer": "3f422ec0730413a1f93ca412d73bab6e4f9d2d3c6a2c50277673e7a1c11d9960",
+        "size": 10840943,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.HIDE_OVERLAY_WINDOWS",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 53,
+        "versionName": "1.36.0"
+      },
+      {
+        "added": 1798759262000,
+        "apkName": "ua.skhovok.wallet_48.apk",
+        "hash": "2b965fb5d7622e730e76ce3868ba18c92ed4664ac628b9408d8208b34ee245ac",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ],
+        "packageName": "ua.skhovok.wallet",
+        "sig": "f2701cda29d4a03b293a5b42d66bb8ff",
+        "signer": "3f422ec0730413a1f93ca412d73bab6e4f9d2d3c6a2c50277673e7a1c11d9960",
+        "size": 10781431,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.HIDE_OVERLAY_WINDOWS",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 48,
+        "versionName": "1.35.0"
+      }
+    ]
+  }
+}

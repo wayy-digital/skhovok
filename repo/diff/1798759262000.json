@@ -1,0 +1,207 @@
+{
+  "repo": {
+    "timestamp": 1798840220000
+  },
+  "packages": {
+    "ua.skhovok.wallet": {
+      "metadata": {
+        "added": 1798759262000,
+        "lastUpdated": 1798840220000,
+        "description": {
+          "en-US": "A crypto wallet for Android that keeps the keys on your phone. An account is optional, no ads.\n\n* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin and TON\n* Send, receive and request money by QR code or link\n* Swaps inside the app, between networks too\n* Deposits through Lido and Aave, a safe that holds a sum until a date, goals\n* Prices, charts, price alerts and NFTs\n* A name and a photo for your card: sign in with Google, or keep everything on this phone only\n* Widgets and 25 languages\n\nThe wallet takes 0.5% of a swap and 3% of the price of a picture sold in the app. Networks and exchanges charge their own fees on top.\n\nThere has been no independent security audit. Start with small sums, and keep your recovery phrase on paper: nobody can restore it for you.\n\nThis is the same signed file as on the website. The app can also update itself; that can be switched off in \"About Skhovok\".\n",
+          "ru": "Криптокошелёк для Android, который хранит ключи на твоём телефоне. Аккаунт по желанию, без рекламы.\n\n* Bitcoin, Ethereum, Solana, TRON, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Litecoin, Dogecoin и TON\n* Отправить, получить и попросить деньги QR-кодом или ссылкой\n* Обмен прямо в приложении, в том числе между сетями\n* Депозиты через Lido и Aave, сейф, который держит сумму до нужной даты, цели\n* Цены, графики, уведомления о цене и NFT\n* Имя и фото для визитки: вход через Google или только на этом телефоне\n* Виджеты и 25 языков\n\nКошелёк берёт 0,5% с обмена и 3% от цены картинки, проданной в приложении. Сети и биржи берут свои комиссии отдельно.\n\nНезависимого аудита безопасности не было. Начинай с небольших сумм и храни фразу для восстановления на бумаге: восстановить её за тебя никто не сможет.\n\nЭто тот же подписанный файл, что и на сайте. Приложение умеет обновляться и само, это можно выключить в разделе «О Сховке».\n"
+        }
+      },
+      "versions": {
+        "8ced8797f890ef522e8c2dbb8874fe6d75d44f71494bfd6a4202619d7f2e4826": null,
+        "a50fb4953caf71af2385d9a52ea01b4ae2d20fcdbd3f98112708851c0d4382d3": null,
+        "36d03556fd70c8d5308609dcba4fbef7444c95cbbc4af0fa7d9e94cae5f5cac9": {
+          "added": 1798840220000,
+          "file": {
+            "name": "/ua.skhovok.wallet_54.apk",
+            "sha256": "36d03556fd70c8d5308609dcba4fbef7444c95cbbc4af0fa7d9e94cae5f5cac9",
+            "size": 11053288
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "1.37.0",
+            "versionCode": 54,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "3f422ec0730413a1f93ca412d73bab6e4f9d2d3c6a2c50277673e7a1c11d9960"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.HIDE_OVERLAY_WINDOWS"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "com.google.android.c2dm.permission.RECEIVE"
+              },
+              {
+                "name": "ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Contains Google's closed libraries for the card in Google Wallet and for news from the developer.",
+              "ru": "Содержит закрытые библиотеки Google для карточки в Google Кошельке и для новостей от разработчика."
+            },
+            "NonFreeNet": {
+              "en-US": "Card purchases go through Mercuryo, swaps through LI.FI, the optional sign-in through Google, and the website's own server is not published.",
+              "ru": "Покупка картой идёт через Mercuryo, обмен через LI.FI, вход по желанию через Google, а код собственного сервера не опубликован."
+            }
+          },
+          "whatsNew": {
+            "en-US": "* Notices about money at once: the phone can watch all the time\n* New versions, news and the developer’s answers arrive at once\n* Updated privacy policy\n",
+            "ru": "* Уведомления о деньгах сразу: телефон может следить постоянно\n* Новые версии, новости и ответы разработчика приходят сразу\n* Обновлённая политика конфиденциальности\n"
+          }
+        },
+        "02ec21986e693f13413aac12d9cf36f879091cac8f737c7c52e25e7657c94ce9": {
+          "added": 1798826149000,
+          "file": {
+            "name": "/ua.skhovok.wallet_53.apk",
+            "sha256": "02ec21986e693f13413aac12d9cf36f879091cac8f737c7c52e25e7657c94ce9",
+            "size": 10840943
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "1.36.0",
+            "versionCode": 53,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "3f422ec0730413a1f93ca412d73bab6e4f9d2d3c6a2c50277673e7a1c11d9960"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.HIDE_OVERLAY_WINDOWS"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "ua.skhovok.wallet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Contains Google's closed libraries for the card in Google Wallet and for news from the developer.",
+              "ru": "Содержит закрытые библиотеки Google для карточки в Google Кошельке и для новостей от разработчика."
+            },
+            "NonFreeNet": {
+              "en-US": "Card purchases go through Mercuryo, swaps through LI.FI, the optional sign-in through Google, and the website's own server is not published.",
+              "ru": "Покупка картой идёт через Mercuryo, обмен через LI.FI, вход по желанию через Google, а код собственного сервера не опубликован."
+            }
+          }
+        },
+        "2b965fb5d7622e730e76ce3868ba18c92ed4664ac628b9408d8208b34ee245ac": {
+          "whatsNew": null,
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Contains Google's closed libraries for the card in Google Wallet and for news from the developer.",
+              "ru": "Содержит закрытые библиотеки Google для карточки в Google Кошельке и для новостей от разработчика."
+            },
+            "NonFreeNet": {
+              "en-US": "Card purchases go through Mercuryo, swaps through LI.FI, the optional sign-in through Google, and the website's own server is not published.",
+              "ru": "Покупка картой идёт через Mercuryo, обмен через LI.FI, вход по желанию через Google, а код собственного сервера не опубликован."
+            }
+          }
+        }
+      }
+    }
+  }
+}
